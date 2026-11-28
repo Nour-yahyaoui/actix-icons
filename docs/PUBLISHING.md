@@ -84,10 +84,10 @@ Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.
 ```sh
 npm ci
 npm run build
-# Deploy the contents of website/dist to your static host.
+# Deploy the contents of dist to your static host.
 ```
 
-For Vercel, import this Git repository, keep the project root at the repository root, use build command `npm run build`, output directory `website/dist`, framework `Other`, and Node 22. The root `vercel.json` configures those settings and conservative revalidation headers. No database, environment variables or secrets are needed for the gallery. No Vercel project is created automatically; pick your team/domain and approve deployment in the provider before announcing a live site.
+For Vercel, import this Git repository, keep the project root at the repository root, use build command `npm run build`, output directory `dist`, framework `Other`, and Node 22. The root `vercel.json` configures those settings and conservative revalidation headers. The build writes the site to root `dist`, matching Vercel's default output directory even if the dashboard has an existing `dist` override. No database, environment variables or secrets are needed for the gallery. No Vercel project is created automatically; pick your team/domain and approve deployment in the provider before announcing a live site.
 
 ## 6. Release announcement
 

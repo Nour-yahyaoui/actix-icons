@@ -2,7 +2,7 @@
 
 2,144 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather artwork; bundled ISC/MIT attribution must be retained.
 
-**Publication status:** 1.0.0 is prepared, not published or verified on npm/jsDelivr. The npm/CDN URLs below are the intended post-publication URLs, not a claim of availability. For local use, run `npm ci && npm run build` at the repository root. Serve `website/dist` or install the generated tarball described below.
+**Publication status:** 1.0.0 is prepared, not published or verified on npm/jsDelivr. The npm/CDN URLs below are the intended post-publication URLs, not a claim of availability. For local use, run `npm ci && npm run build` at the repository root. Serve `dist` or install the generated tarball described below.
 
 ## Plain HTML (no Node, npm or build tool)
 
@@ -79,12 +79,20 @@ Unlabeled DOM icons default to `aria-hidden="true"` and `focusable="false"`. A `
 
 Inline SVGs inherit `currentColor`. An external `<img>` SVG does **not** inherit text color from the parent document; it normally renders black. Use inline SVG or a CSS mask if inherited colors are needed.
 
-## Direct SVG / jsDelivr
+## Direct SVG / CDN
 
-After npm publication, each asset is available at a flat, versioned path:
+The repository's SVGs can be used immediately through jsDelivr's GitHub CDN, without waiting for npm publication. The flat files are maintained in `packages/javascript/icons/`:
 
 ```html
-<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg" width="24" height="24" alt="Home">
+<img src="https://cdn.jsdelivr.net/gh/alphaa-pixel/actix-icons@main/packages/javascript/icons/house.svg" width="24" height="24" alt="Home">
+```
+
+For reproducible production deployments, replace `@main` with a reviewed Git tag or commit hash. The gallery's icon detail panel includes a **CDN** tab that generates this URL for each icon.
+
+After npm publication, each asset will also be available at a flat, versioned package path:
+
+```html
+<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/house.svg" width="24" height="24" alt="Home">
 ```
 
 Versioned script: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js`.
