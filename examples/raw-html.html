@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Actix Icons — plain HTML integration</title>
+  <style>
+    body { font: 16px/1.7 system-ui, sans-serif; margin: 3rem; color: #25392a; }
+    .toolbar { display: flex; align-items: center; gap: 1rem; color: #387d46; }
+    .custom-icon { vertical-align: middle; }
+    button { padding: .6rem 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Actix Icons, without a build tool</h1>
+  <p>This example uses the real, self-hosted browser bundle and actual SVG assets.</p>
+  <div class="toolbar">
+    <i data-icon="home" class="custom-icon" aria-label="Home"></i>
+    <i data-icon="settings" data-size="32" aria-label="Settings"></i>
+    <i data-icon="github" aria-label="GitHub"></i>
+    <button aria-label="Add item"><i data-icon="plus"></i></button>
+  </div>
+  <p>Direct SVG: <img src="../icons/home.svg" width="24" height="24" alt="Home"></p>
+  <button id="again">Run create() again</button>
+  <output id="result" aria-live="polite"></output>
+  <!-- The build copies this file into website/dist/examples/. -->
+  <!-- After npm publication this can be replaced with:
+  https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js -->
+  <script src="../assets/actix-icons.min.js"></script>
+  <script>
+    const count = ActixIcons.create({ selector: '[data-icon]', size: 24, className: 'custom-icon' });
+    document.querySelector('#result').textContent = count + ' icons created';
+    document.querySelector('#again').addEventListener('click', function () {
+      document.querySelector('#result').textContent = ActixIcons.create() + ' icons replaced on repeat';
+    });
+  </script>
+</body>
+</html>

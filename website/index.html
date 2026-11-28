@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Actix Icons — 2,144 open-source, beautifully consistent icons for Rust, JavaScript and the web.">
+  <meta name="theme-color" content="#f8faf8">
+  <meta name="author" content="Nour Yahyaoui">
+  <title>Actix Icons — Small details. Endless possibilities.</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./assets/actix-icons.min.js" defer></script>
+  <script src="./common.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to icon collection</a>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Actix Icons home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>actix<span class="wordmark-light">icons</span></a>
+    <nav aria-label="Main navigation"><a class="active" href="./" aria-current="page">Icons</a><a href="./documentation.html">Documentation</a><a href="./documentation.html#changelog">Changelog</a></nav>
+    <div class="header-actions"><span class="version-pill">v1.0.0 <span>release candidate</span></span><a class="github-link" href="https://github.com/Nour-yahyaoui/actix-icons" target="_blank" rel="noopener"><i data-icon="github" aria-hidden="true"></i><span>GitHub</span><i data-icon="arrow-up-right" aria-hidden="true"></i></a><button class="icon-button theme-toggle" aria-label="Switch to dark theme" title="Switch theme"><i data-icon="moon"></i></button></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-content"><div class="eyebrow"><span class="live-dot"></span> OPEN SOURCE. OPEN POSSIBILITIES.</div><h1 id="hero-heading">Small details.<br><span>Endless possibilities.</span></h1><p>A thoughtfully crafted icon library for whatever you’re building.<br class="desktop-break"> Consistent, flexible, and right at home in your stack.</p><div class="hero-actions"><a class="button button-primary" href="#collection">Explore the icons <i data-icon="arrow-down"></i></a><a class="button button-outline" href="./documentation.html">Get started <i data-icon="arrow-up-right"></i></a></div><div class="hero-facts"><span><i data-icon="check"></i> 2,144 distinct icons</span><span><i data-icon="check"></i> 24 × 24 grid</span><span><i data-icon="check"></i> ISC & MIT licensed</span></div><div class="creator-credit"><span>Created by <strong>Nour Yahyaoui</strong></span><a href="https://github.com/Nour-yahyaoui" target="_blank" rel="noopener noreferrer"><i data-icon="github" aria-hidden="true"></i> @Nour-yahyaoui <i data-icon="arrow-up-right" aria-hidden="true"></i></a></div></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-grid"></div><div class="art-tile tile-1"><i data-icon="command"></i></div><div class="art-tile tile-2"><i data-icon="sparkles"></i></div><div class="art-tile tile-3"><i data-icon="code-xml"></i></div><div class="art-tile tile-4"><i data-icon="layers"></i></div><div class="art-tile tile-5"><i data-icon="mouse-pointer-2"></i></div><div class="art-tile tile-6"><i data-icon="heart"></i></div><div class="art-note"><span class="live-dot"></span> One collection. Every platform.</div><span class="art-plus plus-1">+</span><span class="art-plus plus-2">+</span><span class="art-plus plus-3">+</span></div>
+    </section>
+
+    <div class="stack-strip"><span>YOUR STACK. YOUR WAY.</span><div><span class="stack-item"><i data-icon="terminal"></i> Rust</span><span class="stack-item"><span class="js-badge">JS</span> JavaScript</span><span class="stack-item"><i data-icon="code-xml"></i> HTML</span><span class="stack-item"><i data-icon="atom"></i> React</span><span class="stack-item"><span class="vue-mark">V</span> Vue</span><span class="stack-item stack-last">and everything else <i data-icon="arrow-right"></i></span></div></div>
+
+    <section class="collection" id="collection" aria-label="Icon collection">
+      <div class="collection-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>Find your next little detail<span>.</span></h2></div><a class="text-link" href="./documentation.html#installation">Made for developers <i data-icon="arrow-up-right"></i></a></div>
+      <div class="library-layout">
+        <aside class="sidebar" aria-label="Filter icons by category"><div class="sidebar-title">CATEGORIES <span>25</span></div><div id="category-list"><p class="loading">Loading categories…</p></div><a class="sidebar-callout" href="https://github.com/Nour-yahyaoui/actix-icons/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener"><i data-icon="circle-plus"></i><strong>Missing something?</strong><span>Help shape the collection.</span><b>Contribute an icon <span>↗</span></b></a></aside>
+        <div class="library-main">
+          <div class="toolbar"><label class="search-field"><i data-icon="search"></i><input id="search" type="search" placeholder="Search icons by name or keyword…" aria-label="Search icons" autocomplete="off"><kbd>/</kbd></label><div class="view-controls"><label for="size" title="Preview size"><i data-icon="scaling" aria-hidden="true"></i><input id="size" type="range" min="16" max="40" value="24" step="2"><output for="size" id="size-value">24</output></label><span class="control-divider"></span><label class="select-label"><span class="sr-only">Icon style</span><select id="style-filter"><option value="all">All styles</option><option value="outline">Outline</option><option value="filled">Filled</option></select></label></div></div>
+          <div class="results-bar"><div><h3 id="category-heading">All icons</h3><span class="count-badge" id="result-count">2,144</span></div><p>Click an icon to make it yours <i data-icon="mouse-pointer-2"></i></p></div>
+          <div id="icon-grid" class="icon-grid" aria-label="Icons" aria-busy="true"><p class="loading">Loading the collection…</p></div>
+          <div id="empty-state" class="empty-state" hidden><i data-icon="search-x"></i><h3>No little details found.</h3><p>Try another keyword or explore a different category.</p><button class="button button-outline" id="clear-filters">Clear filters</button></div>
+          <div class="grid-footer"><span id="showing">Preparing icons…</span><button class="button button-outline" id="load-more" hidden>Show more icons <i data-icon="arrow-down"></i></button><span class="keyboard-hint"><kbd>/</kbd> to search</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-banner"><div class="banner-icon"><i data-icon="braces"></i></div><div><h2>A small addition. A better experience.</h2><p>One SVG source. Rust, JavaScript, or just a script tag. No runtime dependencies.</p></div><a class="button button-dark" href="./documentation.html">Start building <i data-icon="arrow-up-right"></i></a></section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="./"><span class="brand-mark small" aria-hidden="true"><span></span><span></span><span></span><span></span></span>actix<span class="wordmark-light">icons</span></a><p>Created by <a href="https://github.com/Nour-yahyaoui" target="_blank" rel="noopener noreferrer">Nour Yahyaoui · @Nour-yahyaoui</a>. Built on open source.</p><div><a href="./documentation.html#license">License & attribution</a><a href="https://github.com/Nour-yahyaoui/actix-icons">GitHub ↗</a></div></footer>
+
+  <dialog id="icon-dialog" aria-labelledby="detail-name"><div class="dialog-top"><span class="eyebrow">ICON DETAILS</span><button id="close-dialog" class="icon-button" aria-label="Close icon details"><i data-icon="x"></i></button></div><div class="detail-preview" id="detail-preview"></div><div class="detail-heading"><div><h2 id="detail-name"></h2><p id="detail-category"></p></div><span class="version-pill" id="detail-style"></span></div><div id="detail-tags" class="detail-tags"></div><div class="code-tabs" role="tablist" aria-label="Usage format"><button role="tab" aria-selected="true" aria-controls="detail-code" id="tab-svg" data-format="svg">SVG</button><button role="tab" aria-selected="false" aria-controls="detail-code" id="tab-html" data-format="html">HTML</button><button role="tab" aria-selected="false" aria-controls="detail-code" id="tab-rust" data-format="rust">Rust</button><button role="tab" aria-selected="false" aria-controls="detail-code" id="tab-js" data-format="js">JavaScript</button></div><pre id="detail-code" role="tabpanel" aria-labelledby="tab-svg" tabindex="0"><code></code></pre><div class="detail-actions"><button class="button button-primary" id="copy-code"><i data-icon="copy"></i><span>Copy SVG</span></button><a id="download-svg" class="button button-outline" download>Download SVG <i data-icon="download"></i></a></div><p id="detail-source" class="detail-source"></p></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">The gallery uses JavaScript. All SVGs and documentation are also available in the <a href="https://github.com/Nour-yahyaoui/actix-icons">repository</a>.</div></noscript>
+</body>
+</html>

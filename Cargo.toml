@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/actix-icons"]
+resolver = "2"

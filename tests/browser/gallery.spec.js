@@ -1,0 +1,105 @@
+import { test, expect } from '@playwright/test';
+import { readFile } from 'node:fs/promises';
+
+test('browse, search, category/style filters, size, snippets, clipboard and downloads', async ({ page }, testInfo) => {
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text) => { window.__copied = text; } } }));
+  await page.goto('/');
+  await expect(page).toHaveTitle('Actix Icons — Small details. Endless possibilities.');
+  await expect(page.locator('.site-header .wordmark')).toHaveText('actixicons');
+  await expect(page.locator('script[src$="actix-icons.min.js"]')).toHaveCount(1);
+  expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
+  await expect(page.locator('.icon-card')).toHaveCount(64);
+  await expect(page.locator('#result-count')).toHaveText('2,144');
+  await expect(page.locator('.creator-credit')).toBeVisible();
+  await expect(page.locator('.creator-credit')).toContainText('Created by Nour Yahyaoui');
+  await expect(page.locator('.creator-credit a')).toHaveText('@Nour-yahyaoui');
+  await expect(page.locator('.creator-credit a')).toHaveAttribute('href', 'https://github.com/Nour-yahyaoui');
+  await expect(page.locator('[data-icon]:not(svg)')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  if (testInfo.project.name === 'desktop') await page.screenshot({ path: '.cache/gallery-desktop.png', fullPage: true });
+  else await page.screenshot({ path: '.cache/gallery-mobile.png', fullPage: true });
+  await page.getByRole('button', { name: 'Show more icons' }).click();
+  await expect(page.locator('.icon-card')).toHaveCount(128);
+  await page.locator('#search').fill('github');
+  await expect(page.locator('.icon-card')).toHaveCount(1);
+  await expect(page).toHaveURL(/q=github/);
+  await page.locator('.icon-card').click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await expect(page.locator('#detail-name')).toHaveText('github');
+  await page.getByRole('tab', { name: 'Rust', exact: true }).click();
+  await expect(page.locator('#detail-code')).toContainText('icons::github()');
+  await page.locator('#copy-code').click();
+  await expect.poll(() => page.evaluate(() => window.__copied)).toContain('icons::github()');
+  await page.getByRole('tab', { name: 'HTML', exact: true }).click();
+  await expect(page.locator('#detail-code')).toContainText('data-icon="github"');
+  const downloaded = page.waitForEvent('download');
+  await page.getByRole('link', { name: 'Download SVG' }).click();
+  const download = await downloaded;
+  expect(download.suggestedFilename()).toBe('github.svg');
+  expect(await readFile(await download.path(), 'utf8')).toContain('currentColor');
+  await page.getByRole('button', { name: 'Close icon details' }).click();
+  await page.locator('#search').fill('');
+  await page.locator('[data-category="ai"]').click();
+  await expect(page.locator('#result-count')).toHaveText('20');
+  await expect(page.locator('#category-heading')).toHaveText('AI & machine learning');
+  await page.locator('[data-category="all"]').click();
+  await page.locator('#style-filter').selectOption('filled');
+  await expect(page.locator('.icon-card')).toHaveCount(8);
+  await page.locator('#size').fill('36');
+  await expect(page.locator('#size-value')).toHaveText('36');
+  expect(await page.locator('.icon-card svg').first().evaluate((svg) => getComputedStyle(svg).width)).toBe('36px');
+  await page.locator('#search').fill('zzzz-no-matching-icons');
+  await expect(page.locator('#empty-state')).toBeVisible();
+  await page.getByRole('button', { name: 'Clear filters' }).click();
+  await expect(page.locator('#result-count')).toHaveText('2,144');
+  const themeButton = page.locator('.theme-toggle');
+  const previous = await page.locator('html').getAttribute('data-theme');
+  await themeButton.click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', previous === 'light' ? 'dark' : 'light');
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', previous === 'light' ? 'dark' : 'light');
+  expect(errors).toEqual([]);
+});
+
+test('raw HTML browser global and real direct SVG paths', async ({ page, request }) => {
+  await page.goto('/examples/raw-html.html');
+  await expect(page.locator('.toolbar svg')).toHaveCount(4);
+  await expect(page.locator('#result')).toHaveText('4 icons created');
+  await expect(page.locator('svg[data-icon="settings"]')).toHaveAttribute('width', '32');
+  await expect(page.locator('svg[data-icon="home"]')).toHaveAttribute('role', 'img');
+  await expect(page.locator('svg[data-icon="plus"]')).toHaveAttribute('aria-hidden', 'true');
+  await page.getByRole('button', { name: 'Run create() again' }).click();
+  await expect(page.locator('#result')).toHaveText('0 icons replaced on repeat');
+  for (const name of ['home', 'settings', 'github', 'heart-filled', 'a-arrow-down']) {
+    const response = await request.get(`/icons/${name}.svg`);
+    expect(response.status()).toBe(200);
+    expect(response.headers()['content-type']).toContain('image/svg+xml');
+    expect(await response.text()).toContain('viewBox="0 0 24 24"');
+  }
+  expect((await request.get('/icons/not-real.svg')).status()).toBe(404);
+  expect((await request.get('/assets/actix-icons.min.js')).headers()['content-type']).toContain('javascript');
+});
+
+test('deep links, keyboard controls, documentation and license content', async ({ page }, testInfo) => {
+  await page.goto('/?q=brain&category=ai&icon=brain-circuit');
+  await expect(page.locator('#icon-dialog')).toBeVisible();
+  await expect(page.locator('#detail-name')).toHaveText('brain-circuit');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#icon-dialog')).not.toBeVisible();
+  if (testInfo.project.name === 'desktop') {
+    await page.locator('body').click({ position: { x: 3, y: 300 } });
+    await page.keyboard.press('/');
+    await expect(page.locator('#search')).toBeFocused();
+  }
+  await page.goto('/documentation.html');
+  await expect(page.locator('#installation')).toContainText('Actix Icons');
+  await expect(page.locator('#rust')).toContainText('no_std');
+  await expect(page.locator('#publishing')).toContainText('not published');
+  await expect(page.locator('#license')).toContainText('Copyright (c) 2026 Lucide');
+  await expect(page.locator('#license')).toContainText('Cole Bemis');
+  const ids = await page.locator('[id]').evaluateAll((elements) => elements.map((element) => element.id));
+  expect(new Set(ids).size).toBe(ids.length);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
