@@ -1,4 +1,4 @@
-# Actix Icons
+# Actix-Icons
 
 **Small details. Endless possibilities.**
 
