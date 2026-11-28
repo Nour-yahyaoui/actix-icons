@@ -12,6 +12,9 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
   await expect(page.locator('.icon-card')).toHaveCount(64);
   await expect(page.locator('#result-count')).toHaveText('2,144');
+  await expect(page.locator('.site-header .version-pill')).toHaveText('v1.0.0 stable');
+  await expect(page.locator('.install-commands')).toContainText('npm install actix-icons');
+  await expect(page.locator('.install-commands')).toContainText('cargo add actix-icons');
   await expect(page.locator('.creator-credit')).toBeVisible();
   await expect(page.locator('.creator-credit')).toContainText('Created by Nour Yahyaoui');
   await expect(page.locator('.creator-credit a')).toHaveText('@Nour-yahyaoui');
@@ -96,7 +99,10 @@ test('deep links, keyboard controls, documentation and license content', async (
   await page.goto('/documentation.html');
   await expect(page.locator('#installation')).toContainText('Actix Icons');
   await expect(page.locator('#rust')).toContainText('no_std');
-  await expect(page.locator('#publishing')).toContainText('not published');
+  await expect(page.locator('#publishing')).toContainText('1.0.0 is published and ready to use');
+  await expect(page.locator('.release-note')).toContainText('Stable release 1.0.0');
+  await expect(page.locator('#installation')).toContainText('npm install actix-icons');
+  await expect(page.locator('#rust')).toContainText('cargo add actix-icons');
   await expect(page.locator('#license')).toContainText('Copyright (c) 2026 Lucide');
   await expect(page.locator('#license')).toContainText('Cole Bemis');
   const ids = await page.locator('[id]').evaluateAll((elements) => elements.map((element) => element.id));

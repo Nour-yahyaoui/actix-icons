@@ -2,11 +2,11 @@
 
 2,144 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather artwork; bundled ISC/MIT attribution must be retained.
 
-**Publication status:** 1.0.0 is prepared, not published or verified on npm/jsDelivr. The npm/CDN URLs below are the intended post-publication URLs, not a claim of availability. For local use, run `npm ci && npm run build` at the repository root. Serve `dist` or install the generated tarball described below.
+**Stable release 1.0.0 is published on [npm](https://www.npmjs.com/package/actix-icons).** Install it with `npm install actix-icons`, or use the versioned jsDelivr script below without installing any build tools.
 
 ## Plain HTML (no Node, npm or build tool)
 
-After publication:
+Include the published bundle and create your icons:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js"></script>
@@ -21,9 +21,7 @@ Run `create()` after placeholders exist (end of body, or after DOMContentLoaded)
 ## npm / JavaScript
 
 ```sh
-# After publication
 npm install actix-icons
-# Before publication: npm pack from packages/javascript, then install its tarball.
 ```
 
 ```js
@@ -81,19 +79,13 @@ Inline SVGs inherit `currentColor`. An external `<img>` SVG does **not** inherit
 
 ## Direct SVG / CDN
 
-The repository's SVGs can be used immediately through jsDelivr's GitHub CDN, without waiting for npm publication. The flat files are maintained in `packages/javascript/icons/`:
+Every SVG in the published package is available at a flat, versioned jsDelivr path:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alphaa-pixel/actix-icons@main/packages/javascript/icons/house.svg" width="24" height="24" alt="Home">
+<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg" width="24" height="24" alt="Home">
 ```
 
-For reproducible production deployments, replace `@main` with a reviewed Git tag or commit hash. The gallery's icon detail panel includes a **CDN** tab that generates this URL for each icon.
-
-After npm publication, each asset will also be available at a flat, versioned package path:
-
-```html
-<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/house.svg" width="24" height="24" alt="Home">
-```
+The gallery's icon detail panel includes a **CDN** tab that generates a versioned npm CDN URL for each icon. Pin a package version for reproducible production deployments.
 
 Versioned script: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js`.
 Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js` (convenient, not reproducible; pin a version for production). jsDelivr controls CDN caching. Self-hosted immutable version paths may use `Cache-Control: public, max-age=31536000, immutable`; never apply that policy to mutable latest URLs.

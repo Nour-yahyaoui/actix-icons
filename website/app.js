@@ -98,7 +98,7 @@
       case 'html': return `<i data-icon="${icon.name}" aria-hidden="true"></i>\n<script>ActixIcons.create();</script>`;
       case 'rust': return `use actix_icons::icons;\n\nlet icon = icons::${icon.rustName}();\nprintln!("{}", icon);`;
       case 'js': return `import svg from 'actix-icons/icon/${icon.name}';\nimport { createIconFromSvg } from 'actix-icons/core';\n\ndocument.body.append(createIconFromSvg(svg));`;
-      case 'cdn': return `<img src="https://cdn.jsdelivr.net/gh/alphaa-pixel/actix-icons@main/packages/javascript/icons/${icon.name}.svg" width="24" height="24" alt="${icon.name}">`;
+      case 'cdn': return `<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/${icon.name}.svg" width="24" height="24" alt="${icon.name}">`;
       default: return ActixIcons.get(icon.name);
     }
   }

@@ -1,6 +1,6 @@
-# 1.0.0 local validation report
+# 1.0.0 validation and release report
 
-Date: **2026-11-27 (UTC)**. This records local implementation checks, not registry publication, external CDN verification, a hosted deployment or a completed GitHub Actions run.
+Local validation date: **2026-11-27 (UTC)**. The check results below record the original implementation validation, not a rerun after every documentation edit. Publication was subsequently completed and both registry packages were verified; see the release verification section below.
 
 ## Collection
 
@@ -55,15 +55,14 @@ With the pinned esbuild version:
 
 The restricted sandbox does not initially include Rust or a browser and cannot reach the usual Rust/Playwright binary-download hosts. Temporary toolchains/browser components were provisioned from npm mirrors into ignored caches; browser shared libraries were supplied locally. None are runtime dependencies or committed project artifacts. Standard CI installs Rust and Playwright through their normal setup tools.
 
-This report records local checks, not the current status of remote GitHub Actions runs. The Rust 1.70 minimum-version job is configured, **not locally exercised**; check the normal CI matrix before a public release. Stable 1.85.1 checks above have been run locally.
+This report records local checks, not the current status of remote GitHub Actions runs. The Rust 1.70 minimum-version job is configured, **not locally exercised**; check the normal CI matrix when preparing subsequent releases. Stable 1.85.1 checks above have been run locally.
 
-## External release status and remaining actions
+## Published release verification
 
-- `npm view actix-icons name version` returned **E404** on this date. This does not reserve the name or prove publication rights.
-- `npm whoami` returned **ENEEDAUTH**. This environment is not authenticated to npm; no npm publication was attempted.
-- Cargo/crates.io publication and package-name ownership have not been verified.
-- No public jsDelivr URL is claimed live. The sandbox's outbound-host restrictions prevent external CDN/crates.io verification here.
-- A local live preview runs on port 3000; that is **not** a claimed production website deployment.
-- A static-host build and root `vercel.json` are ready; no hosted project was created or deployed.
+- **npm 1.0.0 is published:** [actix-icons on npm](https://www.npmjs.com/package/actix-icons). The published tarball was downloaded and its SHA-512 integrity checked against the registry metadata. The package owner also verified installation.
+- **crates.io 1.0.0 is published:** [actix-icons on crates.io](https://crates.io/crates/actix-icons). The package owner downloaded and compiled a consumer using the registry crate, then successfully rendered SVG markup with `icons::home()` and `get("settings")`.
+- **GitHub v1.0.0 is released:** [release notes and source downloads](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0).
+- Consumers can install immediately with `npm install actix-icons` or `cargo add actix-icons`. The versioned jsDelivr URLs in the JavaScript guide serve assets from the npm package.
+- Website deployment is managed separately by the site owner and is not a prerequisite for using either package.
 
-See [Publishing](PUBLISHING.md) for authentication/approval, name/ownership checks, exact publish commands, CDN verification, independent consumer tests and the final release-announcement checklist. No credentials, tokens or secrets are committed.
+See [Release maintenance](PUBLISHING.md) for future-release checks and publishing commands. No credentials, tokens or secrets are committed.

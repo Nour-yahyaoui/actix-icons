@@ -2,9 +2,9 @@
 
 All notable changes are documented here. This project follows semantic versioning.
 
-## 1.0.0 — Unreleased
+## 1.0.0
 
-Initial release candidate. Prepared in the repository; not published to npm or crates.io and not verified on jsDelivr.
+Initial stable release, published on [npm](https://www.npmjs.com/package/actix-icons) and [crates.io](https://crates.io/crates/actix-icons). Use the JavaScript bundle and individual SVGs through jsDelivr, or install either package directly. [GitHub release and source downloads](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0).
 
 ### Collection
 
