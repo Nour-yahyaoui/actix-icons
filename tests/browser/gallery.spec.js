@@ -12,7 +12,7 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
   await expect(page.locator('.icon-card')).toHaveCount(64);
   await expect(page.locator('#result-count')).toHaveText('2,144');
-  await expect(page.locator('.version-pill')).toHaveText('v1.0.0 stable');
+  await expect(page.locator('.site-header .version-pill')).toHaveText('v1.0.0 stable');
   await expect(page.locator('.install-commands')).toContainText('npm install actix-icons');
   await expect(page.locator('.install-commands')).toContainText('cargo add actix-icons');
   await expect(page.locator('.creator-credit')).toBeVisible();
