@@ -4,7 +4,7 @@
 
 A real, multi-platform icon library with **2,144 distinct icons**, **25 categories**, canonical SVG artwork, a dependency-free Rust crate, JavaScript/HTML distributions, and a searchable static gallery.
 
-> **1.0.0 release candidate — not yet published.** The Cargo/npm/CDN commands below describe the prepared release. Public registry publication, jsDelivr availability and a hosted website have **not** been verified. Use the checkout, local packages or self-hosted assets now. See [Publishing](docs/PUBLISHING.md) for exact maintainer steps.
+> **Stable release 1.0.0 is available now.** Install **`actix-icons`** from [npm](https://www.npmjs.com/package/actix-icons) or [crates.io](https://crates.io/crates/actix-icons), or use the versioned jsDelivr script directly in HTML. See the [GitHub release](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0) for release notes and source downloads.
 
 ## What's included
 
@@ -18,7 +18,7 @@ A real, multi-platform icon library with **2,144 distinct icons**, **25 categori
 
 `home` aliases `house`; `clock-4` aliases `clock` (the upstream artwork is identical). Aliases work across distributions but are **not** counted as distinct icons.
 
-## Try the actual project locally
+## Develop the gallery locally
 
 Development requirements: **Node 20+**, npm, **Python 3.10+**, and **Rust 1.70+** with rustfmt/clippy. Consumers of the Rust crate do not need Node or Python. Plain-HTML consumers do not need a build system.
 
@@ -36,14 +36,14 @@ The development/static server binds to `0.0.0.0:3000`, accepts preview hosts, an
 
 ## Rust
 
-After publication:
+Add the published crate to your application:
 
 ```toml
 [dependencies]
 actix-icons = "1.0"
 ```
 
-Before publication, use `actix-icons = { path = "/path/to/actix-icons/crates/actix-icons" }`, or the repository Git URL pinned to a reviewed revision.
+Or run `cargo add actix-icons`. The crate is available on [crates.io](https://crates.io/crates/actix-icons), with API documentation on [docs.rs](https://docs.rs/actix-icons).
 
 ```rust
 use actix_icons::{get, icons};
@@ -62,7 +62,7 @@ fn main() {
 
 ## Plain HTML — no Node, npm or framework
 
-After npm publication, the intended jsDelivr integration is:
+Use the published browser bundle directly from jsDelivr:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js"></script>
@@ -74,17 +74,17 @@ After npm publication, the intended jsDelivr integration is:
 </script>
 ```
 
-**Today:** self-host `packages/javascript/dist/actix-icons.min.js` and use that local script URL. The [raw HTML example](examples/raw-html.html) runs in the built website. Repeated `create()` calls skip rendered SVGs and unknown names. Safe CSS classes, IDs, `data-*` and ARIA attributes are preserved.
+You can also self-host `dist/actix-icons.min.js` from the npm package. The [raw HTML example](examples/raw-html.html) demonstrates self-hosting in the built website. Repeated `create()` calls skip rendered SVGs and unknown names. Safe CSS classes, IDs, `data-*` and ARIA attributes are preserved.
 
 ## JavaScript / TypeScript
 
-After publication: `npm install actix-icons`. Before publication:
+Install the published package:
 
 ```sh
-mkdir -p .cache
-npm pack --workspace actix-icons --pack-destination .cache
-# In your application, npm install /path/to/actix-icons/.cache/actix-icons-1.0.0.tgz
+npm install actix-icons
 ```
+
+For an exact version, use `npm install actix-icons@1.0.0`. No registry login is needed to install the public package.
 
 ```js
 import { create, get, createIcon } from 'actix-icons';
@@ -107,7 +107,7 @@ The full browser entry includes the complete collection (~827 KB raw / ~108 KB g
 
 ## Direct SVG & CDN
 
-Prepared post-publication paths:
+Use versioned jsDelivr URLs for the published package:
 
 ```html
 <img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg"
@@ -119,7 +119,7 @@ Prepared post-publication paths:
 - Searchable catalog: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/catalog.json`
 - Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js` (pin versions in production).
 
-Inline SVG inherits CSS `color`. External SVGs loaded with `<img>` **do not** inherit parent text color; use inline SVG or CSS masks for that behavior. jsDelivr distributes npm releases automatically; no separate CDN upload is required. These URLs are not claimed live until publication and verification.
+Inline SVG inherits CSS `color`. External SVGs loaded with `<img>` **do not** inherit parent text color; use inline SVG or CSS masks for that behavior. jsDelivr distributes npm releases automatically; no separate CDN upload is required. Pin `@1.0.0` for reproducible production integrations.
 
 ## Accessibility
 
@@ -135,7 +135,7 @@ Arrows & navigation · Actions & interactions · Interface & layout · Files & f
 icons/<category>/          Canonical SVGs (source of truth)
 metadata/collection.json  Per-icon metadata, provenance, aliases and pinned notices
 metadata/index.json       Generated search/API catalog
-crates/actix-icons/        Standalone, package-ready Rust crate
+crates/actix-icons/        Published, standalone Rust crate
 packages/javascript/      npm package, flat SVGs, ESM/CJS/IIFE/types
 website/                  Static gallery and documentation template
 scripts/                  Import, validate, generate, bundle, pack-check and serve

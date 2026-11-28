@@ -2,16 +2,11 @@
 
 2,144 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, `no_std` compatible. Artwork derives from Lucide and Feather, with full notices included.
 
-**Release status:** version 1.0.0 is prepared in the repository, not yet published or verified on crates.io. The registry command below applies after publication. Today use the local path or this repository's Git URL.
+**Stable release 1.0.0 is published on [crates.io](https://crates.io/crates/actix-icons).** Add it with `cargo add actix-icons`, or include this dependency in your Cargo manifest:
 
 ```toml
 [dependencies]
-# After publication:
 actix-icons = "1.0"
-# Before publication, from a checkout:
-# actix-icons = { path = "crates/actix-icons" }
-# Or use the repository (pin a reviewed revision in production):
-# actix-icons = { git = "https://github.com/Nour-yahyaoui/actix-icons" }
 ```
 
 ```rust
@@ -27,6 +22,8 @@ fn main() {
     assert!(get("unknown-icon").is_none());
 }
 ```
+
+The crate returns SVG markup; it does not open a GUI or draw icons in the terminal. Insert the SVG into an HTML view, render it with an SVG-capable UI framework, or save `icon.svg()` to an SVG file. Full API documentation is available on [docs.rs](https://docs.rs/actix-icons).
 
 ## API
 
