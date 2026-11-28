@@ -23,7 +23,7 @@
     "@playwright/test": "1.56.1",
     "esbuild": "0.25.12",
     "jsdom": "26.1.0",
-    "marked": "16.4.2",
+    "marked": "18.3.0",
     "typescript": "5.9.3"
   }
 }
