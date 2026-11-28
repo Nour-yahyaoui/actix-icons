@@ -41,7 +41,24 @@ jobs:
         env:
           RUSTDOCFLAGS: -D warnings
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
+      - name: Install Chromium and system dependencies
+        shell: bash
+        run: |
+          log="$RUNNER_TEMP/playwright-install.log"
+          if npx playwright install --with-deps chromium >"$log" 2>&1; then
+            cat "$log"
+          else
+            cat "$log"
+            # Surface setup errors through the Checks API as well as archived logs.
+            python3 - "$log" <<'PY'
+          import pathlib
+          import sys
+          for line in pathlib.Path(sys.argv[1]).read_text().splitlines()[-30:]:
+              escaped = line.replace('%', '%25').replace('\r', '%0D')
+              print(f'::error title=Chromium installation failed::{escaped}')
+          PY
+            exit 1
+          fi
       - run: npm run test:browser
       - name: Pack, inspect and consume real npm and Cargo archives
         run: npm run check:packages
