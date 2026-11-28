@@ -1,0 +1,20 @@
+[package]
+name = "acitx-icons"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "2,144 consistent SVG icons: compile-time embedding, typed accessors and zero dependencies"
+authors = ["Acitx Icons contributors"]
+license = "MIT AND ISC"
+repository = "https://github.com/Nour-yahyaoui/actix-icons"
+homepage = "https://github.com/Nour-yahyaoui/actix-icons"
+documentation = "https://docs.rs/acitx-icons"
+readme = "README.md"
+keywords = ["icons", "svg", "ui", "web", "no-std"]
+categories = ["no-std", "web-programming", "gui"]
+include = ["src/**", "icons/*.svg", "licenses/**", "tests/**", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md", "Cargo.toml"]
+
+[dependencies]
+
+[package.metadata.docs.rs]
+all-features = true

@@ -1,0 +1,66 @@
+name: Validate library and release artifacts
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  full-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - run: npm ci
+      - name: Validate canonical assets and reproducible generated outputs
+        run: npm run validate
+      - run: npm test
+      - run: npm run test:types
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --workspace --all-targets --offline -- -D warnings
+      - run: cargo check --workspace --offline
+      - run: cargo test --workspace --offline
+      - run: cargo doc --workspace --no-deps --offline
+        env:
+          RUSTDOCFLAGS: -D warnings
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - name: Pack, inspect and consume real npm and Cargo archives
+        run: npm run check:packages
+      - name: Ensure builds did not change tracked generated files
+        run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-failure-traces
+          path: test-results/
+          if-no-files-found: ignore
+
+  minimum-rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.70.0'
+      - run: cargo check --workspace --locked --offline
+      - run: cargo test --workspace --locked --offline

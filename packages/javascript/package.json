@@ -1,0 +1,40 @@
+{
+  "name": "acitx-icons",
+  "version": "1.0.0",
+  "description": "2,144 consistent SVG icons for HTML, JavaScript, React, Vue and Rust. Zero runtime dependencies.",
+  "type": "module",
+  "main": "./dist/acitx-icons.cjs",
+  "module": "./dist/acitx-icons.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/acitx-icons.min.js",
+  "jsdelivr": "./dist/acitx-icons.min.js",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/acitx-icons.js",
+      "require": "./dist/acitx-icons.cjs"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js",
+      "require": "./dist/core.cjs"
+    },
+    "./icon/*": {
+      "types": "./dist/icon.d.ts",
+      "import": "./dist/icons/*.js"
+    },
+    "./icons/*.svg": "./icons/*.svg",
+    "./catalog.json": "./catalog.json",
+    "./package.json": "./package.json",
+    "./dist/*": "./dist/*"
+  },
+  "files": ["dist", "icons", "licenses", "catalog.json", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "license": "MIT AND ISC",
+  "repository": { "type": "git", "url": "git+https://github.com/Nour-yahyaoui/actix-icons.git", "directory": "packages/javascript" },
+  "homepage": "https://github.com/Nour-yahyaoui/actix-icons#readme",
+  "bugs": { "url": "https://github.com/Nour-yahyaoui/actix-icons/issues" },
+  "keywords": ["icons", "svg", "html", "lucide", "acitx", "react", "vue", "rust"],
+  "engines": { "node": ">=18" },
+  "publishConfig": { "access": "public" }
+}
