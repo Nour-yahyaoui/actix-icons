@@ -4,7 +4,7 @@
 //! Artwork is derived from Lucide and Feather; see the bundled third-party notices.
 //!
 //! ```
-//! use acitx_icons::{get, icons};
+//! use actix_icons::{get, icons};
 //!
 //! let home = icons::home();
 //! assert!(home.svg().contains("viewBox=\"0 0 24 24\""));
@@ -80,8 +80,8 @@ impl AsRef<str> for Icon {
 /// `home` resolves to `house`; `clock-4` resolves to `clock`. Unknown names return `None`.
 ///
 /// ```
-/// assert!(acitx_icons::get("github").is_some());
-/// assert!(acitx_icons::get("Settings").is_none());
+/// assert!(actix_icons::get("github").is_some());
+/// assert!(actix_icons::get("Settings").is_none());
 /// ```
 pub fn get(name: &str) -> Option<Icon> {
     let canonical = generated::resolve_alias(name);

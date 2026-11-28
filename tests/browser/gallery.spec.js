@@ -6,6 +6,10 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   page.on('pageerror', (error) => errors.push(error.message));
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text) => { window.__copied = text; } } }));
   await page.goto('/');
+  await expect(page).toHaveTitle('Actix Icons — Small details. Endless possibilities.');
+  await expect(page.locator('.site-header .wordmark')).toHaveText('actixicons');
+  await expect(page.locator('script[src$="actix-icons.min.js"]')).toHaveCount(1);
+  expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
   await expect(page.locator('.icon-card')).toHaveCount(64);
   await expect(page.locator('#result-count')).toHaveText('2,144');
   await expect(page.locator('.creator-credit')).toBeVisible();
@@ -75,7 +79,7 @@ test('raw HTML browser global and real direct SVG paths', async ({ page, request
     expect(await response.text()).toContain('viewBox="0 0 24 24"');
   }
   expect((await request.get('/icons/not-real.svg')).status()).toBe(404);
-  expect((await request.get('/assets/acitx-icons.min.js')).headers()['content-type']).toContain('javascript');
+  expect((await request.get('/assets/actix-icons.min.js')).headers()['content-type']).toContain('javascript');
 });
 
 test('deep links, keyboard controls, documentation and license content', async ({ page }, testInfo) => {
@@ -90,7 +94,7 @@ test('deep links, keyboard controls, documentation and license content', async (
     await expect(page.locator('#search')).toBeFocused();
   }
   await page.goto('/documentation.html');
-  await expect(page.locator('#installation')).toContainText('Acitx Icons');
+  await expect(page.locator('#installation')).toContainText('Actix Icons');
   await expect(page.locator('#rust')).toContainText('no_std');
   await expect(page.locator('#publishing')).toContainText('not published');
   await expect(page.locator('#license')).toContainText('Copyright (c) 2026 Lucide');

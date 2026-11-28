@@ -1,6 +1,6 @@
-import library, { get, create, createIcon, names, type IconName } from 'acitx-icons';
-import { createIconFromSvg, createLibrary } from 'acitx-icons/core';
-import home from 'acitx-icons/icon/home';
+import library, { get, create, createIcon, names, type IconName } from 'actix-icons';
+import { createIconFromSvg, createLibrary } from 'actix-icons/core';
+import home from 'actix-icons/icon/home';
 
 const name: IconName = 'home';
 const canonical: IconName = 'brain-circuit';

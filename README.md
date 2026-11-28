@@ -1,4 +1,4 @@
-# Acitx Icons
+# Actix Icons
 
 **Small details. Endless possibilities.**
 
@@ -10,8 +10,8 @@ A real, multi-platform icon library with **2,144 distinct icons**, **25 categori
 
 - **2,123 unique Lucide outlines**, 13 Feather brand marks and eight filled adaptations. Reviewed ISC/MIT sources; no random/generated filler.
 - 24 × 24 SVGs, stroke width 2, rounded joins/caps and `currentColor`.
-- `acitx-icons` Rust crate: compile-time assets, `no_std`, no dependencies, no allocations, typed functions and dynamic lookup.
-- `acitx-icons` JavaScript package: ESM, CommonJS, browser global, TypeScript declarations, DOM replacement, accessibility defaults, per-icon modules and a standalone core.
+- `actix-icons` Rust crate: compile-time assets, `no_std`, no dependencies, no allocations, typed functions and dynamic lookup.
+- `actix-icons` JavaScript package: ESM, CommonJS, browser global, TypeScript declarations, DOM replacement, accessibility defaults, per-icon modules and a standalone core.
 - Flat, CDN-ready SVG paths, deterministic metadata and an offline-capable runtime.
 - Gallery: name/tag search, 25 category filters, filled/outline filters, preview size, light/dark themes, copy SVG/HTML/Rust/JS and direct SVG downloads.
 - Reproducible generation, strict SVG/license validation, exhaustive SDK tests, real-browser tests and archive/isolated-consumer checks.
@@ -40,13 +40,13 @@ After publication:
 
 ```toml
 [dependencies]
-acitx-icons = "1.0"
+actix-icons = "1.0"
 ```
 
-Before publication, use `acitx-icons = { path = "/path/to/actix-icons/crates/acitx-icons" }`, or the repository Git URL pinned to a reviewed revision.
+Before publication, use `actix-icons = { path = "/path/to/actix-icons/crates/actix-icons" }`, or the repository Git URL pinned to a reviewed revision.
 
 ```rust
-use acitx_icons::{get, icons};
+use actix_icons::{get, icons};
 
 fn main() {
     let home = icons::home();
@@ -65,29 +65,29 @@ fn main() {
 After npm publication, the intended jsDelivr integration is:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/dist/acitx-icons.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js"></script>
 <i data-icon="home"></i>
 <i data-icon="settings" data-size="32" aria-label="Settings"></i>
 <i data-icon="github" class="toolbar-icon"></i>
 <script>
-  AcitxIcons.create();
+  ActixIcons.create();
 </script>
 ```
 
-**Today:** self-host `packages/javascript/dist/acitx-icons.min.js` and use that local script URL. The [raw HTML example](examples/raw-html.html) runs in the built website. Repeated `create()` calls skip rendered SVGs and unknown names. Safe CSS classes, IDs, `data-*` and ARIA attributes are preserved.
+**Today:** self-host `packages/javascript/dist/actix-icons.min.js` and use that local script URL. The [raw HTML example](examples/raw-html.html) runs in the built website. Repeated `create()` calls skip rendered SVGs and unknown names. Safe CSS classes, IDs, `data-*` and ARIA attributes are preserved.
 
 ## JavaScript / TypeScript
 
-After publication: `npm install acitx-icons`. Before publication:
+After publication: `npm install actix-icons`. Before publication:
 
 ```sh
 mkdir -p .cache
-npm pack --workspace acitx-icons --pack-destination .cache
-# In your application, npm install /path/to/actix-icons/.cache/acitx-icons-1.0.0.tgz
+npm pack --workspace actix-icons --pack-destination .cache
+# In your application, npm install /path/to/actix-icons/.cache/actix-icons-1.0.0.tgz
 ```
 
 ```js
-import { create, get, createIcon } from 'acitx-icons';
+import { create, get, createIcon } from 'actix-icons';
 
 create({ selector: '[data-icon]', size: 24 });
 const svg = get('home'); // raw SVG string, SSR-safe; undefined if missing
@@ -98,8 +98,8 @@ if (element) document.body.append(element);
 For small bundles, import **only one icon plus the standalone renderer**:
 
 ```js
-import home from 'acitx-icons/icon/home';
-import { createIconFromSvg } from 'acitx-icons/core';
+import home from 'actix-icons/icon/home';
+import { createIconFromSvg } from 'actix-icons/core';
 document.body.append(createIconFromSvg(home, { size: '1.25em', label: 'Home' }));
 ```
 
@@ -110,14 +110,14 @@ The full browser entry includes the complete collection (~827 KB raw / ~108 KB g
 Prepared post-publication paths:
 
 ```html
-<img src="https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/home.svg"
+<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg"
      alt="Home" width="24" height="24">
 ```
 
-- Browser bundle: `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/dist/acitx-icons.min.js`
-- Individual SVG: `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/settings.svg`
-- Searchable catalog: `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/catalog.json`
-- Floating latest: `https://cdn.jsdelivr.net/npm/acitx-icons/dist/acitx-icons.min.js` (pin versions in production).
+- Browser bundle: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js`
+- Individual SVG: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/settings.svg`
+- Searchable catalog: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/catalog.json`
+- Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js` (pin versions in production).
 
 Inline SVG inherits CSS `color`. External SVGs loaded with `<img>` **do not** inherit parent text color; use inline SVG or CSS masks for that behavior. jsDelivr distributes npm releases automatically; no separate CDN upload is required. These URLs are not claimed live until publication and verification.
 
@@ -135,7 +135,7 @@ Arrows & navigation · Actions & interactions · Interface & layout · Files & f
 icons/<category>/          Canonical SVGs (source of truth)
 metadata/collection.json  Per-icon metadata, provenance, aliases and pinned notices
 metadata/index.json       Generated search/API catalog
-crates/acitx-icons/        Standalone, package-ready Rust crate
+crates/actix-icons/        Standalone, package-ready Rust crate
 packages/javascript/      npm package, flat SVGs, ESM/CJS/IIFE/types
 website/                  Static gallery and documentation template
 scripts/                  Import, validate, generate, bundle, pack-check and serve
@@ -175,4 +175,4 @@ npm run check:packages
 
 Library code: [MIT](LICENSE). Artwork: Lucide **1.82.0** (ISC, including Feather-derived MIT artwork), Feather **4.29.2** (MIT), and eight credited filled adaptations. Full original copyright/license notices are preserved in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/) and **both release packages**. This is a curated distribution of upstream artwork, not a claim of original authorship. Brand marks remain trademarks of their respective owners.
 
-The repository is named `actix-icons`; the requested library and registry package name is intentionally **`acitx-icons`** (Acitx Icons). It is not affiliated with the Actix web framework.
+**Actix Icons** uses **`actix-icons`** for both npm and Cargo, `actix_icons` for Rust imports, and `ActixIcons` for the browser global. It is not affiliated with the Actix web framework.

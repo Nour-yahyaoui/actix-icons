@@ -33,7 +33,7 @@
       button.dataset.category = category;
       button.setAttribute('aria-pressed', String(category === state.category));
       button.title = label;
-      const icon = AcitxIcons.createIcon(categoryIcons[category]);
+      const icon = ActixIcons.createIcon(categoryIcons[category]);
       if (icon) button.append(icon);
       const text = document.createElement('span');
       text.className = 'category-label';
@@ -60,7 +60,7 @@
       card.dataset.iconName = icon.name;
       card.setAttribute('aria-label', `View ${icon.name} icon`);
       card.title = icon.name;
-      const preview = AcitxIcons.createIcon(icon.name);
+      const preview = ActixIcons.createIcon(icon.name);
       const name = document.createElement('span');
       name.textContent = icon.name;
       const plus = document.createElement('span');
@@ -95,10 +95,10 @@
   function snippet() {
     const icon = state.selected;
     switch (state.format) {
-      case 'html': return `<i data-icon="${icon.name}" aria-hidden="true"></i>\n<script>AcitxIcons.create();</script>`;
-      case 'rust': return `use acitx_icons::icons;\n\nlet icon = icons::${icon.rustName}();\nprintln!("{}", icon);`;
-      case 'js': return `import svg from 'acitx-icons/icon/${icon.name}';\nimport { createIconFromSvg } from 'acitx-icons/core';\n\ndocument.body.append(createIconFromSvg(svg));`;
-      default: return AcitxIcons.get(icon.name);
+      case 'html': return `<i data-icon="${icon.name}" aria-hidden="true"></i>\n<script>ActixIcons.create();</script>`;
+      case 'rust': return `use actix_icons::icons;\n\nlet icon = icons::${icon.rustName}();\nprintln!("{}", icon);`;
+      case 'js': return `import svg from 'actix-icons/icon/${icon.name}';\nimport { createIconFromSvg } from 'actix-icons/core';\n\ndocument.body.append(createIconFromSvg(svg));`;
+      default: return ActixIcons.get(icon.name);
     }
   }
   function code() {
@@ -117,14 +117,14 @@
     $('#detail-name').textContent = icon.name;
     $('#detail-category').textContent = icon.categories.map((category) => catalog.categories[category]).join(' · ');
     $('#detail-style').textContent = icon.style;
-    $('#detail-preview').replaceChildren(AcitxIcons.createIcon(icon.name));
+    $('#detail-preview').replaceChildren(ActixIcons.createIcon(icon.name));
     $('#detail-tags').replaceChildren(...icon.tags.slice(0, 9).map((tag) => {
       const span = document.createElement('span'); span.textContent = tag; return span;
     }));
     $('#download-svg').href = `./icons/${icon.name}.svg`;
     $('#download-svg').download = `${icon.name}.svg`;
     const source = catalog.sources[icon.source];
-    $('#detail-source').textContent = `Artwork: ${icon.source === 'lucide' ? 'Lucide' : 'Feather'} ${source.version} · ${source.license}. ${icon.style === 'filled' ? 'Filled adaptation by Acitx. ' : ''}Retain third-party notices when redistributing.`;
+    $('#detail-source').textContent = `Artwork: ${icon.source === 'lucide' ? 'Lucide' : 'Feather'} ${source.version} · ${source.license}. ${icon.style === 'filled' ? 'Filled adaptation by Actix. ' : ''}Retain third-party notices when redistributing.`;
     code();
     updateUrl();
     dialog.showModal();

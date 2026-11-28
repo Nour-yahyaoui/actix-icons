@@ -1,4 +1,4 @@
-# Acitx Icons · Rust
+# Actix Icons · Rust
 
 2,144 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, `no_std` compatible. Artwork derives from Lucide and Feather, with full notices included.
 
@@ -7,15 +7,15 @@
 ```toml
 [dependencies]
 # After publication:
-acitx-icons = "1.0"
+actix-icons = "1.0"
 # Before publication, from a checkout:
-# acitx-icons = { path = "crates/acitx-icons" }
+# actix-icons = { path = "crates/actix-icons" }
 # Or use the repository (pin a reviewed revision in production):
-# acitx-icons = { git = "https://github.com/Nour-yahyaoui/actix-icons" }
+# actix-icons = { git = "https://github.com/Nour-yahyaoui/actix-icons" }
 ```
 
 ```rust
-use acitx_icons::{get, icons};
+use actix_icons::{get, icons};
 
 fn main() {
     let home = icons::home();

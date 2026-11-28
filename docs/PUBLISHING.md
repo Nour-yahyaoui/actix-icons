@@ -4,7 +4,7 @@
 
 No npm or crates.io credentials have been requested or stored. Neither package has been published by this project session. No registry ownership, public CDN accessibility or hosted website deployment is claimed. jsDelivr serves the **npm package after npm publication**; a local tarball or GitHub repository is not an npm release.
 
-Before publishing, check that `acitx-icons` is available in both registries or that your account has ownership. A prepared name is not a reservation. If it is taken, coordinate ownership or update every package name/example/versioned URL consistently before release. The repository spelling is `actix-icons`; the requested product and package spelling is **Acitx / acitx-icons**.
+Before publishing, check that `actix-icons` is available in both registries or that your account has ownership. A prepared name is not a reservation. If it is taken, coordinate ownership or update every package name/example/versioned URL consistently before release. Use **Actix Icons** for the product name and **`actix-icons`** for both registries; Rust imports use `actix_icons`, and the browser global is `ActixIcons`.
 
 ## 1. Validate a clean checkout
 
@@ -35,7 +35,7 @@ Use your own authenticated npm CLI (interactive login or an authorized trusted p
 
 ```sh
 npm whoami
-npm view acitx-icons name version maintainers
+npm view actix-icons name version maintainers
 # E404 may mean the name is available; verify in the registry UI as well.
 cd packages/javascript
 npm pack --dry-run
@@ -50,34 +50,34 @@ An E404 is not evidence of ownership; a name may still be blocked by policy. Pub
 Authenticate your Cargo CLI locally or set up trusted publishing using credentials stored only in the deployment platform's secret store. Then:
 
 ```sh
-cargo publish -p acitx-icons --dry-run
-cargo publish -p acitx-icons
+cargo publish -p actix-icons --dry-run
+cargo publish -p actix-icons
 ```
 
-Check the archive from `cargo package --list -p acitx-icons`. No source path outside the packaged crate is required. The actual package includes all embedded assets and notices; downstream compilation requires neither a generator nor network access for runtime icon use.
+Check the archive from `cargo package --list -p actix-icons`. No source path outside the packaged crate is required. The actual package includes all embedded assets and notices; downstream compilation requires neither a generator nor network access for runtime icon use.
 
 ## 4. Verify public artifacts and CDN (required)
 
 Only **after successful npm publication**, independently verify HTTP status, MIME types and actual content:
 
 ```sh
-npm view acitx-icons@1.0.0 version dist.integrity
-curl -fI 'https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/dist/acitx-icons.min.js'
-curl -fL 'https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/home.svg'
-curl -fL 'https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/settings.svg'
-curl -fL 'https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/github.svg'
-curl -fI 'https://crates.io/api/v1/crates/acitx-icons/1.0.0/download'
+npm view actix-icons@1.0.0 version dist.integrity
+curl -fI 'https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js'
+curl -fL 'https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg'
+curl -fL 'https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/settings.svg'
+curl -fL 'https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/github.svg'
+curl -fI 'https://crates.io/api/v1/crates/actix-icons/1.0.0/download'
 ```
 
 Open `examples/raw-html.html` with its script URL changed to the pinned public CDN URL and verify replacement, styling, repeat calls and accessibility. Test an npm install and a Cargo consumer outside this repository. Allow for normal registry/CDN propagation, but do not declare success until the URLs and contents are confirmed. Network access in this build sandbox is restricted; external CDN/crates.io verification must run in an environment with access to those hosts.
 
 Versioned paths:
 
-- `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/dist/acitx-icons.min.js`
-- `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/icons/home.svg`
-- `https://cdn.jsdelivr.net/npm/acitx-icons@1.0.0/catalog.json`
+- `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js`
+- `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg`
+- `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/catalog.json`
 
-Floating latest: `https://cdn.jsdelivr.net/npm/acitx-icons/dist/acitx-icons.min.js` (not recommended for reproducible production builds). CDN caching is managed by jsDelivr. For self-hosting, apply long immutable cache headers only to immutable version paths; keep the gallery and mutable assets revalidated. Do not add `immutable` to mutable `/icons` or unversioned script URLs.
+Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js` (not recommended for reproducible production builds). CDN caching is managed by jsDelivr. For self-hosting, apply long immutable cache headers only to immutable version paths; keep the gallery and mutable assets revalidated. Do not add `immutable` to mutable `/icons` or unversioned script URLs.
 
 ## 5. Website deployment (optional)
 

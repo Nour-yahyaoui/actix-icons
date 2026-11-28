@@ -55,11 +55,11 @@ With the pinned esbuild version:
 
 The restricted sandbox does not initially include Rust or a browser and cannot reach the usual Rust/Playwright binary-download hosts. Temporary toolchains/browser components were provisioned from npm mirrors into ignored caches; browser shared libraries were supplied locally. None are runtime dependencies or committed project artifacts. Standard CI installs Rust and Playwright through their normal setup tools.
 
-The GitHub Actions workflow is prepared, but **has not been run remotely in this session**. The Rust 1.70 minimum-version job is configured, **not locally exercised**; rerun the normal CI matrix before a public release. Stable 1.85.1 checks above have been run locally.
+This report records local checks, not the current status of remote GitHub Actions runs. The Rust 1.70 minimum-version job is configured, **not locally exercised**; check the normal CI matrix before a public release. Stable 1.85.1 checks above have been run locally.
 
 ## External release status and remaining actions
 
-- `npm view acitx-icons name version` returned **E404** on this date. This does not reserve the name or prove publication rights.
+- `npm view actix-icons name version` returned **E404** on this date. This does not reserve the name or prove publication rights.
 - `npm whoami` returned **ENEEDAUTH**. This environment is not authenticated to npm; no npm publication was attempted.
 - Cargo/crates.io publication and package-name ownership have not been verified.
 - No public jsDelivr URL is claimed live. The sandbox's outbound-host restrictions prevent external CDN/crates.io verification here.

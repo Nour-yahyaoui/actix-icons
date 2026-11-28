@@ -5,17 +5,17 @@ import { createRequire } from 'node:module';
 import vm from 'node:vm';
 import { gzipSync } from 'node:zlib';
 import { JSDOM } from 'jsdom';
-import * as icons from '../packages/javascript/dist/acitx-icons.js';
+import * as icons from '../packages/javascript/dist/actix-icons.js';
 import home from '../packages/javascript/dist/icons/home.js';
 import { createIconFromSvg, createLibrary } from '../packages/javascript/dist/core.js';
 
-const browserBundle = await readFile('packages/javascript/dist/acitx-icons.min.js', 'utf8');
+const browserBundle = await readFile('packages/javascript/dist/actix-icons.min.js', 'utf8');
 const catalog = JSON.parse(await readFile('metadata/index.json', 'utf8'));
 const dom = (html = '') => new JSDOM(`<!doctype html><html><body>${html}</body></html>`);
 
 test('all SVGs and aliases are usable in SSR, ESM, CJS and the browser global', async () => {
   const require = createRequire(import.meta.url);
-  const cjs = require('../packages/javascript/dist/acitx-icons.cjs');
+  const cjs = require('../packages/javascript/dist/actix-icons.cjs');
   const sandbox = {};
   vm.runInNewContext(browserBundle, sandbox);
   assert.equal(catalog.count, 2144);
@@ -26,7 +26,7 @@ test('all SVGs and aliases are usable in SSR, ESM, CJS and the browser global', 
   for (const name of icons.names) {
     const svg = icons.get(name);
     assert.equal(cjs.get(name), svg);
-    assert.equal(sandbox.AcitxIcons.get(name), svg);
+    assert.equal(sandbox.ActixIcons.get(name), svg);
     assert.equal((await readFile(`packages/javascript/icons/${name}.svg`, 'utf8')).trim(), svg);
     assert.equal((await import(`../packages/javascript/dist/icons/${name}.js`)).default, svg);
     assert.match(svg, /viewBox="0 0 24 24"/);
@@ -114,7 +114,7 @@ test('reject invalid options and active custom SVG content', () => {
     '<svg xmlns="http://www.w3.org/2000/svg"><use href="https://evil.test/a.svg"/></svg>',
     '<svg xmlns="http://www.w3.org/2000/svg"><path fill="url(evil)"/></svg>',
     '<img src=x onerror=bad()>',
-  ]) assert.throws(() => createIconFromSvg(svg, { document }), /Acitx Icons/);
+  ]) assert.throws(() => createIconFromSvg(svg, { document }), /Actix Icons/);
 });
 
 test('every canonical SVG renders and has consistent geometry', () => {

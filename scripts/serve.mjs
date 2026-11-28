@@ -27,5 +27,5 @@ const server = http.createServer(async (request, response) => {
     response.end(error instanceof URIError ? 'Invalid path' : error.code === 'ENOENT' || error.code === 'ENOTDIR' ? 'Not found' : 'Server error');
   }
 });
-server.listen(port, '0.0.0.0', () => console.log(`Acitx Icons gallery listening on 0.0.0.0:${port}`));
+server.listen(port, '0.0.0.0', () => console.log(`Actix Icons gallery listening on 0.0.0.0:${port}`));
 for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => server.close(() => process.exit(0)));

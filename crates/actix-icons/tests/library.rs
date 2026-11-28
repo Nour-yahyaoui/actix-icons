@@ -1,4 +1,4 @@
-use acitx_icons::{get, icons, ALL, NAMES};
+use actix_icons::{get, icons, ALL, NAMES};
 
 #[test]
 fn every_icon_is_embedded_and_round_trips() {
@@ -56,5 +56,5 @@ fn unknown_and_untrusted_names_are_not_resolved() {
 #[test]
 fn public_types_are_send_sync() {
     fn assert_send_sync<T: Send + Sync>() {}
-    assert_send_sync::<acitx_icons::Icon>();
+    assert_send_sync::<actix_icons::Icon>();
 }

@@ -3,5 +3,5 @@
 version = 3
 
 [[package]]
-name = "acitx-icons"
+name = "actix-icons"
 version = "1.0.0"

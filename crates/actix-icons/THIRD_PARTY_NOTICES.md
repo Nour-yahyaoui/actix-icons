@@ -1,8 +1,8 @@
 # Third-party notices
 
-Acitx Icons packages Lucide and Feather artwork, with normalized SVG markup.
+Actix Icons packages Lucide and Feather artwork, with normalized SVG markup.
 Lucide includes Feather-derived artwork under MIT; other Lucide artwork is ISC.
-Filled variants are Acitx modifications of the credited upstream shapes.
+Filled variants are Actix modifications of the credited upstream shapes.
 Brand marks are trademarks of their owners; licenses do not grant trademark rights.
 
 ## Lucide 1.82.0

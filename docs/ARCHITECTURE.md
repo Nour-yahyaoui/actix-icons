@@ -2,7 +2,7 @@
 
 ## One source, many targets
 
-Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Acitx created Lucide or Feather's artwork. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
+Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather's artwork. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
 
 The initial set has **2,144 distinct icons**, including 13 Feather brand marks and eight filled adaptations. `home` is a documented alias of `house`; the identical upstream `clock-4` artwork is deduplicated as an alias of `clock`. Aliases never inflate the collection count. Lucide's other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.
 
@@ -81,6 +81,6 @@ npm run generate
 
 The Rust crate is `no_std`, dependency-free and embeds all SVGs. Typed access returns a small `Copy` descriptor; dynamic lookup is a binary search over static names. Linker elimination of unused data is compiler/build dependent; using the full registry intentionally keeps the complete collection reachable.
 
-The full JavaScript entry includes the complete registry for offline `get()`/`create()`. Use `acitx-icons/icon/<name>` plus `acitx-icons/core` or direct SVG URLs when payload matters. The DOM engine lazily caches parsed templates per document, returns imported clones owned by the target document, preserves safe attributes, never rewrites an already-rendered SVG and does not install observers. No React/Vue runtime dependencies or framework component packages are implied.
+The full JavaScript entry includes the complete registry for offline `get()`/`create()`. Use `actix-icons/icon/<name>` plus `actix-icons/core` or direct SVG URLs when payload matters. The DOM engine lazily caches parsed templates per document, returns imported clones owned by the target document, preserves safe attributes, never rewrites an already-rendered SVG and does not install observers. No React/Vue runtime dependencies or framework component packages are implied.
 
 The gallery pages through 64 icons at a time, filters names/tags/categories locally, exposes downloadable SVGs and code snippets, and persists only theme preference. No analytics, fonts, third-party CDNs, accounts or backend are required. The static website can be deployed to any host; the root `vercel.json` supplies an optional deployment configuration.

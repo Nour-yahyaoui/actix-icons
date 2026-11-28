@@ -1,19 +1,19 @@
 {
-  "name": "acitx-icons",
+  "name": "actix-icons",
   "version": "1.0.0",
   "description": "2,144 consistent SVG icons for HTML, JavaScript, React, Vue and Rust. Zero runtime dependencies.",
   "type": "module",
-  "main": "./dist/acitx-icons.cjs",
-  "module": "./dist/acitx-icons.js",
+  "main": "./dist/actix-icons.cjs",
+  "module": "./dist/actix-icons.js",
   "types": "./dist/index.d.ts",
-  "unpkg": "./dist/acitx-icons.min.js",
-  "jsdelivr": "./dist/acitx-icons.min.js",
+  "unpkg": "./dist/actix-icons.min.js",
+  "jsdelivr": "./dist/actix-icons.min.js",
   "sideEffects": false,
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/acitx-icons.js",
-      "require": "./dist/acitx-icons.cjs"
+      "import": "./dist/actix-icons.js",
+      "require": "./dist/actix-icons.cjs"
     },
     "./core": {
       "types": "./dist/core.d.ts",
@@ -34,7 +34,7 @@
   "repository": { "type": "git", "url": "git+https://github.com/Nour-yahyaoui/actix-icons.git", "directory": "packages/javascript" },
   "homepage": "https://github.com/Nour-yahyaoui/actix-icons#readme",
   "bugs": { "url": "https://github.com/Nour-yahyaoui/actix-icons/issues" },
-  "keywords": ["icons", "svg", "html", "lucide", "acitx", "react", "vue", "rust"],
+  "keywords": ["icons", "svg", "html", "lucide", "actix", "react", "vue", "rust"],
   "engines": { "node": ">=18" },
   "publishConfig": { "access": "public" }
 }

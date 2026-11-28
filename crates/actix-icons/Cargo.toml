@@ -1,14 +1,14 @@
 [package]
-name = "acitx-icons"
+name = "actix-icons"
 version = "1.0.0"
 edition = "2021"
 rust-version = "1.70"
 description = "2,144 consistent SVG icons: compile-time embedding, typed accessors and zero dependencies"
-authors = ["Acitx Icons contributors"]
+authors = ["Actix Icons contributors"]
 license = "MIT AND ISC"
 repository = "https://github.com/Nour-yahyaoui/actix-icons"
 homepage = "https://github.com/Nour-yahyaoui/actix-icons"
-documentation = "https://docs.rs/acitx-icons"
+documentation = "https://docs.rs/actix-icons"
 readme = "README.md"
 keywords = ["icons", "svg", "ui", "web", "no-std"]
 categories = ["no-std", "web-programming", "gui"]

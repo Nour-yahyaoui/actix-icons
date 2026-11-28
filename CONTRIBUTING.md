@@ -1,6 +1,6 @@
-# Contributing to Acitx Icons
+# Contributing to Actix Icons
 
-Thank you for helping make a useful, reusable open-source collection. The product/package spelling is **Acitx / acitx-icons**; the existing GitHub repository is `actix-icons`.
+Thank you for helping make a useful, reusable open-source collection. The project is **Actix Icons**, and both registry packages are named **`actix-icons`**.
 
 ## Development
 
