@@ -41,3 +41,33 @@ test('landing page and documentation offer stable release installation links', a
   assert.match(documentation.querySelector('.release-note').textContent, /Stable release 1\.0\.0/);
   assert.equal(landing.querySelector('.creator-credit a').href, 'https://github.com/Nour-yahyaoui');
 });
+
+test('source documentation contains complete guides, not an unfilled template', async () => {
+  for (const file of ['website/documentation.html', 'website/documentation/index.html']) {
+    const html = await read(file);
+    assert.ok(!html.includes('<!-- GENERATED_DOCUMENTATION -->'), `${file} must contain rendered content`);
+    const page = new JSDOM(html, { url: file.endsWith('index.html')
+      ? 'https://example.com/documentation/' : 'https://example.com/documentation.html' }).window.document;
+    for (const [id, text] of [
+      ['installation', 'npm install actix-icons'], ['rust', 'cargo add actix-icons'],
+      ['architecture', 'SVG'], ['publishing', 'future releases'],
+      ['changelog', '1.0.0'], ['license', 'Cole Bemis'],
+    ]) {
+      const section = page.querySelector(`#${id}`);
+      assert.ok(section, `${file}: missing #${id}`);
+      assert.ok(section.textContent.includes(text), `${file}: missing ${text}`);
+    }
+    assert.ok(page.querySelectorAll('#documentation pre code').length >= 10, 'usage examples must be rendered');
+    for (const selector of ['link[rel="stylesheet"]', 'script[src]']) {
+      for (const asset of page.querySelectorAll(selector)) {
+        const url = new URL(asset.getAttribute('href') ?? asset.getAttribute('src'), page.URL);
+        assert.ok(!url.pathname.startsWith('/documentation/'), `incorrect asset URL: ${url}`);
+      }
+    }
+    for (const link of page.querySelectorAll('.docs-nav a')) {
+      assert.ok(page.querySelector(link.getAttribute('href')), `missing navigation target: ${link.href}`);
+    }
+    const ids = [...page.querySelectorAll('[id]')].map((element) => element.id);
+    assert.equal(new Set(ids).size, ids.length, 'documentation anchors must be unique');
+  }
+});

@@ -14,6 +14,10 @@ npm run dev
 
 The gallery runs on port 3000. Rebuild/restart after website changes. It needs no external services, database, environment variables or registry credentials. Do not add secrets or generated caches to Git.
 
+## Documentation changes
+
+Edit the guides in `docs/`, `CHANGELOG.md`, or `THIRD_PARTY_NOTICES.md`. For page layout and navigation, edit `scripts/templates/documentation.html`. Run `npm run generate` to update the complete, checked-in pages at `website/documentation.html` and `website/documentation/index.html`; do not edit those generated HTML files by hand. Both URLs contain the full guides even on a static host serving `website/` directly, with no client-side content fetch. `npm run validate` rejects missing or stale documentation, and `npm run build` copies the complete pages into `dist/` for deployment.
+
 ## Icon changes
 
 1. Read the [SVG specification and architecture](docs/ARCHITECTURE.md).
