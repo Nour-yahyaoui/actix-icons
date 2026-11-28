@@ -3,7 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import './build-website.mjs';
 
-const root = path.resolve('website/dist');
+const root = path.resolve('dist');
 const port = Number(process.env.PORT ?? 3000);
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.md': 'text/plain; charset=utf-8' };
 const server = http.createServer(async (request, response) => {
