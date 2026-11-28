@@ -1,7 +1,7 @@
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { marked } from 'marked';
 
-const destination = 'website/dist';
+const destination = 'dist';
 await rm(destination, { recursive: true, force: true });
 await mkdir(destination, { recursive: true });
 for (const name of await readdir('website')) {
@@ -35,4 +35,4 @@ for (const [id, file] of [
 }
 const template = await readFile('website/documentation.html', 'utf8');
 await writeFile(`${destination}/documentation.html`, template.replace('<!-- GENERATED_DOCUMENTATION -->', documentation));
-console.log('Built static gallery, complete documentation and 2,146 directly downloadable SVG paths in website/dist.');
+console.log('Built static gallery, complete documentation and 2,146 directly downloadable SVG paths in dist.');
