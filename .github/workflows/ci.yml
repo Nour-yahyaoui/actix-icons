@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   full-validation:
-    runs-on: ubuntu-latest
+    # Keep the runner compatible with the pinned Playwright browser/dependency builds.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -72,7 +73,7 @@ jobs:
           if-no-files-found: ignore
 
   minimum-rust:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
