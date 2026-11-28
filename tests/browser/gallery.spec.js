@@ -109,3 +109,28 @@ test('deep links, keyboard controls, documentation and license content', async (
   expect(new Set(ids).size).toBe(ids.length);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('documentation routes serve full guides without client-side JavaScript', async ({ browser, baseURL }, testInfo) => {
+  const { viewport, isMobile, hasTouch } = testInfo.project.use;
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL, viewport, isMobile, hasTouch });
+  const page = await context.newPage();
+  try {
+    for (const route of ['/documentation.html', '/documentation/']) {
+      const response = await page.goto(route);
+      expect(response.status()).toBe(200);
+      expect(await response.text()).not.toContain('<!-- GENERATED_DOCUMENTATION -->');
+      await expect(page.locator('#installation')).toBeVisible();
+      await expect(page.locator('#installation')).toContainText('npm install actix-icons');
+      await expect(page.locator('#rust')).toContainText('cargo add actix-icons');
+      await expect(page.locator('#installation pre').first()).toBeVisible();
+      await page.locator('.docs-nav a[href="#rust"]').click();
+      await expect(page).toHaveURL(/#rust$/);
+      await expect(page.locator('#rust')).toBeInViewport();
+      const css = await context.request.get(new URL(await page.locator('link[rel="stylesheet"]').getAttribute('href'), page.url()).href);
+      expect(css.status()).toBe(200);
+      expect(css.headers()['content-type']).toContain('text/css');
+    }
+  } finally {
+    await context.close();
+  }
+});

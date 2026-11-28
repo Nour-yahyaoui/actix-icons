@@ -1,5 +1,372 @@
+<!-- Generated from docs/*.md by scripts/generate-documentation.mjs. Do not edit this HTML directly. -->
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Actix Icons installation, API, accessibility, licensing and publishing documentation."><title>Documentation — Actix Icons</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><script src="./assets/actix-icons.min.js" defer></script><script src="./common.js" defer></script></head>
 <body><a class="skip-link" href="#documentation">Skip to documentation</a><header class="site-header"><a class="wordmark" href="./" aria-label="Actix Icons home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>actix<span class="wordmark-light">icons</span></a><nav aria-label="Main navigation"><a href="./">Icons</a><a class="active" aria-current="page" href="./documentation.html">Documentation</a><a href="#changelog">Changelog</a></nav><div class="header-actions"><span class="version-pill">v1.0.0 <span>stable</span></span><a class="github-link" href="https://github.com/Nour-yahyaoui/actix-icons"><i data-icon="github"></i><span>GitHub</span><i data-icon="arrow-up-right"></i></a><button class="icon-button theme-toggle" aria-label="Switch to dark theme"><i data-icon="moon"></i></button></div></header>
-<main class="docs-layout"><aside class="docs-nav" aria-label="Documentation sections"><span class="eyebrow">DOCUMENTATION</span><a href="#installation">JavaScript & HTML</a><a href="#rust">Rust crate</a><a href="#architecture">Architecture & conventions</a><a href="#publishing">Publishing & CDN</a><a href="#changelog">Changelog</a><a href="#license">License & attribution</a></aside><article id="documentation" class="docs-content"><div class="release-note"><strong>Stable release 1.0.0</strong> · Available on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Install a package or use jsDelivr directly in HTML.</div><!-- GENERATED_DOCUMENTATION --></article></main>
+<main class="docs-layout"><aside class="docs-nav" aria-label="Documentation sections"><span class="eyebrow">DOCUMENTATION</span><a href="#installation">JavaScript & HTML</a><a href="#rust">Rust crate</a><a href="#architecture">Architecture & conventions</a><a href="#publishing">Publishing & CDN</a><a href="#changelog">Changelog</a><a href="#license">License & attribution</a></aside><article id="documentation" class="docs-content"><div class="release-note"><strong>Stable release 1.0.0</strong> · Available on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Install a package or use jsDelivr directly in HTML.</div><section id="installation"><h1 id="actix-icons-javascript-html">Actix Icons · JavaScript &amp; HTML</h1>
+<p>2,144 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather artwork; bundled ISC/MIT attribution must be retained.</p>
+<p><strong>Stable release 1.0.0 is published on <a href="https://www.npmjs.com/package/actix-icons">npm</a>.</strong> Install it with <code>npm install actix-icons</code>, or use the versioned jsDelivr script below without installing any build tools.</p>
+<h2 id="plain-html-no-node-npm-or-build-tool">Plain HTML (no Node, npm or build tool)</h2>
+<p>Include the published bundle and create your icons:</p>
+<pre><code class="language-html">&lt;script src=&quot;https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js&quot;&gt;&lt;/script&gt;
+&lt;i data-icon=&quot;home&quot;&gt;&lt;/i&gt;
+&lt;i data-icon=&quot;settings&quot; data-size=&quot;32&quot; class=&quot;toolbar-icon&quot; aria-label=&quot;Settings&quot;&gt;&lt;/i&gt;
+&lt;i data-icon=&quot;github&quot;&gt;&lt;/i&gt;
+&lt;script&gt;ActixIcons.create();&lt;/script&gt;
+</code></pre>
+<p>Run <code>create()</code> after placeholders exist (end of body, or after DOMContentLoaded). When self-hosting, copy <code>dist/actix-icons.min.js</code> from this package and replace the script URL with your local path. <code>examples/raw-html.html</code> in the repository is an executable local example.</p>
+<h2 id="npm-javascript">npm / JavaScript</h2>
+<pre><code class="language-sh">npm install actix-icons
+</code></pre>
+<pre><code class="language-js">import { create, get, createIcon } from &#39;actix-icons&#39;;
+create({ selector: &#39;[data-icon]&#39;, size: 24 });
+const svgString = get(&#39;home&#39;); // string | undefined, works without a DOM
+const element = createIcon(&#39;settings&#39;, { size: 32, label: &#39;Settings&#39; });
+if (element) document.body.append(element);
+</code></pre>
+<p>CommonJS: <code>const { get } = require(&#39;actix-icons&#39;)</code>. <code>home</code> aliases <code>house</code>; <code>clock-4</code> aliases <code>clock</code>. Names are case-sensitive kebab-case. Unknown names return <code>undefined</code>; <code>create()</code> leaves unknown placeholders untouched. <code>names</code> is a sorted, read-only list including supported aliases. TypeScript consumers may import the generated <code>IconName</code> union. <code>catalog.json</code> includes categories, tags, provenance and Rust names. Its <code>file</code> field is the flat SVG path relative to the package or website root; <code>sourceFile</code> records the canonical repository path. Source license notices are included under <code>licenses/</code> as well as the combined third-party notice.</p>
+<h2 id="small-bundles-load-only-what-you-use">Small bundles: load only what you use</h2>
+<p>The full entry and browser global contain the entire collection (about 1 MB before compression, measured during builds). This is convenient but <strong>not</strong> a tiny initial download. For performance-sensitive applications:</p>
+<pre><code class="language-js">import home from &#39;actix-icons/icon/home&#39;;
+import { createIconFromSvg } from &#39;actix-icons/core&#39;;
+document.body.append(createIconFromSvg(home, { size: &#39;1.25em&#39;, label: &#39;Home&#39; }));
+</code></pre>
+<p>Each <code>icon/*</code> ESM module exports only one SVG string; standalone <code>core</code> does not import the collection. Or use direct SVGs, which do not need JavaScript at all.</p>
+<h2 id="api-and-options">API and options</h2>
+<ul>
+<li><code>get(name)</code> → original SVG string or <code>undefined</code> (SSR-safe).</li>
+<li><code>createIcon(name, options?)</code> → fresh <code>SVGSVGElement</code> or <code>undefined</code>. Requires a DOM for known names.</li>
+<li><code>create(options?)</code> → number of replacements. Searches descendants of <code>root</code> (default <code>document</code>) with <code>selector</code> (default <code>[data-icon]</code>). Repeated calls skip existing SVGs; call again after adding new placeholders. No MutationObserver or background work.</li>
+<li><code>createIconFromSvg(svg, options?)</code>: render a trusted standalone SVG string. Rejects unsupported/active elements and attributes; not a general-purpose SVG sanitizer.</li>
+<li><code>createLibrary({ name: svg })</code>: isolated custom registry; returns the same four API members including <code>names</code>.</li>
+</ul>
+<p>Rendering options: <code>size</code> (positive number in px, or CSS dimension), <code>strokeWidth</code> (positive number ≤24), <code>className</code> (combined with existing classes), <code>label</code>, <code>title</code> (inserted as text, not HTML), <code>attrs</code>, and optional <code>document</code> for iframes/DOM implementations. <code>create()</code> additionally takes <code>root</code> and <code>selector</code>. Placeholder <code>data-size</code> and ARIA attributes take precedence over global options. Safe placeholder attributes (<code>id</code>, <code>class</code>, <code>role</code>, <code>tabindex</code>, <code>focusable</code>, <code>aria-*</code>, <code>data-*</code>) are preserved; event handlers, style and arbitrary HTML attributes are not copied. Use CSS classes for styling. CSS units accepted: px, em, rem, %, vh, vw.</p>
+<pre><code class="language-js">ActixIcons.create({
+  size: 20,
+  className: &#39;icon&#39;,
+  attrs: { &#39;aria-hidden&#39;: &#39;true&#39; }
+});
+</code></pre>
+<h2 id="accessibility-css">Accessibility &amp; CSS</h2>
+<p>Unlabeled DOM icons default to <code>aria-hidden=&quot;true&quot;</code> and <code>focusable=&quot;false&quot;</code>. A <code>label</code>, <code>title</code>, <code>aria-label</code> or <code>aria-labelledby</code> supplies an accessible name and defaults to <code>role=&quot;img&quot;</code>. Explicit <code>aria-hidden</code> is respected. Name icon-only buttons on the <strong>button</strong>; keep their SVG decorative. <code>title</code> is safely inserted with <code>textContent</code>. Raw <code>get()</code> strings do not acquire these DOM accessibility defaults.</p>
+<pre><code class="language-html">&lt;button aria-label=&quot;Open settings&quot;&gt;&lt;i data-icon=&quot;settings&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+&lt;style&gt;
+  .toolbar-icon { color: #635bff; width: 1.25em; height: 1.25em; }
+&lt;/style&gt;
+</code></pre>
+<p>Inline SVGs inherit <code>currentColor</code>. An external <code>&lt;img&gt;</code> SVG does <strong>not</strong> inherit text color from the parent document; it normally renders black. Use inline SVG or a CSS mask if inherited colors are needed.</p>
+<h2 id="direct-svg-cdn">Direct SVG / CDN</h2>
+<p>Every SVG in the published package is available at a flat, versioned jsDelivr path:</p>
+<pre><code class="language-html">&lt;img src=&quot;https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg&quot; width=&quot;24&quot; height=&quot;24&quot; alt=&quot;Home&quot;&gt;
+</code></pre>
+<p>The gallery&#39;s icon detail panel includes a <strong>CDN</strong> tab that generates a versioned npm CDN URL for each icon. Pin a package version for reproducible production deployments.</p>
+<p>Versioned script: <code>https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js</code>.
+Floating latest: <code>https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js</code> (convenient, not reproducible; pin a version for production). jsDelivr controls CDN caching. Self-hosted immutable version paths may use <code>Cache-Control: public, max-age=31536000, immutable</code>; never apply that policy to mutable latest URLs.</p>
+<h2 id="react-and-vue">React and Vue</h2>
+<p>These are framework-neutral SVGs, not framework component packages. Import individual, trusted SVG modules for minimal bundles; do not run the DOM replacer over framework-managed elements.</p>
+<p>React:</p>
+<pre><code class="language-jsx">import home from &#39;actix-icons/icon/home&#39;;
+export function HomeIcon() {
+  return &lt;span aria-hidden=&quot;true&quot; className=&quot;icon&quot; dangerouslySetInnerHTML={{ __html: home }} /&gt;;
+}
+// Only use bundled/trusted markup here; never untrusted user content.
+</code></pre>
+<p>Vue:</p>
+<pre><code class="language-vue">&lt;script setup&gt;
+import home from &#39;actix-icons/icon/home&#39;;
+&lt;/script&gt;
+&lt;template&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;icon&quot; v-html=&quot;home&quot; /&gt;&lt;/template&gt;
+</code></pre>
+<p>For a no-inline-markup approach, use the documented <code>&lt;img&gt;</code> URL in any framework. Svelte supports <code>{@html home}</code> and other frameworks can consume SVG strings or asset URLs under their usual trusted-markup rules.</p>
+<p>See repository <code>docs/PUBLISHING.md</code> for release/verification instructions and <code>THIRD_PARTY_NOTICES.md</code> for attribution and trademark caveats.</p>
+</section>
+<section id="rust"><h1 id="actix-icons-rust">Actix Icons · Rust</h1>
+<p>2,144 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, <code>no_std</code> compatible. Artwork derives from Lucide and Feather, with full notices included.</p>
+<p><strong>Stable release 1.0.0 is published on <a href="https://crates.io/crates/actix-icons">crates.io</a>.</strong> Add it with <code>cargo add actix-icons</code>, or include this dependency in your Cargo manifest:</p>
+<pre><code class="language-toml">[dependencies]
+actix-icons = &quot;1.0&quot;
+</code></pre>
+<pre><code class="language-rust">use actix_icons::{get, icons};
+
+fn main() {
+    let home = icons::home();
+    println!(&quot;{}&quot;, home);
+    if let Some(icon) = get(&quot;settings&quot;) {
+        println!(&quot;{}&quot;, icon);
+    }
+    assert_eq!(get(&quot;home&quot;), Some(icons::house()));
+    assert!(get(&quot;unknown-icon&quot;).is_none());
+}
+</code></pre>
+<p>The crate returns SVG markup; it does not open a GUI or draw icons in the terminal. Insert the SVG into an HTML view, render it with an SVG-capable UI framework, or save <code>icon.svg()</code> to an SVG file. Full API documentation is available on <a href="https://docs.rs/actix-icons">docs.rs</a>.</p>
+<h2 id="api">API</h2>
+<ul>
+<li><code>icons::home()</code>, <code>icons::settings()</code>, <code>icons::github()</code> and the other generated accessors return a copyable, strongly typed <code>Icon</code>. There is one accessor per canonical icon, plus the <code>home</code> and <code>clock-4</code> aliases.</li>
+<li><code>get(name: &amp;str) -&gt; Option&lt;Icon&gt;</code>: case-sensitive, kebab-case lookup, O(log n), no allocation.</li>
+<li><code>Icon::svg() -&gt; &amp;&#39;static str</code>: embedded SVG markup.</li>
+<li><code>Icon::name()</code>: canonical name (<code>home</code> resolves to <code>house</code>; <code>clock-4</code> resolves to <code>clock</code>).</li>
+<li><code>Icon::categories()</code>: static slice of category slugs.</li>
+<li><code>Icon::style()</code>: <code>outline</code> or <code>filled</code>.</li>
+<li><code>Display</code> and <code>AsRef&lt;str&gt;</code> for writing or borrowing markup.</li>
+<li><code>ALL: &amp;[Icon]</code> and <code>NAMES: &amp;[&amp;str]</code>: sorted canonical registry, no aliases counted.</li>
+</ul>
+<p>Snake-case accessors map directly to SVG names. Rust keywords receive <code>_icon</code>: <code>box</code> → <code>icons::box_icon()</code>, <code>type</code> → <code>icons::type_icon()</code>, <code>move</code> → <code>icons::move_icon()</code>. See <code>catalog.json</code> / <code>metadata/index.json</code> for the generated <code>rustName</code> mapping. SVG bytes are embedded with <code>include_str!</code>; generating exports is a repository maintenance step, not a build script or consumer toolchain requirement.</p>
+<h2 id="styling-and-accessibility">Styling and accessibility</h2>
+<p>All icons use a 24 × 24 viewBox, <code>currentColor</code>, stroke width 2, and rounded caps/joins. Eight <code>*-filled</code> variants use <code>fill=&quot;currentColor&quot;</code>. Style the surrounding HTML or target the SVG:</p>
+<pre><code class="language-html">&lt;span aria-hidden=&quot;true&quot; class=&quot;icon&quot;&gt;&lt;!-- insert icons::home() SVG here --&gt;&lt;/span&gt;
+&lt;style&gt;.icon { color: rebeccapurple } .icon svg { width: 1.25em; height: 1.25em }&lt;/style&gt;
+</code></pre>
+<p>Raw SVG strings do not include accessible labels. For decorative icons use an <code>aria-hidden=&quot;true&quot;</code> wrapper. For meaningful standalone graphics add a descriptive label and <code>role=&quot;img&quot;</code> in your view layer. Give icon-only buttons their accessible names on the button, not just the artwork. Do not interpolate unescaped user text into SVG markup.</p>
+<p>Minimum supported Rust: 1.70, edition 2021. CI checks the minimum and current stable. See the repository&#39;s <code>THIRD_PARTY_NOTICES.md</code> for ISC/MIT artwork attribution, and <code>docs/PUBLISHING.md</code> for release instructions.</p>
+</section>
+<section id="architecture"><h1 id="architecture-icon-conventions">Architecture &amp; icon conventions</h1>
+<h2 id="one-source-many-targets">One source, many targets</h2>
+<p>Canonical artwork lives in <code>icons/&lt;primary-category&gt;/&lt;name&gt;.svg</code>. <code>metadata/collection.json</code> describes each asset&#39;s tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather&#39;s artwork. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve <code>THIRD_PARTY_NOTICES.md</code> and the original notices under <code>licenses/</code>.</p>
+<p>The initial set has <strong>2,144 distinct icons</strong>, including 13 Feather brand marks and eight filled adaptations. <code>home</code> is a documented alias of <code>house</code>; the identical upstream <code>clock-4</code> artwork is deduplicated as an alias of <code>clock</code>. Aliases never inflate the collection count. Lucide&#39;s other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.</p>
+<h2 id="canonical-svg-specification">Canonical SVG specification</h2>
+<ul>
+<li>One SVG root in the SVG namespace, transparent background, 24 × 24 viewBox and 24px width/height.</li>
+<li>Stroke <code>currentColor</code>, width <code>2</code>, rounded caps and joins.</li>
+<li>Outline assets use <code>fill=&quot;none&quot;</code>; explicit filled variants use <code>fill=&quot;currentColor&quot;</code>.</li>
+<li>Kebab-case ASCII names beginning with a letter; global uniqueness, even across categories.</li>
+<li>Only path, circle, ellipse, rect, line, polyline and polygon geometry. No scripts, CSS, groups, embedded raster data, references, external resources, entities, comments or editor metadata.</li>
+<li>Compact whitespace and attributes, preserving the reviewed upstream geometry. No lossy path rewriting or random/procedural filler.</li>
+<li>Explicit category, tags, source ID, upstream name and original upstream SHA-256 per asset. The upstream checksum records provenance, not the normalized/modified output bytes.</li>
+</ul>
+<p><code>generate.py</code> parses every SVG with Python&#39;s XML parser, validates geometry/path arguments (including compact arc flags), root attributes, names, source notices and checksums, missing/orphan files, categories, aliases and Rust identifier collisions. The allowlist is intentionally restrictive, not a general-purpose untrusted SVG sanitizer.</p>
+<h2 id="reproducible-pipeline">Reproducible pipeline</h2>
+<pre><code class="language-sh">npm ci
+npm run generate
+npm run validate  # read-only consistency check, including bundles and declarations
+</code></pre>
+<p>Generation uses Python 3.10+ standard library and pinned esbuild. It has <strong>no network dependency</strong> after development dependencies are installed. There are no timestamps or host-specific paths in generated outputs.</p>
+<p>Outputs:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SVGs + metadata</td>
+<td>Rust <code>include_str!</code> assets, functions, sorted registry, complete accessor test</td>
+</tr>
+<tr>
+<td>SVGs + metadata</td>
+<td>JavaScript registry, flat CDN SVG directory, individual ESM SVG-string modules</td>
+</tr>
+<tr>
+<td>Registry + DOM engine</td>
+<td>ESM, CommonJS, browser IIFE and standalone-core bundles</td>
+</tr>
+<tr>
+<td>Metadata</td>
+<td>npm catalog, searchable gallery catalog, Rust identifier mapping</td>
+</tr>
+<tr>
+<td>License notices</td>
+<td>Package-bundled notices for both ecosystems</td>
+</tr>
+<tr>
+<td>Markdown docs</td>
+<td>Static, searchable-in-browser documentation page during website build</td>
+</tr>
+</tbody></table>
+<p>Generated files are committed so Git dependencies and tarballs work without build scripts. CI rejects stale generated files. Managed asset directories are reconciled during generation to remove removed/renamed assets; <code>--check</code> never modifies files. Generated functions are skipped by rustfmt; handwritten code is formatted normally. Consumers need neither Python nor Node to use the Rust crate.</p>
+<h2 id="adding-an-icon">Adding an icon</h2>
+<ol>
+<li>Draw or import reviewed, license-compatible geometry using the SVG standard above.</li>
+<li>Put the SVG in <code>icons/&lt;primary-category&gt;/name.svg</code>.</li>
+<li>Add exactly one entry in <code>metadata/collection.json</code>. Include tags, all applicable category slugs, <code>outline</code>/<code>filled</code>, and source provenance. For an original contribution, register a source with a version, URL, license, retained notice path and SHA-256 of that notice; record the submitted SVG&#39;s original checksum.</li>
+<li>Run <code>npm run generate</code>; do not hand-edit generated outputs.</li>
+<li>Run the full checks in <code>CONTRIBUTING.md</code> and visually review the actual shape at 16, 24 and 40px.</li>
+<li>Update release counts/version notes when intentionally changing the collection.</li>
+</ol>
+<p>Adding an SVG requires its one metadata record, not manual edits to multiple SDK exports. New icons can belong to multiple categories. Rust keywords map to a <code>_icon</code> suffix; canonical kebab-case maps to snake_case otherwise. No alias chains are allowed.</p>
+<h2 id="reviewed-upstream-sources">Reviewed upstream sources</h2>
+<ul>
+<li>Lucide <strong>1.82.0</strong>, Git commit <code>9cb3934c3628dfe3fbb34bc4c12209b2cee3a49f</code>: <a href="https://github.com/lucide-icons/lucide/tree/1.82.0">https://github.com/lucide-icons/lucide/tree/1.82.0</a></li>
+<li>Feather <strong>4.29.2</strong> npm distribution: <a href="https://github.com/feathericons/feather/tree/v4.29.2">https://github.com/feathericons/feather/tree/v4.29.2</a></li>
+<li>Exact license texts: <code>licenses/LUCIDE.txt</code>, <code>licenses/FEATHER.txt</code>; their hashes are pinned in <code>metadata/collection.json</code>.</li>
+</ul>
+<p>The initial import is reproducible with:</p>
+<pre><code class="language-sh">mkdir -p .cache/upstream
+curl -fL https://codeload.github.com/lucide-icons/lucide/tar.gz/refs/tags/1.82.0 \
+  -o .cache/upstream/lucide.tar.gz
+tar -xzf .cache/upstream/lucide.tar.gz -C .cache/upstream
+# Download through npm, which verifies the distribution integrity.
+npm pack feather-icons@4.29.2 --pack-destination .cache/upstream
+mkdir -p .cache/upstream/feather
+tar -xzf .cache/upstream/feather-icons-4.29.2.tgz -C .cache/upstream/feather
+python3 scripts/import-upstream.py \
+  --lucide .cache/upstream/lucide-1.82.0 \
+  --feather .cache/upstream/feather/package
+npm run generate
+</code></pre>
+<p><code>import-upstream.py</code> is a maintenance/import tool, not part of ordinary builds. Review the pinned revision, source license equality, geometry changes and per-file checksums when upgrading. It does not delete existing canonical SVGs; an upgrade that removes an icon must remove the corresponding old SVG deliberately (or validation catches it as an orphan). Category inheritance is expanded from upstream <code>$extends</code> metadata. The category map is explicit and deterministic; search tags are inherited from upstream rather than manufactured to increase the icon count.</p>
+<h2 id="runtime-and-bundle-trade-offs">Runtime and bundle trade-offs</h2>
+<p>The Rust crate is <code>no_std</code>, dependency-free and embeds all SVGs. Typed access returns a small <code>Copy</code> descriptor; dynamic lookup is a binary search over static names. Linker elimination of unused data is compiler/build dependent; using the full registry intentionally keeps the complete collection reachable.</p>
+<p>The full JavaScript entry includes the complete registry for offline <code>get()</code>/<code>create()</code>. Use <code>actix-icons/icon/&lt;name&gt;</code> plus <code>actix-icons/core</code> or direct SVG URLs when payload matters. The DOM engine lazily caches parsed templates per document, returns imported clones owned by the target document, preserves safe attributes, never rewrites an already-rendered SVG and does not install observers. No React/Vue runtime dependencies or framework component packages are implied.</p>
+<p>The gallery pages through 64 icons at a time, filters names/tags/categories locally, exposes downloadable SVGs and code snippets, and persists only theme preference. No analytics, fonts, third-party CDNs, accounts or backend are required. The static website can be deployed to any host; the root <code>vercel.json</code> supplies an optional deployment configuration.</p>
+</section>
+<section id="publishing"><h1 id="release-maintenance">Release maintenance</h1>
+<h2 id="current-release-1-0-0">Current release: 1.0.0</h2>
+<p>Actix Icons <strong>1.0.0 is published and ready to use</strong> on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Consumers can run <code>npm install actix-icons</code> or <code>cargo add actix-icons</code>; no checkout, local tarball or registry login is required. The browser bundle and SVGs are distributed through jsDelivr from the npm package. See the <a href="https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0">GitHub release</a> for release notes and source downloads.</p>
+<p>The steps below are a <strong>maintainer checklist for future releases</strong>, not prerequisites for installing the current release. Use <strong>Actix Icons</strong> for the product name, <strong><code>actix-icons</code></strong> for both registries, <code>actix_icons</code> for Rust imports and <code>ActixIcons</code> for the browser global. Never put credentials or tokens in the repository or chat.</p>
+<h2 id="1-prepare-the-next-version">1. Prepare the next version</h2>
+<p>Choose a new semantic version and update the workspace/package manifests, lockfiles, changelog, versioned examples and website labels together. Keep generator templates and their generated outputs consistent. Released versions are immutable: do not attempt to republish 1.0.0. Repository README edits do not modify archives already published to a registry; include documentation updates in the next package release.</p>
+<h2 id="2-validate-a-clean-checkout">2. Validate a clean checkout</h2>
+<p>Requirements: Node 20+, npm, Python 3.10+, Rust 1.70+ with rustfmt and clippy (current stable recommended).</p>
+<pre><code class="language-sh">npm ci
+npm run generate
+npm run validate
+npm test
+npm run test:types
+npm run build
+npx playwright install --with-deps chromium
+npm run test:browser
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo check --workspace
+cargo test --workspace
+cargo doc --workspace --no-deps
+npm run check:packages
+</code></pre>
+<p>Review <code>git diff</code>, all upstream notices, all 25 categories and the gallery. The package checker packs both ecosystems, verifies actual archive member lists, counts and notices, checks every SVG against the canonical bytes, and installs the npm tarball into an isolated temporary project to test ESM, CommonJS, individual imports and TypeScript. Cargo packaging also recompiles the packaged crate. Do not publish from a checkout containing unreviewed changes.</p>
+<h2 id="3-publish-the-next-npm-version">3. Publish the next npm version</h2>
+<p>Use your own authenticated npm CLI (interactive login or an authorized trusted publishing workflow). Confirm the new manifest version before publishing:</p>
+<pre><code class="language-sh">npm whoami
+npm view actix-icons name version maintainers
+cd packages/javascript
+npm pack --dry-run
+npm publish --access public
+# npm will prompt for any required account verification/OTP.
+</code></pre>
+<p>Publish the <strong>packages/javascript</strong> directory, not the private workspace root. All generated bundles, declarations, catalog, flat SVGs, README, license and notices are included in its <code>files</code> allowlist. Use credentials only in your local CLI or an approved secret store.</p>
+<h2 id="4-publish-the-next-crates-io-version">4. Publish the next crates.io version</h2>
+<p>Authenticate your Cargo CLI locally or configure an approved publishing workflow using credentials held in its secret store. From the repository root:</p>
+<pre><code class="language-sh">cargo package --list -p actix-icons
+cargo publish -p actix-icons --dry-run
+cargo publish -p actix-icons
+</code></pre>
+<p>No source path outside the packaged crate is required. The package includes all embedded assets and notices; downstream compilation needs neither a generator nor network access for runtime icon use.</p>
+<h2 id="5-verify-each-new-release">5. Verify each new release</h2>
+<p>After publishing a new version, independently verify the registry metadata, actual package contents, HTTP status and MIME types. Set <code>VERSION</code> to the new version being released (the commands below default to the current stable release):</p>
+<pre><code class="language-sh">VERSION=1.0.0
+npm view &quot;actix-icons@$VERSION&quot; version dist.integrity
+curl -fI &quot;https://cdn.jsdelivr.net/npm/actix-icons@$VERSION/dist/actix-icons.min.js&quot;
+curl -fL &quot;https://cdn.jsdelivr.net/npm/actix-icons@$VERSION/icons/home.svg&quot;
+curl -fL &quot;https://cdn.jsdelivr.net/npm/actix-icons@$VERSION/icons/settings.svg&quot;
+curl -fL &quot;https://cdn.jsdelivr.net/npm/actix-icons@$VERSION/icons/github.svg&quot;
+curl -fI &quot;https://crates.io/api/v1/crates/actix-icons/$VERSION/download&quot;
+</code></pre>
+<p>Open <code>examples/raw-html.html</code> with the pinned public CDN script URL and check replacement, styling, repeat calls and accessibility. Test an npm install and a Cargo consumer outside the repository. Allow for normal registry/CDN propagation and record the verification results for the new version.</p>
+<p>Current stable URLs:</p>
+<ul>
+<li><code>https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js</code></li>
+<li><code>https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg</code></li>
+<li><code>https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/catalog.json</code></li>
+</ul>
+<p>Floating latest: <code>https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js</code> (not recommended for reproducible production builds). CDN caching is managed by jsDelivr. For self-hosting, apply long immutable cache headers only to immutable version paths; keep the gallery and mutable assets revalidated. Do not add <code>immutable</code> to mutable <code>/icons</code> or unversioned script URLs.</p>
+<h2 id="6-website-deployment-optional">6. Website deployment (optional)</h2>
+<pre><code class="language-sh">npm ci
+npm run build
+# Deploy the contents of dist to your static host.
+</code></pre>
+<p>For Vercel, import this Git repository, keep the project root at the repository root, use build command <code>npm run build</code>, output directory <code>dist</code>, framework <code>Other</code>, and Node 22. The root <code>vercel.json</code> configures those settings and conservative revalidation headers. No database, environment variables or secrets are needed for the gallery. The site owner manages deployment separately; website hosting is not required to install or use the packages.</p>
+<h2 id="7-announce-the-new-release">7. Announce the new release</h2>
+<p>After verifying the new registry versions and CDN URLs, record the version and release notes, update the gallery/docs, and create a GitHub release for the reviewed commit and version tag. Announce a hosted website only when its deployment has also been verified. The existing v1.0.0 release does not need to be recreated. CI validates only; it never publishes on push and needs no registry secrets. Require explicit maintainer approval for each future public release.</p>
+</section>
+<section id="changelog"><h1 id="changelog-1">Changelog</h1>
+<p>All notable changes are documented here. This project follows semantic versioning.</p>
+<h2 id="1-0-0">1.0.0</h2>
+<p>Initial stable release, published on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Use the JavaScript bundle and individual SVGs through jsDelivr, or install either package directly. <a href="https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0">GitHub release and source downloads</a>.</p>
+<h3 id="collection">Collection</h3>
+<ul>
+<li>2,144 distinct, reviewed-source icons in 25 categories.</li>
+<li>2,123 Lucide 1.82.0 outlines, 13 Feather 4.29.2 brand marks, eight filled adaptations.</li>
+<li>24 × 24 viewBox, stroke width 2, rounded joins/caps and currentColor.</li>
+<li><code>home</code> alias for <code>house</code>, and exact upstream duplicate <code>clock-4</code> aliased to <code>clock</code>; aliases are not counted as distinct artwork.</li>
+<li>Per-icon tags, categories, source provenance and retained ISC/MIT license notices.</li>
+</ul>
+<h3 id="rust-1">Rust</h3>
+<ul>
+<li>Dependency-free, no_std crate with compile-time embedded SVGs.</li>
+<li>Copyable Icon descriptors, Display/AsRef, static metadata, typed accessors and binary-search dynamic lookup.</li>
+<li>Automatically generated exports and exhaustive accessor round-trip tests.</li>
+</ul>
+<h3 id="web">Web</h3>
+<ul>
+<li>ESM, CommonJS and plain-script browser distribution with TypeScript declarations.</li>
+<li>Dependency-free DOM replacement, configurable sizing, safe attribute preservation and accessibility defaults.</li>
+<li>Standalone core, individual SVG-string modules and flat SVG files for selective loading.</li>
+<li>Searchable, category-filtered gallery with size/style controls, light/dark themes, copy and download.</li>
+</ul>
+<h3 id="tooling">Tooling</h3>
+<ul>
+<li>Deterministic SVG validation/generation, pinned import sources, package integrity checks and isolated consumer smoke tests.</li>
+<li>Rust, JavaScript, Python, TypeScript and real-browser regression tests.</li>
+<li>CI, publishing checklist and static-host/Vercel configuration; no automatic public release.</li>
+</ul>
+</section>
+<section id="license"><h1 id="third-party-notices">Third-party notices</h1>
+<p>Actix Icons packages Lucide and Feather artwork, with normalized SVG markup.
+Lucide includes Feather-derived artwork under MIT; other Lucide artwork is ISC.
+Filled variants are Actix modifications of the credited upstream shapes.
+Brand marks are trademarks of their owners; licenses do not grant trademark rights.</p>
+<h2 id="lucide-1-82-0">Lucide 1.82.0</h2>
+<p><a href="https://github.com/lucide-icons/lucide/tree/1.82.0">https://github.com/lucide-icons/lucide/tree/1.82.0</a></p>
+<p>ISC License</p>
+<p>Copyright (c) 2026 Lucide Icons and Contributors</p>
+<p>Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.</p>
+<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot; AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</p>
+<hr>
+<p>The following Lucide icons are derived from the Feather project:</p>
+<p>airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out</p>
+<p>The MIT License (MIT) (for the icons listed above)</p>
+<p>Copyright (c) 2013-present Cole Bemis</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</p>
+<h2 id="feather-4-29-2">Feather 4.29.2</h2>
+<p><a href="https://github.com/feathericons/feather/tree/v4.29.2">https://github.com/feathericons/feather/tree/v4.29.2</a></p>
+<p>The MIT License (MIT)</p>
+<p>Copyright (c) 2013-2023 Cole Bemis</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</p>
+</section>
+</article></main>
 <footer class="site-footer"><a class="wordmark" href="./">actix<span class="wordmark-light">icons</span></a><p>Built on open source. Made for everyone.</p><div><a href="#license">License & attribution</a><a href="https://github.com/Nour-yahyaoui/actix-icons">GitHub ↗</a></div></footer></body></html>
