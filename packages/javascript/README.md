@@ -77,13 +77,15 @@ Unlabeled DOM icons default to `aria-hidden="true"` and `focusable="false"`. A `
 
 Inline SVGs inherit `currentColor`. An external `<img>` SVG does **not** inherit text color from the parent document; it normally renders black. Use inline SVG or a CSS mask if inherited colors are needed.
 
-## Direct SVG / jsDelivr
+## Direct SVG / CDN
 
 Every SVG in the published package is available at a flat, versioned jsDelivr path:
 
 ```html
 <img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/home.svg" width="24" height="24" alt="Home">
 ```
+
+The gallery's icon detail panel includes a **CDN** tab that generates a versioned npm CDN URL for each icon. Pin a package version for reproducible production deployments.
 
 Versioned script: `https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js`.
 Floating latest: `https://cdn.jsdelivr.net/npm/actix-icons/dist/actix-icons.min.js` (convenient, not reproducible; pin a version for production). jsDelivr controls CDN caching. Self-hosted immutable version paths may use `Cache-Control: public, max-age=31536000, immutable`; never apply that policy to mutable latest URLs.

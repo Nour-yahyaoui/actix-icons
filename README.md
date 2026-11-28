@@ -32,7 +32,7 @@ npm run dev
 # /icons/home.svg — real direct SVG path
 ```
 
-The development/static server binds to `0.0.0.0:3000`, accepts preview hosts, and uses only same-origin assets. Set `PORT` to change the port. Rebuild/restart after editing website source; this intentionally simple server is not a hot-reloading framework. Deploy `website/dist` to any static host; optional [Vercel configuration](vercel.json) is included. No backend or environment variables are required.
+The development/static server binds to `0.0.0.0:3000`, accepts preview hosts, and uses only same-origin assets. Set `PORT` to change the port. Rebuild/restart after editing website source; this intentionally simple server is not a hot-reloading framework. Deploy `dist` to any static host; the included [Vercel configuration](vercel.json) builds to this output directory automatically. No backend or environment variables are required.
 
 ## Rust
 
