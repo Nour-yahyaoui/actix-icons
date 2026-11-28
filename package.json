@@ -20,7 +20,7 @@
     "check:packages": "node scripts/check-packages.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.56.1",
+    "@playwright/test": "1.65.1",
     "esbuild": "0.25.12",
     "jsdom": "26.1.0",
     "marked": "18.3.0",
