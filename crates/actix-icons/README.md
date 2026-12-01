@@ -1,8 +1,10 @@
 # Actix Icons · Rust
 
-2,144 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, `no_std` compatible. Artwork derives from Lucide and Feather, with full notices included.
+2,558 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, `no_std` compatible. Artwork derives from Lucide, Feather and Tabler, with full notices included.
 
 **Stable release 1.0.0 is published on [crates.io](https://crates.io/crates/actix-icons).** Add it with `cargo add actix-icons`, or include this dependency in your Cargo manifest:
+
+**1.1.0 update:** this guide and checkout include 414 new Tabler outline icons (2,558 distinct icons total) and `chart` → `chart-column`. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for publication steps.
 
 ```toml
 [dependencies]
@@ -27,7 +29,7 @@ The crate returns SVG markup; it does not open a GUI or draw icons in the termin
 
 ## API
 
-- `icons::home()`, `icons::settings()`, `icons::github()` and the other generated accessors return a copyable, strongly typed `Icon`. There is one accessor per canonical icon, plus the `home` and `clock-4` aliases.
+- `icons::home()`, `icons::settings()`, `icons::github()` and the other generated accessors return a copyable, strongly typed `Icon`. There is one accessor per canonical icon, plus the `chart`, `home` and `clock-4` aliases.
 - `get(name: &str) -> Option<Icon>`: case-sensitive, kebab-case lookup, O(log n), no allocation.
 - `Icon::svg() -> &'static str`: embedded SVG markup.
 - `Icon::name()`: canonical name (`home` resolves to `house`; `clock-4` resolves to `clock`).

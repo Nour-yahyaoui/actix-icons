@@ -1,9 +1,9 @@
 [package]
 name = "actix-icons"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 rust-version = "1.70"
-description = "2,144 consistent SVG icons: compile-time embedding, typed accessors and zero dependencies"
+description = "2,558 consistent SVG icons: compile-time embedding, typed accessors and zero dependencies"
 authors = ["Actix Icons contributors"]
 license = "MIT AND ISC"
 repository = "https://github.com/Nour-yahyaoui/actix-icons"

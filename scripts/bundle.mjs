@@ -4,7 +4,8 @@ import path from 'node:path';
 
 const check = process.argv.includes('--check');
 const base = 'packages/javascript';
-const banner = '/*! Actix Icons v1.0.0 | Code MIT; artwork ISC & MIT | See THIRD_PARTY_NOTICES.md */';
+const { version } = JSON.parse(await readFile('package.json', 'utf8'));
+const banner = `/*! Actix Icons v${version} | Code MIT; artwork ISC & MIT | See THIRD_PARTY_NOTICES.md */`;
 const targets = [
   ['src/index.js', 'dist/actix-icons.js', 'esm', false],
   ['src/index.js', 'dist/actix-icons.cjs', 'cjs', false],

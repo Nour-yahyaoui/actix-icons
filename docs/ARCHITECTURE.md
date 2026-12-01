@@ -2,9 +2,9 @@
 
 ## One source, many targets
 
-Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather's artwork. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
+Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather's artwork. The new 414 Tabler outlines are MIT-licensed and retain Paweł Kuna's notice. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
 
-The initial set has **2,144 distinct icons**, including 13 Feather brand marks and eight filled adaptations. `home` is a documented alias of `house`; the identical upstream `clock-4` artwork is deduplicated as an alias of `clock`. Aliases never inflate the collection count. Lucide's other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.
+The 1.1.0 collection has **2,558 distinct icons** (2,144 from 1.0.0 plus 414 reviewed Tabler additions), including 13 Feather brand marks and eight filled adaptations. `chart` aliases `chart-column`; `home` is a documented alias of `house`; the identical upstream `clock-4` artwork is deduplicated as an alias of `clock`. Aliases never inflate the collection count. Lucide's other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.
 
 ## Canonical SVG specification
 
@@ -56,7 +56,8 @@ Adding an SVG requires its one metadata record, not manual edits to multiple SDK
 
 - Lucide **1.82.0**, Git commit `9cb3934c3628dfe3fbb34bc4c12209b2cee3a49f`: https://github.com/lucide-icons/lucide/tree/1.82.0
 - Feather **4.29.2** npm distribution: https://github.com/feathericons/feather/tree/v4.29.2
-- Exact license texts: `licenses/LUCIDE.txt`, `licenses/FEATHER.txt`; their hashes are pinned in `metadata/collection.json`.
+- Tabler **3.55.0** npm distribution (414 selected outlines): https://github.com/tabler/tabler-icons/tree/v3.55.0
+- Exact license texts: `licenses/LUCIDE.txt`, `licenses/FEATHER.txt`, `licenses/TABLER.txt`; their hashes are pinned in `metadata/collection.json`.
 
 The initial import is reproducible with:
 
@@ -84,3 +85,11 @@ The Rust crate is `no_std`, dependency-free and embeds all SVGs. Typed access re
 The full JavaScript entry includes the complete registry for offline `get()`/`create()`. Use `actix-icons/icon/<name>` plus `actix-icons/core` or direct SVG URLs when payload matters. The DOM engine lazily caches parsed templates per document, returns imported clones owned by the target document, preserves safe attributes, never rewrites an already-rendered SVG and does not install observers. No React/Vue runtime dependencies or framework component packages are implied.
 
 The gallery pages through 64 icons at a time, filters names/tags/categories locally, exposes downloadable SVGs and code snippets, and persists only theme preference. No analytics, fonts, third-party CDNs, accounts or backend are required. The static website can be deployed to any host; the root `vercel.json` supplies an optional deployment configuration.
+
+**Important:** the initial importer above reconstructs the 1.0.0 baseline. Run the Tabler importer below afterward to retain the 1.1.0 expansion; normal builds should only use `npm run generate`.
+
+## Reproducing the 1.1.0 expansion
+
+The bounded selection is `metadata/imports/tabler-3.55.0.json`, pinned to `@tabler/icons@3.55.0` by SHA-512 archive integrity and per-SVG SHA-256. Download that npm archive into an ignored cache, verify its integrity, and extract it. Run `python3 scripts/import-tabler.py --package PATH/TO/package`, then `npm run generate`. Normal builds do not download upstream packages. The importer removes only the invisible viewport helper and root class, preserves visible geometry, applies the canonical root attributes, and rejects duplicate geometry and unsafe markup. `licenses/TABLER.txt` is checksum-verified and bundled into both packages.
+
+`metadata/releases/1.0.0.json` freezes every original SVG hash and alias so regression tests prevent accidental breaking changes. Aliases are never counted as additional icons.

@@ -1,10 +1,11 @@
 <!-- Generated from docs/*.md by scripts/generate-documentation.mjs. Do not edit this HTML directly. -->
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Actix Icons installation, API, accessibility, licensing and publishing documentation."><title>Documentation — Actix Icons</title><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><script src="../assets/actix-icons.min.js" defer></script><script src="../common.js" defer></script></head>
-<body><a class="skip-link" href="#documentation">Skip to documentation</a><header class="site-header"><a class="wordmark" href="../" aria-label="Actix Icons home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>actix<span class="wordmark-light">icons</span></a><nav aria-label="Main navigation"><a href="../">Icons</a><a class="active" aria-current="page" href="../documentation.html">Documentation</a><a href="#changelog">Changelog</a></nav><div class="header-actions"><span class="version-pill">v1.0.0 <span>stable</span></span><a class="github-link" href="https://github.com/Nour-yahyaoui/actix-icons"><i data-icon="github"></i><span>GitHub</span><i data-icon="arrow-up-right"></i></a><button class="icon-button theme-toggle" aria-label="Switch to dark theme"><i data-icon="moon"></i></button></div></header>
-<main class="docs-layout"><aside class="docs-nav" aria-label="Documentation sections"><span class="eyebrow">DOCUMENTATION</span><a href="#installation">JavaScript & HTML</a><a href="#rust">Rust crate</a><a href="#architecture">Architecture & conventions</a><a href="#publishing">Publishing & CDN</a><a href="#changelog">Changelog</a><a href="#license">License & attribution</a></aside><article id="documentation" class="docs-content"><div class="release-note"><strong>Stable release 1.0.0</strong> · Available on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Install a package or use jsDelivr directly in HTML.</div><section id="installation"><h1 id="actix-icons-javascript-html">Actix Icons · JavaScript &amp; HTML</h1>
-<p>2,144 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather artwork; bundled ISC/MIT attribution must be retained.</p>
+<body><a class="skip-link" href="#documentation">Skip to documentation</a><header class="site-header"><a class="wordmark" href="../" aria-label="Actix Icons home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>actix<span class="wordmark-light">icons</span></a><nav aria-label="Main navigation"><a href="../">Icons</a><a class="active" aria-current="page" href="../documentation.html">Documentation</a><a href="#changelog">Changelog</a></nav><div class="header-actions"><span class="version-pill">v1.1.0 <span>preview</span></span><a class="github-link" href="https://github.com/Nour-yahyaoui/actix-icons"><i data-icon="github"></i><span>GitHub</span><i data-icon="arrow-up-right"></i></a><button class="icon-button theme-toggle" aria-label="Switch to dark theme"><i data-icon="moon"></i></button></div></header>
+<main class="docs-layout"><aside class="docs-nav" aria-label="Documentation sections"><span class="eyebrow">DOCUMENTATION</span><a href="#installation">JavaScript & HTML</a><a href="#rust">Rust crate</a><a href="#architecture">Architecture & conventions</a><a href="#publishing">Publishing & CDN</a><a href="#changelog">Changelog</a><a href="#license">License & attribution</a></aside><article id="documentation" class="docs-content"><div class="release-note"><strong>1.1.0 collection preview</strong> · 414 new icons. Stable release 1.0.0 · Available on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Install a package or use jsDelivr directly in HTML.</div><section id="installation"><h1 id="actix-icons-javascript-html">Actix Icons · JavaScript &amp; HTML</h1>
+<p>2,558 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather/Tabler artwork; bundled ISC/MIT attribution must be retained.</p>
 <p><strong>Stable release 1.0.0 is published on <a href="https://www.npmjs.com/package/actix-icons">npm</a>.</strong> Install it with <code>npm install actix-icons</code>, or use the versioned jsDelivr script below without installing any build tools.</p>
+<p><strong>1.1.0 update:</strong> this guide and checkout include 414 new Tabler outline icons (2,558 distinct icons total) and <code>chart</code> → <code>chart-column</code>. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository <a href="https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md">1.1.0 release checklist</a> for publication steps.</p>
 <h2 id="plain-html-no-node-npm-or-build-tool">Plain HTML (no Node, npm or build tool)</h2>
 <p>Include the published bundle and create your icons:</p>
 <pre><code class="language-html">&lt;script src=&quot;https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/dist/actix-icons.min.js&quot;&gt;&lt;/script&gt;
@@ -23,7 +24,7 @@ const svgString = get(&#39;home&#39;); // string | undefined, works without a DO
 const element = createIcon(&#39;settings&#39;, { size: 32, label: &#39;Settings&#39; });
 if (element) document.body.append(element);
 </code></pre>
-<p>CommonJS: <code>const { get } = require(&#39;actix-icons&#39;)</code>. <code>home</code> aliases <code>house</code>; <code>clock-4</code> aliases <code>clock</code>. Names are case-sensitive kebab-case. Unknown names return <code>undefined</code>; <code>create()</code> leaves unknown placeholders untouched. <code>names</code> is a sorted, read-only list including supported aliases. TypeScript consumers may import the generated <code>IconName</code> union. <code>catalog.json</code> includes categories, tags, provenance and Rust names. Its <code>file</code> field is the flat SVG path relative to the package or website root; <code>sourceFile</code> records the canonical repository path. Source license notices are included under <code>licenses/</code> as well as the combined third-party notice.</p>
+<p>CommonJS: <code>const { get } = require(&#39;actix-icons&#39;)</code>. <code>chart</code> aliases <code>chart-column</code>; <code>home</code> aliases <code>house</code>; <code>clock-4</code> aliases <code>clock</code>. Names are case-sensitive kebab-case. Unknown names return <code>undefined</code>; <code>create()</code> leaves unknown placeholders untouched. <code>names</code> is a sorted, read-only list including supported aliases. TypeScript consumers may import the generated <code>IconName</code> union. <code>catalog.json</code> includes categories, tags, provenance and Rust names. Its <code>file</code> field is the flat SVG path relative to the package or website root; <code>sourceFile</code> records the canonical repository path. Source license notices are included under <code>licenses/</code> as well as the combined third-party notice.</p>
 <h2 id="small-bundles-load-only-what-you-use">Small bundles: load only what you use</h2>
 <p>The full entry and browser global contain the entire collection (about 1 MB before compression, measured during builds). This is convenient but <strong>not</strong> a tiny initial download. For performance-sensitive applications:</p>
 <pre><code class="language-js">import home from &#39;actix-icons/icon/home&#39;;
@@ -80,8 +81,9 @@ import home from &#39;actix-icons/icon/home&#39;;
 <p>See repository <code>docs/PUBLISHING.md</code> for release/verification instructions and <code>THIRD_PARTY_NOTICES.md</code> for attribution and trademark caveats.</p>
 </section>
 <section id="rust"><h1 id="actix-icons-rust">Actix Icons · Rust</h1>
-<p>2,144 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, <code>no_std</code> compatible. Artwork derives from Lucide and Feather, with full notices included.</p>
+<p>2,558 consistent SVG icons, compiled into your program. Zero dependencies, no runtime filesystem or network, no allocation, <code>no_std</code> compatible. Artwork derives from Lucide, Feather and Tabler, with full notices included.</p>
 <p><strong>Stable release 1.0.0 is published on <a href="https://crates.io/crates/actix-icons">crates.io</a>.</strong> Add it with <code>cargo add actix-icons</code>, or include this dependency in your Cargo manifest:</p>
+<p><strong>1.1.0 update:</strong> this guide and checkout include 414 new Tabler outline icons (2,558 distinct icons total) and <code>chart</code> → <code>chart-column</code>. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository <a href="https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md">1.1.0 release checklist</a> for publication steps.</p>
 <pre><code class="language-toml">[dependencies]
 actix-icons = &quot;1.0&quot;
 </code></pre>
@@ -100,7 +102,7 @@ fn main() {
 <p>The crate returns SVG markup; it does not open a GUI or draw icons in the terminal. Insert the SVG into an HTML view, render it with an SVG-capable UI framework, or save <code>icon.svg()</code> to an SVG file. Full API documentation is available on <a href="https://docs.rs/actix-icons">docs.rs</a>.</p>
 <h2 id="api">API</h2>
 <ul>
-<li><code>icons::home()</code>, <code>icons::settings()</code>, <code>icons::github()</code> and the other generated accessors return a copyable, strongly typed <code>Icon</code>. There is one accessor per canonical icon, plus the <code>home</code> and <code>clock-4</code> aliases.</li>
+<li><code>icons::home()</code>, <code>icons::settings()</code>, <code>icons::github()</code> and the other generated accessors return a copyable, strongly typed <code>Icon</code>. There is one accessor per canonical icon, plus the <code>chart</code>, <code>home</code> and <code>clock-4</code> aliases.</li>
 <li><code>get(name: &amp;str) -&gt; Option&lt;Icon&gt;</code>: case-sensitive, kebab-case lookup, O(log n), no allocation.</li>
 <li><code>Icon::svg() -&gt; &amp;&#39;static str</code>: embedded SVG markup.</li>
 <li><code>Icon::name()</code>: canonical name (<code>home</code> resolves to <code>house</code>; <code>clock-4</code> resolves to <code>clock</code>).</li>
@@ -120,8 +122,8 @@ fn main() {
 </section>
 <section id="architecture"><h1 id="architecture-icon-conventions">Architecture &amp; icon conventions</h1>
 <h2 id="one-source-many-targets">One source, many targets</h2>
-<p>Canonical artwork lives in <code>icons/&lt;primary-category&gt;/&lt;name&gt;.svg</code>. <code>metadata/collection.json</code> describes each asset&#39;s tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather&#39;s artwork. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve <code>THIRD_PARTY_NOTICES.md</code> and the original notices under <code>licenses/</code>.</p>
-<p>The initial set has <strong>2,144 distinct icons</strong>, including 13 Feather brand marks and eight filled adaptations. <code>home</code> is a documented alias of <code>house</code>; the identical upstream <code>clock-4</code> artwork is deduplicated as an alias of <code>clock</code>. Aliases never inflate the collection count. Lucide&#39;s other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.</p>
+<p>Canonical artwork lives in <code>icons/&lt;primary-category&gt;/&lt;name&gt;.svg</code>. <code>metadata/collection.json</code> describes each asset&#39;s tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather&#39;s artwork. The new 414 Tabler outlines are MIT-licensed and retain Paweł Kuna&#39;s notice. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve <code>THIRD_PARTY_NOTICES.md</code> and the original notices under <code>licenses/</code>.</p>
+<p>The 1.1.0 collection has <strong>2,558 distinct icons</strong> (2,144 from 1.0.0 plus 414 reviewed Tabler additions), including 13 Feather brand marks and eight filled adaptations. <code>chart</code> aliases <code>chart-column</code>; <code>home</code> is a documented alias of <code>house</code>; the identical upstream <code>clock-4</code> artwork is deduplicated as an alias of <code>clock</code>. Aliases never inflate the collection count. Lucide&#39;s other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.</p>
 <h2 id="canonical-svg-specification">Canonical SVG specification</h2>
 <ul>
 <li>One SVG root in the SVG namespace, transparent background, 24 × 24 viewBox and 24px width/height.</li>
@@ -187,7 +189,8 @@ npm run validate  # read-only consistency check, including bundles and declarati
 <ul>
 <li>Lucide <strong>1.82.0</strong>, Git commit <code>9cb3934c3628dfe3fbb34bc4c12209b2cee3a49f</code>: <a href="https://github.com/lucide-icons/lucide/tree/1.82.0">https://github.com/lucide-icons/lucide/tree/1.82.0</a></li>
 <li>Feather <strong>4.29.2</strong> npm distribution: <a href="https://github.com/feathericons/feather/tree/v4.29.2">https://github.com/feathericons/feather/tree/v4.29.2</a></li>
-<li>Exact license texts: <code>licenses/LUCIDE.txt</code>, <code>licenses/FEATHER.txt</code>; their hashes are pinned in <code>metadata/collection.json</code>.</li>
+<li>Tabler <strong>3.55.0</strong> npm distribution (414 selected outlines): <a href="https://github.com/tabler/tabler-icons/tree/v3.55.0">https://github.com/tabler/tabler-icons/tree/v3.55.0</a></li>
+<li>Exact license texts: <code>licenses/LUCIDE.txt</code>, <code>licenses/FEATHER.txt</code>, <code>licenses/TABLER.txt</code>; their hashes are pinned in <code>metadata/collection.json</code>.</li>
 </ul>
 <p>The initial import is reproducible with:</p>
 <pre><code class="language-sh">mkdir -p .cache/upstream
@@ -208,11 +211,17 @@ npm run generate
 <p>The Rust crate is <code>no_std</code>, dependency-free and embeds all SVGs. Typed access returns a small <code>Copy</code> descriptor; dynamic lookup is a binary search over static names. Linker elimination of unused data is compiler/build dependent; using the full registry intentionally keeps the complete collection reachable.</p>
 <p>The full JavaScript entry includes the complete registry for offline <code>get()</code>/<code>create()</code>. Use <code>actix-icons/icon/&lt;name&gt;</code> plus <code>actix-icons/core</code> or direct SVG URLs when payload matters. The DOM engine lazily caches parsed templates per document, returns imported clones owned by the target document, preserves safe attributes, never rewrites an already-rendered SVG and does not install observers. No React/Vue runtime dependencies or framework component packages are implied.</p>
 <p>The gallery pages through 64 icons at a time, filters names/tags/categories locally, exposes downloadable SVGs and code snippets, and persists only theme preference. No analytics, fonts, third-party CDNs, accounts or backend are required. The static website can be deployed to any host; the root <code>vercel.json</code> supplies an optional deployment configuration.</p>
+<p><strong>Important:</strong> the initial importer above reconstructs the 1.0.0 baseline. Run the Tabler importer below afterward to retain the 1.1.0 expansion; normal builds should only use <code>npm run generate</code>.</p>
+<h2 id="reproducing-the-1-1-0-expansion">Reproducing the 1.1.0 expansion</h2>
+<p>The bounded selection is <code>metadata/imports/tabler-3.55.0.json</code>, pinned to <code>@tabler/icons@3.55.0</code> by SHA-512 archive integrity and per-SVG SHA-256. Download that npm archive into an ignored cache, verify its integrity, and extract it. Run <code>python3 scripts/import-tabler.py --package PATH/TO/package</code>, then <code>npm run generate</code>. Normal builds do not download upstream packages. The importer removes only the invisible viewport helper and root class, preserves visible geometry, applies the canonical root attributes, and rejects duplicate geometry and unsafe markup. <code>licenses/TABLER.txt</code> is checksum-verified and bundled into both packages.</p>
+<p><code>metadata/releases/1.0.0.json</code> freezes every original SVG hash and alias so regression tests prevent accidental breaking changes. Aliases are never counted as additional icons.</p>
 </section>
 <section id="publishing"><h1 id="release-maintenance">Release maintenance</h1>
 <h2 id="current-release-1-0-0">Current release: 1.0.0</h2>
 <p>Actix Icons <strong>1.0.0 is published and ready to use</strong> on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Consumers can run <code>npm install actix-icons</code> or <code>cargo add actix-icons</code>; no checkout, local tarball or registry login is required. The browser bundle and SVGs are distributed through jsDelivr from the npm package. See the <a href="https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0">GitHub release</a> for release notes and source downloads.</p>
 <p>The steps below are a <strong>maintainer checklist for future releases</strong>, not prerequisites for installing the current release. Use <strong>Actix Icons</strong> for the product name, <strong><code>actix-icons</code></strong> for both registries, <code>actix_icons</code> for Rust imports and <code>ActixIcons</code> for the browser global. Never put credentials or tokens in the repository or chat.</p>
+<h2 id="next-version-1-1-0">Next version: 1.1.0</h2>
+<p>The current checkout prepares 1.1.0 with 414 additional icons, the <code>chart</code> alias and unchanged 1.0.0 SVGs/APIs. See the <a href="https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md">1.1.0 release checklist</a> for exact publish and consumer verification steps. The published 1.0.0 remains ready to use until the next registry release is verified.</p>
 <h2 id="1-prepare-the-next-version">1. Prepare the next version</h2>
 <p>Choose a new semantic version and update the workspace/package manifests, lockfiles, changelog, versioned examples and website labels together. Keep generator templates and their generated outputs consistent. Released versions are immutable: do not attempt to republish 1.0.0. Repository README edits do not modify archives already published to a registry; include documentation updates in the next package release.</p>
 <h2 id="2-validate-a-clean-checkout">2. Validate a clean checkout</h2>
@@ -279,6 +288,20 @@ npm run build
 </section>
 <section id="changelog"><h1 id="changelog-1">Changelog</h1>
 <p>All notable changes are documented here. This project follows semantic versioning.</p>
+<h2 id="1-1-0-next-release">1.1.0 — Next release</h2>
+<h3 id="added">Added</h3>
+<ul>
+<li>414 distinct Tabler 3.55.0 outline icons, bringing the collection to <strong>2,558 distinct SVGs</strong> across 25 categories. Three aliases bring the public name/path count to <strong>2,561</strong>; aliases do not count as new artwork.</li>
+<li>Charts (Sankey, treemap, histogram, funnel, cohort, donut), gestures, healthcare, circuits, sports, food, transport, buildings, AI, HTTP methods and database relationships.</li>
+<li><code>chart</code> → <code>chart-column</code> alias across dynamic lookup, Rust accessors, TypeScript, individual imports and direct SVG files. Existing <code>hand</code> and <code>clock</code> remain available.</li>
+<li>Reproducible, bounded Tabler importer with pinned upstream archive integrity, per-icon hashes and full MIT attribution to Paweł Kuna.</li>
+<li>Frozen 1.0.0 SVG/alias compatibility checks and expanded gallery, archive, Rust and TypeScript tests.</li>
+</ul>
+<h3 id="compatibility-and-release">Compatibility and release</h3>
+<ul>
+<li>Every 1.0.0 icon name, alias and SVG remains unchanged; APIs and runtime dependency counts are unchanged.</li>
+<li>Package manifests and lockfiles are prepared for 1.1.0. The published 1.0.0 packages remain usable. See <a href="https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md">the 1.1.0 release checklist</a> for registry publication and verification.</li>
+</ul>
 <h2 id="1-0-0">1.0.0</h2>
 <p>Initial stable release, published on <a href="https://www.npmjs.com/package/actix-icons">npm</a> and <a href="https://crates.io/crates/actix-icons">crates.io</a>. Use the JavaScript bundle and individual SVGs through jsDelivr, or install either package directly. <a href="https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0">GitHub release and source downloads</a>.</p>
 <h3 id="collection">Collection</h3>
@@ -310,7 +333,7 @@ npm run build
 </ul>
 </section>
 <section id="license"><h1 id="third-party-notices">Third-party notices</h1>
-<p>Actix Icons packages Lucide and Feather artwork, with normalized SVG markup.
+<p>Actix Icons packages Lucide, Feather and Tabler artwork, with normalized SVG markup.
 Lucide includes Feather-derived artwork under MIT; other Lucide artwork is ISC.
 Filled variants are Actix modifications of the credited upstream shapes.
 Brand marks are trademarks of their owners; licenses do not grant trademark rights.</p>
@@ -352,6 +375,25 @@ SOFTWARE.</p>
 <p><a href="https://github.com/feathericons/feather/tree/v4.29.2">https://github.com/feathericons/feather/tree/v4.29.2</a></p>
 <p>The MIT License (MIT)</p>
 <p>Copyright (c) 2013-2023 Cole Bemis</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</p>
+<h2 id="tabler-3-55-0">Tabler 3.55.0</h2>
+<p><a href="https://github.com/tabler/tabler-icons/tree/v3.55.0">https://github.com/tabler/tabler-icons/tree/v3.55.0</a></p>
+<p>MIT License</p>
+<p>Copyright (c) 2020-2026 Paweł Kuna</p>
 <p>Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the &quot;Software&quot;), to deal
 in the Software without restriction, including without limitation the rights

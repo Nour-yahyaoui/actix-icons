@@ -1,8 +1,10 @@
 # Actix Icons · JavaScript & HTML
 
-2,144 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather artwork; bundled ISC/MIT attribution must be retained.
+2,558 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather/Tabler artwork; bundled ISC/MIT attribution must be retained.
 
 **Stable release 1.0.0 is published on [npm](https://www.npmjs.com/package/actix-icons).** Install it with `npm install actix-icons`, or use the versioned jsDelivr script below without installing any build tools.
+
+**1.1.0 update:** this guide and checkout include 414 new Tabler outline icons (2,558 distinct icons total) and `chart` → `chart-column`. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for publication steps.
 
 ## Plain HTML (no Node, npm or build tool)
 
@@ -32,7 +34,7 @@ const element = createIcon('settings', { size: 32, label: 'Settings' });
 if (element) document.body.append(element);
 ```
 
-CommonJS: `const { get } = require('actix-icons')`. `home` aliases `house`; `clock-4` aliases `clock`. Names are case-sensitive kebab-case. Unknown names return `undefined`; `create()` leaves unknown placeholders untouched. `names` is a sorted, read-only list including supported aliases. TypeScript consumers may import the generated `IconName` union. `catalog.json` includes categories, tags, provenance and Rust names. Its `file` field is the flat SVG path relative to the package or website root; `sourceFile` records the canonical repository path. Source license notices are included under `licenses/` as well as the combined third-party notice.
+CommonJS: `const { get } = require('actix-icons')`. `chart` aliases `chart-column`; `home` aliases `house`; `clock-4` aliases `clock`. Names are case-sensitive kebab-case. Unknown names return `undefined`; `create()` leaves unknown placeholders untouched. `names` is a sorted, read-only list including supported aliases. TypeScript consumers may import the generated `IconName` union. `catalog.json` includes categories, tags, provenance and Rust names. Its `file` field is the flat SVG path relative to the package or website root; `sourceFile` records the canonical repository path. Source license notices are included under `licenses/` as well as the combined third-party notice.
 
 ## Small bundles: load only what you use
 

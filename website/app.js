@@ -8,7 +8,7 @@
   const params = new URLSearchParams(location.search);
   const state = { query: params.get('q') ?? '', category: params.get('category') ?? 'all', style: params.get('style') ?? 'all', limit: 64, selected: null, format: 'svg' };
   const categoryIcons = { all: 'grid-2x2', arrows: 'move-up-right', actions: 'mouse-pointer-2', interface: 'panels-top-left', files: 'folder', development: 'code-xml', devices: 'monitor', communication: 'message-circle', social: 'share-2', finance: 'chart-no-axes-combined', shopping: 'shopping-bag', education: 'graduation-cap', science: 'flask-conical', transportation: 'car', buildings: 'map-pin', nature: 'sun', media: 'play', security: 'shield-check', users: 'users', system: 'settings', notifications: 'bell', gaming: 'gamepad-2', ai: 'sparkles', databases: 'database', networking: 'cloud', shapes: 'shapes' };
-  const featured = ['house', 'search', 'settings', 'menu', 'x', 'arrow-right', 'arrow-up-right', 'check', 'plus', 'minus', 'chevron-down', 'chevron-right', 'user', 'users', 'heart', 'star', 'bell', 'mail', 'message-circle', 'send', 'calendar', 'clock', 'image', 'camera', 'play', 'pause', 'volume-2', 'headphones', 'download', 'upload', 'link', 'external-link', 'copy', 'clipboard', 'pencil', 'trash', 'folder', 'file', 'file-text', 'code-xml', 'terminal', 'github', 'git-branch', 'globe', 'cloud', 'database', 'lock', 'shield-check', 'key-round', 'eye', 'eye-off', 'sun', 'moon', 'sparkles', 'zap', 'layers', 'layout-dashboard', 'sliders-horizontal', 'map-pin', 'compass', 'bookmark', 'shopping-bag', 'credit-card', 'circle-help'];
+  const featured = ['hand', 'chart-column', 'house', 'search', 'settings', 'menu', 'x', 'arrow-right', 'arrow-up-right', 'check', 'plus', 'minus', 'chevron-down', 'chevron-right', 'user', 'users', 'heart', 'star', 'bell', 'mail', 'message-circle', 'send', 'calendar', 'clock', 'image', 'camera', 'play', 'pause', 'volume-2', 'headphones', 'download', 'upload', 'link', 'external-link', 'copy', 'clipboard', 'pencil', 'trash', 'folder', 'file', 'file-text', 'code-xml', 'terminal', 'github', 'git-branch', 'globe', 'cloud', 'database', 'lock', 'shield-check', 'key-round', 'eye', 'eye-off', 'sun', 'moon', 'sparkles', 'zap', 'layers', 'layout-dashboard', 'sliders-horizontal', 'map-pin', 'compass', 'bookmark', 'shopping-bag', 'credit-card', 'circle-help'];
   let catalog, icons, matches;
   let toastTimer;
   function notify(message) {
@@ -98,7 +98,7 @@
       case 'html': return `<i data-icon="${icon.name}" aria-hidden="true"></i>\n<script>ActixIcons.create();</script>`;
       case 'rust': return `use actix_icons::icons;\n\nlet icon = icons::${icon.rustName}();\nprintln!("{}", icon);`;
       case 'js': return `import svg from 'actix-icons/icon/${icon.name}';\nimport { createIconFromSvg } from 'actix-icons/core';\n\ndocument.body.append(createIconFromSvg(svg));`;
-      case 'cdn': return `<img src="https://cdn.jsdelivr.net/npm/actix-icons@1.0.0/icons/${icon.name}.svg" width="24" height="24" alt="${icon.name}">`;
+      case 'cdn': return `<img src="https://cdn.jsdelivr.net/npm/actix-icons@${catalog.version}/icons/${icon.name}.svg" width="24" height="24" alt="${icon.name}">`;
       default: return ActixIcons.get(icon.name);
     }
   }

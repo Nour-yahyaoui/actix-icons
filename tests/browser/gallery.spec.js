@@ -11,8 +11,8 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   await expect(page.locator('script[src$="actix-icons.min.js"]')).toHaveCount(1);
   expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
   await expect(page.locator('.icon-card')).toHaveCount(64);
-  await expect(page.locator('#result-count')).toHaveText('2,144');
-  await expect(page.locator('.site-header .version-pill')).toHaveText('v1.0.0 stable');
+  await expect(page.locator('#result-count')).toHaveText('2,558');
+  await expect(page.locator('.site-header .version-pill')).toHaveText('v1.1.0 preview');
   await expect(page.locator('.install-commands')).toContainText('npm install actix-icons');
   await expect(page.locator('.install-commands')).toContainText('cargo add actix-icons');
   await expect(page.locator('.creator-credit')).toBeVisible();
@@ -45,7 +45,7 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   await page.getByRole('button', { name: 'Close icon details' }).click();
   await page.locator('#search').fill('');
   await page.locator('[data-category="ai"]').click();
-  await expect(page.locator('#result-count')).toHaveText('20');
+  await expect(page.locator('#result-count')).toHaveText('30');
   await expect(page.locator('#category-heading')).toHaveText('AI & machine learning');
   await page.locator('[data-category="all"]').click();
   await page.locator('#style-filter').selectOption('filled');
@@ -56,7 +56,7 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   await page.locator('#search').fill('zzzz-no-matching-icons');
   await expect(page.locator('#empty-state')).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters' }).click();
-  await expect(page.locator('#result-count')).toHaveText('2,144');
+  await expect(page.locator('#result-count')).toHaveText('2,558');
   const themeButton = page.locator('.theme-toggle');
   const previous = await page.locator('html').getAttribute('data-theme');
   await themeButton.click();
@@ -133,4 +133,24 @@ test('documentation routes serve full guides without client-side JavaScript', as
   } finally {
     await context.close();
   }
+});
+
+
+test('requested icons and the 1.1.0 expansion are discoverable and usable', async ({ page, request }) => {
+  await page.goto('/');
+  for (const [query, canonical] of [['hand', 'hand'], ['chart', 'chart-column'], ['clock', 'clock'], ['chart-sankey', 'chart-sankey'], ['ai-agent', 'ai-agent']]) {
+    await page.locator('#search').fill(query);
+    const card = page.locator(`.icon-card[data-icon-name="${canonical}"]`);
+    await expect(card).toBeVisible();
+    await card.click();
+    await expect(page.locator('#detail-name')).toHaveText(canonical);
+    await page.getByRole('tab', { name: 'CDN', exact: true }).click();
+    await expect(page.locator('#detail-code')).toContainText(`actix-icons@1.1.0/icons/${canonical}.svg`);
+    await page.getByRole('button', { name: 'Close icon details' }).click();
+    const response = await request.get(`/icons/${query}.svg`);
+    expect(response.status()).toBe(200);
+    expect(await response.text()).toContain('viewBox="0 0 24 24"');
+  }
+  await page.goto('/documentation.html#license');
+  await expect(page.locator('#license')).toContainText('Paweł Kuna');
 });

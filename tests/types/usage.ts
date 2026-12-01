@@ -16,3 +16,10 @@ const invalid: IconName = 'this-is-not-an-icon';
 // @ts-expect-error: size must be a number or CSS string
 createIcon('home', { size: false });
 void [svg, element, replacements, list, invalid];
+
+// Added names and generic chart alias must ship in public types and individual exports.
+import chart from 'actix-icons/icon/chart';
+import sankey from 'actix-icons/icon/chart-sankey';
+import hand from 'actix-icons/icon/hand';
+const addedNames: IconName[] = ['chart', 'hand', 'clock', 'hand-click', 'chart-sankey', 'ai-agent', 'building-mosque'];
+void [chart, sankey, hand, addedNames];
