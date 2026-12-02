@@ -2,7 +2,7 @@ use actix_icons::{get, icons, ALL, NAMES};
 
 #[test]
 fn every_icon_is_embedded_and_round_trips() {
-    assert_eq!(ALL.len(), 2144);
+    assert_eq!(ALL.len(), 2558);
     assert_eq!(NAMES.len(), ALL.len());
     for (index, icon) in ALL.iter().enumerate() {
         assert_eq!(get(icon.name()), Some(*icon));
@@ -57,4 +57,17 @@ fn unknown_and_untrusted_names_are_not_resolved() {
 fn public_types_are_send_sync() {
     fn assert_send_sync<T: Send + Sync>() {}
     assert_send_sync::<actix_icons::Icon>();
+}
+
+#[test]
+fn collection_expansion_and_requested_names() {
+    assert_eq!(get("hand"), Some(icons::hand()));
+    assert_eq!(get("clock"), Some(icons::clock()));
+    assert_eq!(get("chart"), Some(icons::chart_column()));
+    assert_eq!(icons::chart(), icons::chart_column());
+    assert_eq!(get("hand-click"), Some(icons::hand_click()));
+    assert_eq!(get("chart-sankey"), Some(icons::chart_sankey()));
+    assert_eq!(get("building-mosque"), Some(icons::building_mosque()));
+    assert_eq!(get("ai-agent"), Some(icons::ai_agent()));
+    assert_eq!(get("http-post"), Some(icons::http_post()));
 }

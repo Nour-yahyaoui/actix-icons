@@ -2,13 +2,19 @@
 
 **Small details. Endless possibilities.**
 
-A real, multi-platform icon library with **2,144 distinct icons**, **25 categories**, canonical SVG artwork, a dependency-free Rust crate, JavaScript/HTML distributions, and a searchable static gallery.
+A real, multi-platform icon library with **2,558 distinct icons**, **25 categories**, canonical SVG artwork, a dependency-free Rust crate, JavaScript/HTML distributions, and a searchable static gallery.
 
 > **Stable release 1.0.0 is available now.** Install **`actix-icons`** from [npm](https://www.npmjs.com/package/actix-icons) or [crates.io](https://crates.io/crates/actix-icons), or use the versioned jsDelivr script directly in HTML. See the [GitHub release](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0) for release notes and source downloads.
 
+## 1.1.0 collection update
+
+This checkout prepares **1.1.0** with **414 additional distinct outline icons** and the `chart` alias. The published **1.0.0** release remains ready to install; the new icons and alias require the 1.1.0 package once released (or a local build of this checkout). Existing icons and APIs are unchanged. See [the 1.1.0 release checklist](docs/RELEASE-1.1.0.md).
+
+Try `hand`, `clock`, `chart`, `hand-click`, `chart-sankey`, `lungs`, `building-mosque`, `http-post`, or `ai-agent` in the gallery.
+
 ## What's included
 
-- **2,123 unique Lucide outlines**, 13 Feather brand marks and eight filled adaptations. Reviewed ISC/MIT sources; no random/generated filler.
+- **2,123 unique Lucide outlines**, 13 Feather brand marks, eight filled adaptations and **414 Tabler outlines**. Reviewed ISC/MIT sources; no random/generated filler.
 - 24 × 24 SVGs, stroke width 2, rounded joins/caps and `currentColor`.
 - `actix-icons` Rust crate: compile-time assets, `no_std`, no dependencies, no allocations, typed functions and dynamic lookup.
 - `actix-icons` JavaScript package: ESM, CommonJS, browser global, TypeScript declarations, DOM replacement, accessibility defaults, per-icon modules and a standalone core.
@@ -16,7 +22,7 @@ A real, multi-platform icon library with **2,144 distinct icons**, **25 categori
 - Gallery: name/tag search, 25 category filters, filled/outline filters, preview size, light/dark themes, copy SVG/HTML/Rust/JS and direct SVG downloads.
 - Reproducible generation, strict SVG/license validation, exhaustive SDK tests, real-browser tests and archive/isolated-consumer checks.
 
-`home` aliases `house`; `clock-4` aliases `clock` (the upstream artwork is identical). Aliases work across distributions but are **not** counted as distinct icons.
+`chart` aliases `chart-column`; `home` aliases `house`; `clock-4` aliases `clock` (the upstream artwork is identical). Aliases work across distributions but are **not** counted as distinct icons.
 
 ## Develop the gallery locally
 
@@ -103,7 +109,7 @@ import { createIconFromSvg } from 'actix-icons/core';
 document.body.append(createIconFromSvg(home, { size: '1.25em', label: 'Home' }));
 ```
 
-The full browser entry includes the complete collection (~827 KB raw / ~108 KB gzip, measured with the pinned build). The standalone core is ~3.4 KB raw / ~1.6 KB gzip and does not import any icons. Use individual modules or direct SVGs for selective loading. Runtime dependencies: **zero**. Supported browsers: modern evergreen browsers with ES2022 APIs (`Object.hasOwn`). [Complete API, CSS, accessibility, React and Vue examples](docs/JAVASCRIPT.md).
+The full browser entry includes the complete collection (measured by the test suite with the pinned build). The standalone core is ~3.4 KB raw / ~1.6 KB gzip and does not import any icons. Use individual modules or direct SVGs for selective loading. Runtime dependencies: **zero**. Supported browsers: modern evergreen browsers with ES2022 APIs (`Object.hasOwn`). [Complete API, CSS, accessibility, React and Vue examples](docs/JAVASCRIPT.md).
 
 ## Direct SVG & CDN
 
@@ -173,6 +179,6 @@ npm run check:packages
 
 ## License & attribution
 
-Library code: [MIT](LICENSE). Artwork: Lucide **1.82.0** (ISC, including Feather-derived MIT artwork), Feather **4.29.2** (MIT), and eight credited filled adaptations. Full original copyright/license notices are preserved in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/) and **both release packages**. This is a curated distribution of upstream artwork, not a claim of original authorship. Brand marks remain trademarks of their respective owners.
+Library code: [MIT](LICENSE). Artwork: Lucide **1.82.0** (ISC, including Feather-derived MIT artwork), Feather **4.29.2** (MIT), Tabler **3.55.0** (MIT), and eight credited filled adaptations. Full original copyright/license notices are preserved in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/) and **both release packages**. This is a curated distribution of upstream artwork, not a claim of original authorship. Brand marks remain trademarks of their respective owners.
 
 **Actix Icons** uses **`actix-icons`** for both npm and Cargo, `actix_icons` for Rust imports, and `ActixIcons` for the browser global. It is not affiliated with the Actix web framework.

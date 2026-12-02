@@ -6,6 +6,10 @@ Actix Icons **1.0.0 is published and ready to use** on [npm](https://www.npmjs.c
 
 The steps below are a **maintainer checklist for future releases**, not prerequisites for installing the current release. Use **Actix Icons** for the product name, **`actix-icons`** for both registries, `actix_icons` for Rust imports and `ActixIcons` for the browser global. Never put credentials or tokens in the repository or chat.
 
+## Next version: 1.1.0
+
+The current checkout prepares 1.1.0 with 414 additional icons, the `chart` alias and unchanged 1.0.0 SVGs/APIs. See the [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for exact publish and consumer verification steps. The published 1.0.0 remains ready to use until the next registry release is verified.
+
 ## 1. Prepare the next version
 
 Choose a new semantic version and update the workspace/package manifests, lockfiles, changelog, versioned examples and website labels together. Keep generator templates and their generated outputs consistent. Released versions are immutable: do not attempt to republish 1.0.0. Repository README edits do not modify archives already published to a registry; include documentation updates in the next package release.

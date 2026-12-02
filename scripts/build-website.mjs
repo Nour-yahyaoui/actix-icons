@@ -13,4 +13,4 @@ await mkdir(`${destination}/examples`, { recursive: true });
 await cp('examples/raw-html.html', `${destination}/examples/raw-html.html`);
 await cp('THIRD_PARTY_NOTICES.md', `${destination}/THIRD_PARTY_NOTICES.md`);
 await cp('licenses', `${destination}/licenses`, { recursive: true });
-console.log('Built static gallery, complete documentation and 2,146 directly downloadable SVG paths in dist.');
+console.log('Built static gallery, complete documentation and directly downloadable SVGs in dist.');

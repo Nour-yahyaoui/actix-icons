@@ -1,7 +1,7 @@
 {
   "name": "actix-icons",
-  "version": "1.0.0",
-  "description": "2,144 consistent SVG icons for HTML, JavaScript, React, Vue and Rust. Zero runtime dependencies.",
+  "version": "1.1.0",
+  "description": "2,558 consistent SVG icons for HTML, JavaScript, React, Vue and Rust. Zero runtime dependencies.",
   "type": "module",
   "main": "./dist/actix-icons.cjs",
   "module": "./dist/actix-icons.js",

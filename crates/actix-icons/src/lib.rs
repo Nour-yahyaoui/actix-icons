@@ -1,7 +1,7 @@
 //! Consistent 24 × 24 SVG icons, embedded at compile time.
 //!
 //! No network, filesystem, allocation, unsafe code, or dependencies. Works in `no_std`.
-//! Artwork is derived from Lucide and Feather; see the bundled third-party notices.
+//! Artwork is derived from Lucide, Feather and Tabler; see the bundled third-party notices.
 //!
 //! ```
 //! use actix_icons::{get, icons};
@@ -15,7 +15,7 @@
 //!
 //! Names use kebab-case for [`get`], and snake_case for [`icons`]. Rust keywords
 //! have an `_icon` suffix (e.g. [`icons::box_icon`]). `home` aliases `house`,
-//! and `clock-4` aliases `clock`.
+//! `clock-4` aliases `clock`, and `chart` aliases `chart-column`.
 //! Returned SVGs are decorative markup by default: add `aria-hidden="true"`
 //! to your wrapper, or supply an accessible label in the consuming application.
 #![no_std]

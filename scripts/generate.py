@@ -166,7 +166,7 @@ def outputs(data, assets):
         out[path] = content if isinstance(content, bytes) else content.encode()
     def js(value):
         return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
-    notice = '# Third-party notices\n\nActix Icons packages Lucide and Feather artwork, with normalized SVG markup.\nLucide includes Feather-derived artwork under MIT; other Lucide artwork is ISC.\nFilled variants are Actix modifications of the credited upstream shapes.\nBrand marks are trademarks of their owners; licenses do not grant trademark rights.\n\n'
+    notice = '# Third-party notices\n\nActix Icons packages Lucide, Feather and Tabler artwork, with normalized SVG markup.\nLucide includes Feather-derived artwork under MIT; other Lucide artwork is ISC.\nFilled variants are Actix modifications of the credited upstream shapes.\nBrand marks are trademarks of their owners; licenses do not grant trademark rights.\n\n'
     for name, source in data['sources'].items():
         notice += f"## {name.title()} {source['version']}\n\n{source['url']}\n\n" + (ROOT / source['notice']).read_text() + '\n'
     notice = notice.rstrip() + '\n'
@@ -177,7 +177,7 @@ def outputs(data, assets):
         emit(f'{base}/README.md', (ROOT / f'docs/{"JAVASCRIPT" if "packages" in base else "RUST"}.md').read_bytes())
         for source in data['sources'].values():
             emit(f'{base}/{source["notice"]}', (ROOT / source['notice']).read_bytes())
-    catalog = {'version': '1.0.0', 'count': len(assets), 'categories': data['categories'],
+    catalog = {'version': json.loads((ROOT / 'package.json').read_text())['version'], 'count': len(assets), 'categories': data['categories'],
                'aliases': data['aliases'], 'sources': data['sources'],
                'icons': [{**i, 'sourceFile': i['file'], 'file': f'icons/{i["name"]}.svg', 'rustName': rust_name(i['name'])} for i in data['icons']]}
     catalog_text = js(catalog) + '\n'

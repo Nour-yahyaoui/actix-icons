@@ -32,7 +32,7 @@ test('landing page and documentation offer stable release installation links', a
   const landing = new JSDOM(await read('website/index.html')).window.document;
   const documentation = new JSDOM(await read('website/documentation.html')).window.document;
   for (const page of [landing, documentation]) {
-    assert.equal(page.querySelector('.version-pill').textContent, 'v1.0.0 stable');
+    assert.equal(page.querySelector('.version-pill').textContent, 'v1.1.0 preview');
     assert.ok(page.querySelector('a[href="https://www.npmjs.com/package/actix-icons"]'));
     assert.ok(page.querySelector('a[href="https://crates.io/crates/actix-icons"]'));
   }

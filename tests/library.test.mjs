@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
 import { gzipSync } from 'node:zlib';
+import { createHash } from 'node:crypto';
 import { JSDOM } from 'jsdom';
 import * as icons from '../packages/javascript/dist/actix-icons.js';
 import home from '../packages/javascript/dist/icons/home.js';
@@ -18,8 +19,8 @@ test('all SVGs and aliases are usable in SSR, ESM, CJS and the browser global', 
   const cjs = require('../packages/javascript/dist/actix-icons.cjs');
   const sandbox = {};
   vm.runInNewContext(browserBundle, sandbox);
-  assert.equal(catalog.count, 2144);
-  assert.equal(icons.names.length, 2146);
+  assert.equal(catalog.count, 2558);
+  assert.equal(icons.names.length, 2561);
   assert.equal(icons.get('home'), home);
   assert.equal(icons.get('home'), icons.get('house'));
   assert.equal(icons.get('clock-4'), icons.get('clock'));
@@ -126,4 +127,34 @@ test('every canonical SVG renders and has consistent geometry', () => {
     assert.equal(svg.getAttribute('fill'), style === 'filled' ? 'currentColor' : 'none');
     assert.ok(svg.childElementCount > 0);
   }
+});
+
+
+test('1.1.0 adds 414 distinct icons without changing any 1.0.0 SVG or alias', async () => {
+  const baseline = JSON.parse(await readFile('metadata/releases/1.0.0.json', 'utf8'));
+  const selection = JSON.parse(await readFile('metadata/imports/tabler-3.55.0.json', 'utf8'));
+  assert.equal(selection.icons.length, 414);
+  assert.equal(catalog.count - Object.keys(baseline.icons).length, 414);
+  assert.equal(catalog.version, '1.1.0');
+  for (const [name, digest] of Object.entries(baseline.icons)) {
+    assert.equal(createHash('sha256').update(icons.get(name) + '\n').digest('hex'), digest, `Changed published SVG: ${name}`);
+  }
+  for (const [alias, target] of Object.entries(baseline.aliases)) {
+    assert.equal(icons.get(alias), icons.get(target));
+  }
+  for (const { name } of selection.icons) {
+    assert.ok(!baseline.icons[name], `Not an addition: ${name}`);
+    assert.equal(catalog.icons.find((icon) => icon.name === name).source, 'tabler');
+    assert.ok(icons.get(name));
+  }
+  assert.equal(icons.get('chart'), icons.get('chart-column'));
+  for (const name of ['hand', 'chart', 'clock', 'chart-sankey', 'hand-click', 'ai-agent', 'lungs', 'building-mosque', 'http-post']) {
+    const { document } = dom().window;
+    assert.equal(icons.createIcon(name, { document }).localName, 'svg', name);
+  }
+  const pkg = JSON.parse(await readFile('packages/javascript/package.json', 'utf8'));
+  const root = JSON.parse(await readFile('package.json', 'utf8'));
+  assert.equal(pkg.version, catalog.version);
+  assert.equal(root.version, catalog.version);
+  assert.match(await readFile('crates/actix-icons/Cargo.toml', 'utf8'), /version = "1\.1\.0"/);
 });

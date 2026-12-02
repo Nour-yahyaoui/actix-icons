@@ -1,0 +1,2078 @@
+{
+  "version": "3.55.0",
+  "package": "@tabler/icons",
+  "icons": [
+    {
+      "name": "chart-arcs",
+      "category": "finance",
+      "upstreamSha256": "d520e7104f382cb20402ae881a3f3bd865481f5901da616ef03a6b1ba36e243a"
+    },
+    {
+      "name": "chart-area-line",
+      "category": "finance",
+      "upstreamSha256": "0c0cf562ec81e4febbf879b3753cc2e9703c8a6f57e3efed8a694b5ccbe6c093"
+    },
+    {
+      "name": "chart-arrows-vertical",
+      "category": "finance",
+      "upstreamSha256": "c621a38cb7267d36dfb426812feebd34797316e61db81d146eb72b293dd891fd"
+    },
+    {
+      "name": "chart-arrows",
+      "category": "finance",
+      "upstreamSha256": "5a53a29756ee3cba2c3e8a8a4c86ba35dc007369d76ca2e8878fe54f00d61ac6"
+    },
+    {
+      "name": "chart-bar-popular",
+      "category": "finance",
+      "upstreamSha256": "dbd5818bb256189ea70cf3ff573f1909f2f0d887c1d54735af94c31a3538e32a"
+    },
+    {
+      "name": "chart-bubble",
+      "category": "finance",
+      "upstreamSha256": "2f86c5db92eee34adddf250e1b97ddc0eb4cda4da7a1537d29883eda28181202"
+    },
+    {
+      "name": "chart-candle",
+      "category": "finance",
+      "upstreamSha256": "48ed253ed2b6314375074825d830adb1507116441188dc2967c0dd87d7431f60"
+    },
+    {
+      "name": "chart-circles",
+      "category": "finance",
+      "upstreamSha256": "066f3ff36dfa2eb76699fdb068570235d8b76f4d2be5d9f6bad3428440ae7e7b"
+    },
+    {
+      "name": "chart-cohort",
+      "category": "finance",
+      "upstreamSha256": "22008644a76befdf56ba3a3d6bd3f07911667aef327cad1fb53799bb34b083e4"
+    },
+    {
+      "name": "chart-covariate",
+      "category": "finance",
+      "upstreamSha256": "c9c3b0d1353c167fc28d316335d38b87b3da844f49cdb1ae31ae18c5fc43d387"
+    },
+    {
+      "name": "chart-donut",
+      "category": "finance",
+      "upstreamSha256": "a58942c2cc7e7edc32f60d23303417be26e2cb5bd74a2c4296ba58efe614670d"
+    },
+    {
+      "name": "chart-dots",
+      "category": "finance",
+      "upstreamSha256": "a85c4c31c6dd70ed29227f57c693588648aa5bc9eb5810a56b574ca28502d821"
+    },
+    {
+      "name": "chart-funnel",
+      "category": "finance",
+      "upstreamSha256": "c727f1f8e96c039a5ccbc3766808115a55f5241fba899e7a13aaf2c0ce076fe9"
+    },
+    {
+      "name": "chart-grid-dots",
+      "category": "finance",
+      "upstreamSha256": "fc30375dfcdfb9f46f0463b6ecb8fb2ed5a2940dbbca3ddc2e31bfa29b5a7d95"
+    },
+    {
+      "name": "chart-histogram",
+      "category": "finance",
+      "upstreamSha256": "da6052d6f928b5de5975a04f8fa3519edc84b6602513d4c3081cef18e294edeb"
+    },
+    {
+      "name": "chart-infographic",
+      "category": "finance",
+      "upstreamSha256": "f94ca2cdbed728bf0e907d942cc363d275022fd608eb3f3f829c7186950b1cc5"
+    },
+    {
+      "name": "chart-ppf",
+      "category": "finance",
+      "upstreamSha256": "4c78aab4441d31e8a7752300bbcf7ab83a10e431a5443910f1bab1a0ae11e545"
+    },
+    {
+      "name": "chart-sankey",
+      "category": "finance",
+      "upstreamSha256": "6d31753b65289eb713d18c512841c6a52c8974576d03d645248f4a4cfb32723a"
+    },
+    {
+      "name": "chart-treemap",
+      "category": "finance",
+      "upstreamSha256": "5b95f4edc0bb1fffcd72c4c4f8a40143cbb96d23d098859ab355c4cde4220da5"
+    },
+    {
+      "name": "hand-click",
+      "category": "actions",
+      "upstreamSha256": "3c2a062652c1d4561e55edfb048dfcd6c091850032d5605382f73ada720174e6"
+    },
+    {
+      "name": "hand-finger-down",
+      "category": "actions",
+      "upstreamSha256": "9c5ce447725293f0c37debbfd4f5d83a3250f53df45545d3504fee46ed79cd06"
+    },
+    {
+      "name": "hand-finger-left",
+      "category": "actions",
+      "upstreamSha256": "59084907c232627bfd5351d0251e41a510bbcec933307a5aa87981649c1a3e7d"
+    },
+    {
+      "name": "hand-finger-right",
+      "category": "actions",
+      "upstreamSha256": "df9c6764f6e019f5402f0120ce37bfb8546998517a52976c1f2b0e7253b3fb7f"
+    },
+    {
+      "name": "hand-finger",
+      "category": "actions",
+      "upstreamSha256": "9c221ce0c10453e479f68e05e881cb0e87b5f7434b107a9c76f101895e4df0e4"
+    },
+    {
+      "name": "hand-little-finger",
+      "category": "actions",
+      "upstreamSha256": "fd94bce8efa1c831382580dfdc9890236ae5c0d224a7d5ba77376b4c4b1a9ed0"
+    },
+    {
+      "name": "hand-love-you",
+      "category": "actions",
+      "upstreamSha256": "8c4b440a72de8e094305ca5d5900fb55752baab0e68fad29f10dc2e7158de583"
+    },
+    {
+      "name": "hand-move",
+      "category": "actions",
+      "upstreamSha256": "af954573c7c4cac61a090ad40b06265c40c086d4f39e68aa46b7598648ed8a45"
+    },
+    {
+      "name": "hand-ring-finger",
+      "category": "actions",
+      "upstreamSha256": "9fc04cbf0afd8cce49e3e888f29a81bb7baa1075eb722c23e48b6f55fbf95b10"
+    },
+    {
+      "name": "hand-stop",
+      "category": "actions",
+      "upstreamSha256": "b509df9b962e8a3d0b5694abacf619c3424092337d0ba58f89431a3b5573dff6"
+    },
+    {
+      "name": "hand-three-fingers",
+      "category": "actions",
+      "upstreamSha256": "d556fa05a8f87f3bfb77219c0fa632682ae7188564a1330d1997a714c71b764a"
+    },
+    {
+      "name": "hand-two-fingers",
+      "category": "actions",
+      "upstreamSha256": "205565ce14b50af31ce1e004a087c33de202201f36cfa5c08a511cd6ad69b3b7"
+    },
+    {
+      "name": "abacus",
+      "category": "science",
+      "upstreamSha256": "06d30ba3dd9b8d39b235e6eaa59bd687cfa5ed2807deca169af8b8f184a74a8a"
+    },
+    {
+      "name": "congruent-to",
+      "category": "science",
+      "upstreamSha256": "95862c02ef73e267a32ba8345e60509a845c95d9ad18596eb94a90b80c9f0354"
+    },
+    {
+      "name": "decimal",
+      "category": "science",
+      "upstreamSha256": "4618d2bb46571a0594aae6c0b792eb771520d74ba3fd621ac4874eb0a5392161"
+    },
+    {
+      "name": "equal-double",
+      "category": "science",
+      "upstreamSha256": "5766fbd8a57fec40bc80e033588bc3878cf8683a2c8992ed585e547a36e72165"
+    },
+    {
+      "name": "function",
+      "category": "science",
+      "upstreamSha256": "9195a2bf3370cd1305b74cbff5f2e31e74fc6b2b8ea88734a6e0ea3f9e9e6082"
+    },
+    {
+      "name": "math-avg",
+      "category": "science",
+      "upstreamSha256": "23e668a4ddc30a930acedf8a41f4aa57f46ff3609d2228bfccebe79c311c933c"
+    },
+    {
+      "name": "math-cos",
+      "category": "science",
+      "upstreamSha256": "624b18c1c33971245d74b2de1605547c95956ad2c34a02694d4baa6f1316a9d7"
+    },
+    {
+      "name": "math-ctg",
+      "category": "science",
+      "upstreamSha256": "12860fb371a719bc46f752985504435b72f4e87cd09cd43b185a8b171467cd5a"
+    },
+    {
+      "name": "math-integral",
+      "category": "science",
+      "upstreamSha256": "9e304c9f1083d80804ee36ac2e6fcde9958b3d020fbb70ca80f9c32602e921f8"
+    },
+    {
+      "name": "math-max-min",
+      "category": "science",
+      "upstreamSha256": "3197bfcc1b78d2b08fd53885293dc2e89e80a8c0d561827f61728da279c8ad0f"
+    },
+    {
+      "name": "math-max",
+      "category": "science",
+      "upstreamSha256": "9f5643c8b9db056c69357e3dae97121b02a4950b8f1435e44db9a105cd01181e"
+    },
+    {
+      "name": "math-min",
+      "category": "science",
+      "upstreamSha256": "3fb290df310e9f39c6864b550cf67dd967a8f79b7d36d8a5017131f449a59151"
+    },
+    {
+      "name": "math-pi",
+      "category": "science",
+      "upstreamSha256": "d9f54bf2e31398bcd87f1261b8d4bfea973007e47da3f83441898a3e00a4ff0a"
+    },
+    {
+      "name": "math-sec",
+      "category": "science",
+      "upstreamSha256": "c81b517b3b2cb106d1e382e0adcfaad546226a5a72afd5c13e0e69c82f9ba4ad"
+    },
+    {
+      "name": "math-sin",
+      "category": "science",
+      "upstreamSha256": "13cd288a9d0916d94c1377818d18dee78ee3c9c47ffdf854d9fe9add72e4344f"
+    },
+    {
+      "name": "math-symbols",
+      "category": "science",
+      "upstreamSha256": "11086c0147ace253d5671a7bbfc246f3b4258eca3ac1826e6c96d6c514d7ee76"
+    },
+    {
+      "name": "math-tg",
+      "category": "science",
+      "upstreamSha256": "36111fef902ed2b7892d901c84d3e77886663c89a2ff019b280d9f32a9291ed4"
+    },
+    {
+      "name": "matrix",
+      "category": "science",
+      "upstreamSha256": "96a0c09c93eee12d2aef033f5f36ca88eb1b4595c6d13a829260ce8e8d7ad668"
+    },
+    {
+      "name": "pendulum",
+      "category": "science",
+      "upstreamSha256": "a58c64e05d37c5692763d5833822f5b9241989072a3d8efcfd68455ad2f17d12"
+    },
+    {
+      "name": "percentage",
+      "category": "science",
+      "upstreamSha256": "9f8d9f3504d918c76157e95168867547506c1dd4759ae8bc0fcbaddc922beddb"
+    },
+    {
+      "name": "plus-equal",
+      "category": "science",
+      "upstreamSha256": "18b0130ff81f48c50ef786caa608b5cc16feadad133157d53c51d8859c50b145"
+    },
+    {
+      "name": "square-root",
+      "category": "science",
+      "upstreamSha256": "60dac1f906c47a87eb9d117cd7b2772be896ae1a9033828fc38dd8cb656011c3"
+    },
+    {
+      "name": "sum",
+      "category": "science",
+      "upstreamSha256": "8734d688383156858a60a0328aeff953e8bc58a24b7900d26c4caa8d8ea1377a"
+    },
+    {
+      "name": "tallymarks",
+      "category": "science",
+      "upstreamSha256": "d05c91363b8caaa39601fe4edd05f826fcb2b14f641ac48f5550d5c7c9d4bfa1"
+    },
+    {
+      "name": "x-power-y",
+      "category": "science",
+      "upstreamSha256": "1b7ca95f9e05f36433ac6aaa58921aabce6e3223dbcfdaa729d08349c620a7ee"
+    },
+    {
+      "name": "circuit-ammeter",
+      "category": "science",
+      "upstreamSha256": "bf23989ed0bb60dfa2455b953d570bfa54c186107de6a28b31434cd9f0e08947"
+    },
+    {
+      "name": "circuit-battery",
+      "category": "science",
+      "upstreamSha256": "33e7af5f9fadaaacb84191fb36f266b5229f441cf738d001987825613b981c6b"
+    },
+    {
+      "name": "circuit-bulb",
+      "category": "science",
+      "upstreamSha256": "104588b4b7c315f218270b55755289cca544260f28b1648379842e5e85510bcf"
+    },
+    {
+      "name": "circuit-capacitor-polarized",
+      "category": "science",
+      "upstreamSha256": "bd33328d96bfcedd39e0726ae608fac478433c333b9d53ddbe0bc33452636ffe"
+    },
+    {
+      "name": "circuit-capacitor",
+      "category": "science",
+      "upstreamSha256": "aa50f322fb1d97c52b04298a0276b97a9d20ba4ae603fa1ba7c15dfcc83dc5b5"
+    },
+    {
+      "name": "circuit-cell",
+      "category": "science",
+      "upstreamSha256": "f4de290a7ee43abd9b52ebf1f245475e0bf283b3d0fa242bf6fc816cdc45b39e"
+    },
+    {
+      "name": "circuit-changeover",
+      "category": "science",
+      "upstreamSha256": "0bcee1a68403d9e5df29dab1c0d11d93cb5ad37661219325193e5d0f3bfbfe5e"
+    },
+    {
+      "name": "circuit-diode-zener",
+      "category": "science",
+      "upstreamSha256": "e9f6444f06687b871e60b391f5774c18816833c960e08d0a40d5372a24dc7e5c"
+    },
+    {
+      "name": "circuit-diode",
+      "category": "science",
+      "upstreamSha256": "750b9fe40e436f9282352aae97ebf3689041765cee670cb52139e629fe9a2403"
+    },
+    {
+      "name": "circuit-ground-digital",
+      "category": "science",
+      "upstreamSha256": "93572dad934545b6288ad968484fd0841b146a5388da3d58a533fd91c23c2d49"
+    },
+    {
+      "name": "circuit-ground",
+      "category": "science",
+      "upstreamSha256": "1d5dbd34a2f52da9e5069366eab978e909eff6f7203775656c901bb884844cd2"
+    },
+    {
+      "name": "circuit-inductor",
+      "category": "science",
+      "upstreamSha256": "81ee385215fbafba0b4210cce31d9e2212784b736b58ea82be3f00e54d6babf1"
+    },
+    {
+      "name": "circuit-motor",
+      "category": "science",
+      "upstreamSha256": "9248d4861f8118c3a9457a2d85a670e08a93c47f3e7103076050c8570e536a55"
+    },
+    {
+      "name": "circuit-pushbutton",
+      "category": "science",
+      "upstreamSha256": "b3fd1f6e6712dfa3499d844c32ae0c93ec347ebc039ca92470c8c6bf430d201a"
+    },
+    {
+      "name": "circuit-resistor",
+      "category": "science",
+      "upstreamSha256": "eef8511b531abd56a83e1c7e2591802dcfea1e4711f749abf28b8782f3405ea2"
+    },
+    {
+      "name": "circuit-switch-closed",
+      "category": "science",
+      "upstreamSha256": "b381b2254ca1262ddf83f171ed2aac308119e82fe4d964daabc3ea732212263d"
+    },
+    {
+      "name": "circuit-switch-open",
+      "category": "science",
+      "upstreamSha256": "e9db814860f45da9f8684c88621922bd2a1b88cfe1199f19e175d54c9b983e1d"
+    },
+    {
+      "name": "circuit-voltmeter",
+      "category": "science",
+      "upstreamSha256": "0c32432790229211ba88e3b1ed205dbe691877401db8d4ea46d1ed5718f8f13b"
+    },
+    {
+      "name": "accessible",
+      "category": "science",
+      "upstreamSha256": "e7f526baf7777aad4ce1c1f592819b5922150b99ad3c49866a62a276eea5338a"
+    },
+    {
+      "name": "activity-heartbeat",
+      "category": "science",
+      "upstreamSha256": "4bd48ca1261248076ff73c91bb6c2e538766522bf7ac2d109b63e00104cfc44e"
+    },
+    {
+      "name": "baby-bottle",
+      "category": "science",
+      "upstreamSha256": "cab8502be83253695c37f945330cd79cc8f4673d131ae46141d60d634211787b"
+    },
+    {
+      "name": "baby-carriage",
+      "category": "science",
+      "upstreamSha256": "51d6d8635b6cb91d160fd916ce340d5cea8b6e4ccda26177008553ba0fdeb1d5"
+    },
+    {
+      "name": "blind",
+      "category": "science",
+      "upstreamSha256": "0bb5476074e5c14f74308fedfb5cd73b0e63267f62890371c984ccf53f79d91d"
+    },
+    {
+      "name": "braille",
+      "category": "science",
+      "upstreamSha256": "7096d3dd8ea074feee73b20e9839cbf571028ce67ad3b931195aeeda3d9e054a"
+    },
+    {
+      "name": "cane",
+      "category": "science",
+      "upstreamSha256": "2db267a2317b95010ccb8e49341b6d2933b0e24e44764bc5f84c54b1e511622b"
+    },
+    {
+      "name": "checkup-list",
+      "category": "science",
+      "upstreamSha256": "86d05867b1e02979445923db7ee859492c4075d686164b7ebccecacce614dc3a"
+    },
+    {
+      "name": "crutches",
+      "category": "science",
+      "upstreamSha256": "4e1ec257e93d1a72552367a5a829e4f1723855c971f7c8d8469b56d126be529b"
+    },
+    {
+      "name": "deaf",
+      "category": "science",
+      "upstreamSha256": "53e4f970b565c16c79a2539aab76aeae96ae7bf016aafc746d74a515b2d0301d"
+    },
+    {
+      "name": "dental-broken",
+      "category": "science",
+      "upstreamSha256": "3888f8f3c0b4c6dacefe7553e14f8fe21994a86d278102f7dc41178076f78634"
+    },
+    {
+      "name": "dental",
+      "category": "science",
+      "upstreamSha256": "2c3edd6f4aa3549ef5bbe77ed7975f86eedceaa88c22dd1b086f3b54ee39a8d2"
+    },
+    {
+      "name": "disabled",
+      "category": "science",
+      "upstreamSha256": "c1f927d1995e1157c22551c520d2e64c432dd25a43e98fad6f27678e9ad3dc5a"
+    },
+    {
+      "name": "emergency-bed",
+      "category": "science",
+      "upstreamSha256": "7275af876a15f24369e24544ba8ab859703d2bd2c17e5656419065f05014911f"
+    },
+    {
+      "name": "empathize",
+      "category": "science",
+      "upstreamSha256": "56f3898dc32e1a770e3f87f9f93bed4f2beac5c9eefe9c0c647d7061fe398c89"
+    },
+    {
+      "name": "eyeglass",
+      "category": "science",
+      "upstreamSha256": "cddd8b245c113795e8d660a281dc384ced4ee35cfd253f8c14ef9faa721a167b"
+    },
+    {
+      "name": "face-mask",
+      "category": "science",
+      "upstreamSha256": "7a84fd68041dd9cf35b9e94945d963dc9443f0d7c6c1c9c3439f50710731446b"
+    },
+    {
+      "name": "fall",
+      "category": "science",
+      "upstreamSha256": "45a80dcdd31a0664bf0a178cd48713dd5f2ba69034373d57a40b6890bb001632"
+    },
+    {
+      "name": "first-aid-kit",
+      "category": "science",
+      "upstreamSha256": "d2d88629bd8b30cf8ad6d4dc0f7126821675d6ebf8c7665a12db0fe878681c81"
+    },
+    {
+      "name": "hand-sanitizer",
+      "category": "science",
+      "upstreamSha256": "09d21b4b777f72d8796749efcdd7aa61d5bff442e18b27883b2bf028874625dd"
+    },
+    {
+      "name": "heart-rate-monitor",
+      "category": "science",
+      "upstreamSha256": "7b6d1c79a4733a184528bb0f7dc7db113379e3d5a2e9ad1965cbfdb248fcda5e"
+    },
+    {
+      "name": "heartbeat",
+      "category": "science",
+      "upstreamSha256": "4f5e8c9115cb8590c2e538056602300a18332cc5ba0978e433128e67bc4d4002"
+    },
+    {
+      "name": "hospital-circle",
+      "category": "science",
+      "upstreamSha256": "dbddec39bb3dde5b7fe7ab1758c530ee4383e62c0a875d3301d546d65da033af"
+    },
+    {
+      "name": "lungs",
+      "category": "science",
+      "upstreamSha256": "1f9249f1a3c0b6703389c1a4fe41136e991312224c4d6929497d44cbc2b803cd"
+    },
+    {
+      "name": "massage",
+      "category": "science",
+      "upstreamSha256": "c2ace535514e75fbfe4ecf9917c5afc352ed3f8c2ef3f0a8ffa25d280621664d"
+    },
+    {
+      "name": "medicine-syrup",
+      "category": "science",
+      "upstreamSha256": "7754924a2c7e3a0887e280e7737d8a5019f7bf8da1261ab981c3a4d76630dbfd"
+    },
+    {
+      "name": "nurse",
+      "category": "science",
+      "upstreamSha256": "4aa6cc516e73a1af7c69d50ca680d41d654f2722248068d10cd4fd001cc21eca"
+    },
+    {
+      "name": "old",
+      "category": "science",
+      "upstreamSha256": "664c8a8bcdfd876cb90d1703bb70f4ccf6fdf1a28ab41154860ba3ca53d17a0e"
+    },
+    {
+      "name": "physiotherapist",
+      "category": "science",
+      "upstreamSha256": "1018016e234c7e8fc837f6780f547485014704e02aa7ae20b92eda18a0ec4eb9"
+    },
+    {
+      "name": "pills",
+      "category": "science",
+      "upstreamSha256": "6c20966560798f1d800c16e153134ad20ec7ec15a64f4d02aa206602873bb32c"
+    },
+    {
+      "name": "prescription",
+      "category": "science",
+      "upstreamSha256": "cf4089d02df817f7bab16e979d3183dabf140728d2da447c4dcd4138eb96418d"
+    },
+    {
+      "name": "razor-electric",
+      "category": "science",
+      "upstreamSha256": "707cb145a9c6fddbb9a837c964f4969cd4c40662369f2106b196420c30a61b37"
+    },
+    {
+      "name": "smoking-no",
+      "category": "science",
+      "upstreamSha256": "234c1f76832f09651c0a68a44c019af958f3572777045b21249aed59ebc3b0b0"
+    },
+    {
+      "name": "vaccine-bottle",
+      "category": "science",
+      "upstreamSha256": "893354e2dd1b10379bfeac4608756be58b2e83e55e66396b0391b19387953a5a"
+    },
+    {
+      "name": "vaccine",
+      "category": "science",
+      "upstreamSha256": "1ec564e3f00fa2fcafa889c0e26eb89ab3c900e99b36170dca899651052895b2"
+    },
+    {
+      "name": "acorn",
+      "category": "nature",
+      "upstreamSha256": "0e0d9e8832ccb70ebb3ad5dc08df78eced944a48fbba20a354f5c8bf170aa1a9"
+    },
+    {
+      "name": "alien",
+      "category": "nature",
+      "upstreamSha256": "50f6d7d6cf375a55060610dcd36649c05a184613a0706b0605487a4f1a4024bd"
+    },
+    {
+      "name": "butterfly",
+      "category": "nature",
+      "upstreamSha256": "9ecb549a8d44c2b8cc0349122b262dc349b50b279c8bb8b25df6261ad26aacc4"
+    },
+    {
+      "name": "cactus",
+      "category": "nature",
+      "upstreamSha256": "6874a34c45c0bdd6c7dcc8fe113b16d05a304efcbea12a840853b2bba1518ce3"
+    },
+    {
+      "name": "christmas-tree",
+      "category": "nature",
+      "upstreamSha256": "9870a98b1d543d52f349ee259fc0c9599be5822952cd3ab563c5a4088e661fa3"
+    },
+    {
+      "name": "crystal-ball",
+      "category": "nature",
+      "upstreamSha256": "16e043519b0f0611e643ef91d6ca12f3a8311c76fcf0b9d99c151d4ec2a14835"
+    },
+    {
+      "name": "growth",
+      "category": "nature",
+      "upstreamSha256": "36f7e542701fbd2d16aecc97ea80d21d8f5b9f7638b34cc2d4c25db12bf8827a"
+    },
+    {
+      "name": "iceberg",
+      "category": "nature",
+      "upstreamSha256": "aa2f3ee38a9f041a3c46701a62e43c4ea439002ada5322d5f69640858737a1e1"
+    },
+    {
+      "name": "leaf-maple",
+      "category": "nature",
+      "upstreamSha256": "06be79c63c63d788d5a6db7acfff12253a0679c91543c195f224f5a1275fdff7"
+    },
+    {
+      "name": "meteor",
+      "category": "nature",
+      "upstreamSha256": "32335b2ae2568b1a566fc9846b83a0b92c845b7c1845e90ef7021ed395da16a1"
+    },
+    {
+      "name": "plant",
+      "category": "nature",
+      "upstreamSha256": "d7a2969400961b21f2139e489023938d6aa7335d60d7cd5284e49fe77fc49224"
+    },
+    {
+      "name": "ripple",
+      "category": "nature",
+      "upstreamSha256": "f49f264873479440902f407227da99850511523d00f3264b50300fd13f19b9ef"
+    },
+    {
+      "name": "seedling",
+      "category": "nature",
+      "upstreamSha256": "37a1eeef736c519ff31e95d22a058d5cdf8eaf0a09683ef7b6122f3abeaebbda"
+    },
+    {
+      "name": "snowman",
+      "category": "nature",
+      "upstreamSha256": "43cfe4be5f951db7b61592e8d23b9d9cc8957d8c46368a1cd4d03dd1378ab7a9"
+    },
+    {
+      "name": "sun-electricity",
+      "category": "nature",
+      "upstreamSha256": "ae4f9fc3444a658611565ecbd7b96d16e1493bd5c0ebe2b5325e84946b90d0ad"
+    },
+    {
+      "name": "twig",
+      "category": "nature",
+      "upstreamSha256": "a96f6d4bf3c8ababa4c4239fe14c90edff6c150c310d97aadf9bd6cf1f369e3b"
+    },
+    {
+      "name": "wind-electricity",
+      "category": "nature",
+      "upstreamSha256": "5317a8fda5b9837250e4a31f8dcdbd2acb0671ea1468bb9e04d323e30ae8a613"
+    },
+    {
+      "name": "wood",
+      "category": "nature",
+      "upstreamSha256": "846bb418836e1fbb9a038c492b533f474f5a4d479a07b81b1c02fbe216d0779a"
+    },
+    {
+      "name": "bat",
+      "category": "nature",
+      "upstreamSha256": "5b6dacffee6ea61734765ffd8245ed7a2501f1aaf808389fdda0f44663947a7f"
+    },
+    {
+      "name": "deer",
+      "category": "nature",
+      "upstreamSha256": "a6902d3e1b8d8de87f1c97c2cc8c0b57eec156e30f56fda9477cd93351d7dbd4"
+    },
+    {
+      "name": "dragon",
+      "category": "nature",
+      "upstreamSha256": "e859b3558a94557c05af323022ea880d30b97fbf49c2dee2d7a4a4ba56133bf6"
+    },
+    {
+      "name": "fish-bone",
+      "category": "nature",
+      "upstreamSha256": "cee10139110b2ac34c267b41df2e2230bf86fbd897890b7462881291401e34a3"
+    },
+    {
+      "name": "fish-hook",
+      "category": "nature",
+      "upstreamSha256": "dfe53047e6693c4d9455c4b24a152484af44673e6fa7bb2f6f5d47ff6a15a21b"
+    },
+    {
+      "name": "horse",
+      "category": "nature",
+      "upstreamSha256": "f497bfb5c41f3a2f9f94421a885883bfb3b282bca47279dc66b5dfc9c6d5a22f"
+    },
+    {
+      "name": "horseshoe",
+      "category": "nature",
+      "upstreamSha256": "03366778fdcfc02db2f945880c2c53b094165bc59acd1904a7995b4d9239ed53"
+    },
+    {
+      "name": "paw",
+      "category": "nature",
+      "upstreamSha256": "62235a58cf0fd430f85dec0852777c26b293c43b2b96146e4876938458ec183b"
+    },
+    {
+      "name": "pig-money",
+      "category": "nature",
+      "upstreamSha256": "22f61dd746fd3cfc64ebbc37b18f605feb09056fb268fa7ee1d6d2e3afcb6e7a"
+    },
+    {
+      "name": "pig",
+      "category": "nature",
+      "upstreamSha256": "80147b976eca9b8ed54f3ecd2f77512792c42a1bf0a158266dac8eb0800293d3"
+    },
+    {
+      "name": "spider",
+      "category": "nature",
+      "upstreamSha256": "cd1efa5a4756a5ed2fa38548d5a5c08dfb7c6802771f1350dfecdb3bc2684b83"
+    },
+    {
+      "name": "baguette",
+      "category": "nature",
+      "upstreamSha256": "493dca80e0cf31c8ed340ee43750bc92bd1644861d60603d3a2b8ea93f6842f6"
+    },
+    {
+      "name": "bottle",
+      "category": "nature",
+      "upstreamSha256": "c42aff93fd36489c67cfe3757c0721397116debfe346427d541c8af671ceccf0"
+    },
+    {
+      "name": "bowl-spoon",
+      "category": "nature",
+      "upstreamSha256": "a8825c94691f4c17ab321be4318f5d33529092126867ae372a2a786c182f77be"
+    },
+    {
+      "name": "bowl",
+      "category": "nature",
+      "upstreamSha256": "a41b2f4151d6de1563b0ece7422730d025e42d765720ba4b1ccabf16ae8c2a81"
+    },
+    {
+      "name": "bread",
+      "category": "nature",
+      "upstreamSha256": "78cec8906d1e1b936726dd29ffc3da6ea459539069f6284844dbc423fd07a044"
+    },
+    {
+      "name": "bubble-tea",
+      "category": "nature",
+      "upstreamSha256": "3b73f0d5db6d325d085a7e1d8cc0f4ddd99fe57cefe6d1a63057b2af2be4bfe6"
+    },
+    {
+      "name": "burger",
+      "category": "nature",
+      "upstreamSha256": "5d342387d9ea8d6156eadff12b08e54370c3acbe4c932173700be75e72e3a899"
+    },
+    {
+      "name": "cake-roll",
+      "category": "nature",
+      "upstreamSha256": "03266efa1a077d2bf36100f7afb24372cde49a8fa66805310c3385d3ef4a9849"
+    },
+    {
+      "name": "carambola",
+      "category": "nature",
+      "upstreamSha256": "9bdd363fbc5319e8ab0a5bc95f1571ad826fe3fb3a585f978b51a14dc4a7fc5d"
+    },
+    {
+      "name": "chocolate",
+      "category": "nature",
+      "upstreamSha256": "10f5f5fdd5e79060bbbe6ad65cc49f03c731d0c9f8ac0127dd0246aae23600de"
+    },
+    {
+      "name": "cooker",
+      "category": "nature",
+      "upstreamSha256": "3c54cd58d3b7de9a6682aa57cd1d80697161380bfa54bca406b1dd63272f682d"
+    },
+    {
+      "name": "cup",
+      "category": "nature",
+      "upstreamSha256": "28df055979f2083ca1a46ba3437b3bf527127b43c202b665d7865497bd3602a6"
+    },
+    {
+      "name": "dog-bowl",
+      "category": "nature",
+      "upstreamSha256": "d2fad307dd052cc96bf00f6b9caeb78ce66ee511fb4e9692dc4cdab4d0be7942"
+    },
+    {
+      "name": "dumpling",
+      "category": "nature",
+      "upstreamSha256": "d5c2706c6431a4127db539b98bffee0a756ee51c588cf7149c68ca08871dff52"
+    },
+    {
+      "name": "egg-cracked",
+      "category": "nature",
+      "upstreamSha256": "4a5c70058bb1b312f20d73f46dc6f34d79b1112197195f553e9f7a4695352cfe"
+    },
+    {
+      "name": "eggs",
+      "category": "nature",
+      "upstreamSha256": "969bbe65d3a322a92a19d072293aac3a01a8985a18a732ec99c3197c4cf06650"
+    },
+    {
+      "name": "glass-champagne",
+      "category": "nature",
+      "upstreamSha256": "7170c1721f8d2e01d2efb7cd216051eb2a7d96df33a7c8367904a1332242e93e"
+    },
+    {
+      "name": "glass-cocktail",
+      "category": "nature",
+      "upstreamSha256": "fadcd5c0f1538ee09e1a6964a2574c53a4bbe1135ba0aff091c4800ae19e4054"
+    },
+    {
+      "name": "glass-full",
+      "category": "nature",
+      "upstreamSha256": "3c7bd93628a705637e6f6bee1438e0b14cc8054e0a2d056fa80ba38d7527a273"
+    },
+    {
+      "name": "glass-gin",
+      "category": "nature",
+      "upstreamSha256": "a5874d094c7c998863ff3fb21f3ba4a702436f8ea9c513114e3116c02743d7b6"
+    },
+    {
+      "name": "glass",
+      "category": "nature",
+      "upstreamSha256": "4ffb2b6bfe85dba24d6f10f0ef56237c54df25619e092ba67f932d45d2e87322"
+    },
+    {
+      "name": "grill-fork",
+      "category": "nature",
+      "upstreamSha256": "dedf5aa562d3e022f489f4d532709d9d4952ac3abc48b643532f3cb48f5d4af8"
+    },
+    {
+      "name": "grill-spatula",
+      "category": "nature",
+      "upstreamSha256": "da0ef690edfc72d7ba43f0259e602ab356e75cd32a955be1edf035830a6cd9c4"
+    },
+    {
+      "name": "grill",
+      "category": "nature",
+      "upstreamSha256": "265ad2600652b07d10c919ab38547d6fa25341fc065324e9059c98e6741bec8b"
+    },
+    {
+      "name": "ice-cream",
+      "category": "nature",
+      "upstreamSha256": "a649db11967de77ebebde23d7ea88ba880423468b794fd4bbe47b8155359cf0b"
+    },
+    {
+      "name": "lemon",
+      "category": "nature",
+      "upstreamSha256": "7ca4b23b7b3d4aecaedcf441f1afc5eab4052ac4414038bc0c667f29d26db5c2"
+    },
+    {
+      "name": "meat",
+      "category": "nature",
+      "upstreamSha256": "c5973ecf93f490ad1726b587d9194ce4afe227037af67adf4cc281efec90101e"
+    },
+    {
+      "name": "melon",
+      "category": "nature",
+      "upstreamSha256": "74fc14cca9f1915f3f0fd9669d081a0c70ff369a9a55cd60e11459a7b2377de8"
+    },
+    {
+      "name": "milkshake",
+      "category": "nature",
+      "upstreamSha256": "17ca3d0d367cea50c35ff22569b230bae499963076a120f1ade2d5d935aa9250"
+    },
+    {
+      "name": "mug",
+      "category": "nature",
+      "upstreamSha256": "0373550824e16a1aa67bda27b3dd0e0d91bf8aa271acf0d99e37811e39fdf64f"
+    },
+    {
+      "name": "mushroom",
+      "category": "nature",
+      "upstreamSha256": "7575ca42e6afbc2ce7d44410d14c4182fe1cbb6fee34ea7f9c770105d6ad7059"
+    },
+    {
+      "name": "pepper",
+      "category": "nature",
+      "upstreamSha256": "97a0c446fa10b26f978cf8661e6285f5623154c022a5226091fe7c6fcb38dca9"
+    },
+    {
+      "name": "salt",
+      "category": "nature",
+      "upstreamSha256": "b929d900e554c71b9b5e4cee4c34c8cc708753db1670df4fcadd321e80cc5a3b"
+    },
+    {
+      "name": "sausage",
+      "category": "nature",
+      "upstreamSha256": "796701a8f28f013e7587d6fb06a0631416c48ed02468fe87b2443d0117844ec5"
+    },
+    {
+      "name": "teapot",
+      "category": "nature",
+      "upstreamSha256": "3af620b935f8c3d569c8c8131b1c3148484784252c8b63822781ba1db422b956"
+    },
+    {
+      "name": "tools-kitchen",
+      "category": "nature",
+      "upstreamSha256": "150a17d6757f381dd7a54ef05e6a1ec2a3467c4ab683560936a708b0b33557ab"
+    },
+    {
+      "name": "whisk",
+      "category": "nature",
+      "upstreamSha256": "510580237e23f26da69e9b827168e2a693c1b8c00a92b1086acf966ef8a29a3c"
+    },
+    {
+      "name": "comet",
+      "category": "nature",
+      "upstreamSha256": "31c4d499e457813db5de9300ce4e042855b463cf6fd0ca25a44b176baa86458b"
+    },
+    {
+      "name": "flare",
+      "category": "nature",
+      "upstreamSha256": "13a9783d75b0d9c7ca99b3d84c3b50abade6faec5addd54ad86ee99ffa0f7d67"
+    },
+    {
+      "name": "flood",
+      "category": "nature",
+      "upstreamSha256": "583ce961d22e476cb807981a4e617b507a5996618eafd7af115c1a52d3451292"
+    },
+    {
+      "name": "haze-moon",
+      "category": "nature",
+      "upstreamSha256": "583296a5b31202d9219a27780269e1728efb01d5c37a2d8f373d7646b5bc7fde"
+    },
+    {
+      "name": "mist",
+      "category": "nature",
+      "upstreamSha256": "de5cdb4b2a5a35444a4daf4c27cba75dc364bd14cea56800ec1b5b3a5ecb748a"
+    },
+    {
+      "name": "moon-stars",
+      "category": "nature",
+      "upstreamSha256": "15b86404807ec8c05b18dcaf70fc2e143bb8281785906ee5857ed1f1ebbe22c7"
+    },
+    {
+      "name": "snowflake-sun",
+      "category": "nature",
+      "upstreamSha256": "e1f0363ebafd48f987b601d918489e492387ca6e9d5a7c6783cdb8e2c96dc55d"
+    },
+    {
+      "name": "storm",
+      "category": "nature",
+      "upstreamSha256": "6ae0cf1f068e684da66500fad5a380582b2d236a4fcf7218582e2ce10bc67d93"
+    },
+    {
+      "name": "sun-high",
+      "category": "nature",
+      "upstreamSha256": "fcdeded7db14048b3e3468eb943f39e10ca0637a4f9995fdcc4e7f70a1bf0840"
+    },
+    {
+      "name": "sun-low",
+      "category": "nature",
+      "upstreamSha256": "f1a66ea5651d154f2a4136d1cc0623530051516fb8a2bafbf676d2a8195368e1"
+    },
+    {
+      "name": "sun-wind",
+      "category": "nature",
+      "upstreamSha256": "f92604af9503464629d63df1d6614206ff68655c5f027cc0b0c1b99377cecad1"
+    },
+    {
+      "name": "temperature-celsius",
+      "category": "nature",
+      "upstreamSha256": "d001a4552cf1bd56c07fd231048427f6144b730fa5b7a47c7bba05d5b6d382d8"
+    },
+    {
+      "name": "temperature-fahrenheit",
+      "category": "nature",
+      "upstreamSha256": "6dad2a1f30db5b5dd741db7d0ec6b2657abd5536114157a18e17511e48cb65ed"
+    },
+    {
+      "name": "temperature-snow",
+      "category": "nature",
+      "upstreamSha256": "66689c59415467d01aa8c0845fe7b48a141254d53e81f0118cce6b178cc55293"
+    },
+    {
+      "name": "temperature-sun",
+      "category": "nature",
+      "upstreamSha256": "f3486800e1bac08e1221d2752a2bc1d733b2d33f6c7927ed51f043bb6c7cf592"
+    },
+    {
+      "name": "umbrella-closed",
+      "category": "nature",
+      "upstreamSha256": "15af4dcf10c1ff83caa236a707d0a7c711a161d8e7e43a4668548807abafd044"
+    },
+    {
+      "name": "uv-index",
+      "category": "nature",
+      "upstreamSha256": "f1301964e874a3f5fefadb59ca4e1e012328516945c0f7cd853f5c7fd8a9fdb7"
+    },
+    {
+      "name": "whirl",
+      "category": "nature",
+      "upstreamSha256": "723e728064730eb307be979cef172cae59682ca8c40754d4f020347869fe754a"
+    },
+    {
+      "name": "acrobatic",
+      "category": "gaming",
+      "upstreamSha256": "6b3d7f35b2dfaf16d0d9acc8d33bea2e050adf07e72376d246ab7b249060d016"
+    },
+    {
+      "name": "ball-american-football",
+      "category": "gaming",
+      "upstreamSha256": "cc0f45d01589ccee293ddb95d03abb8afbe800631af6cd8f0637bd1fc2c7543b"
+    },
+    {
+      "name": "ball-baseball",
+      "category": "gaming",
+      "upstreamSha256": "e1a37a6814ffdc0a68f850ae47ba1ff1f3ff5f3763792b79d63aa484364a4e4b"
+    },
+    {
+      "name": "ball-basketball",
+      "category": "gaming",
+      "upstreamSha256": "de2d44117a2e20e3c857e5b3a6ac7ab8ec1a25debe91a36761f4cafa1bd6fe43"
+    },
+    {
+      "name": "ball-bowling",
+      "category": "gaming",
+      "upstreamSha256": "473383df67a3944843bed6ebbd198ceb6e7afffaab5eda0f8aea7872af9f279f"
+    },
+    {
+      "name": "ball-football",
+      "category": "gaming",
+      "upstreamSha256": "9b2d2fed6a7cba0519be2b38747e9eaa0c53342f8c0ee77d91d7cdee73f8bef3"
+    },
+    {
+      "name": "ball-tennis",
+      "category": "gaming",
+      "upstreamSha256": "46f2176b28245b88424da5d1eeba6a5979aedaf166bd9756afe4694ec6a76dd2"
+    },
+    {
+      "name": "ball-volleyball",
+      "category": "gaming",
+      "upstreamSha256": "e9aa0bc536062ef34a7c31f79ac9cdeaf441f0ec5a991f2fff5649c811434f5e"
+    },
+    {
+      "name": "barbell",
+      "category": "gaming",
+      "upstreamSha256": "93e54c63587faad1e06c02768bbd1c7adf991fce756544fd13fe24a3e0b1c6b7"
+    },
+    {
+      "name": "bow",
+      "category": "gaming",
+      "upstreamSha256": "ca8ae38d28a4c5c516e37fba0af7aabd2db678aac0700010a1dd81c84e4e8bd2"
+    },
+    {
+      "name": "bowling",
+      "category": "gaming",
+      "upstreamSha256": "8fff223e604b858862feb63a31c66e8130b27f20943682adb7d9aa578f22d0b6"
+    },
+    {
+      "name": "chess",
+      "category": "gaming",
+      "upstreamSha256": "c6884f3a345d63be757762e49c1f5743575eae0fe289a9df9bb439f6788f936a"
+    },
+    {
+      "name": "cliff-jumping",
+      "category": "gaming",
+      "upstreamSha256": "2fdeb1a9583bfecf7a5c809729cc3edd96c24bee35d299f4a6f2c9dd1153902f"
+    },
+    {
+      "name": "cricket",
+      "category": "gaming",
+      "upstreamSha256": "e072271ddde0cca5d0ce5ffe9a1f94361dd524c7f3de9d787ebb56e4c20fee99"
+    },
+    {
+      "name": "curling",
+      "category": "gaming",
+      "upstreamSha256": "5b3a2f88887e8c8e7a3f70da693693ecd604ce5ede18e2dd87a1f805ecbf1f1d"
+    },
+    {
+      "name": "disc-golf",
+      "category": "gaming",
+      "upstreamSha256": "9a8d30bc5173f34d984a82115384792f986da762e68483b1f0cdf4bc7b70f937"
+    },
+    {
+      "name": "exercise-ball",
+      "category": "gaming",
+      "upstreamSha256": "0551a93eba9a8dad450fca77d7520099a616555245c0b23d705bfb19b0c12115"
+    },
+    {
+      "name": "golf",
+      "category": "gaming",
+      "upstreamSha256": "c32afe6a2de8a04b3748d9d55e9700be5e4596eb312b14d277043ef5a681ea7c"
+    },
+    {
+      "name": "gymnastics",
+      "category": "gaming",
+      "upstreamSha256": "5dfd64eac0e3d31e8505b24774d685ca9af63452c5f5e731919f31c7ca1f9f90"
+    },
+    {
+      "name": "helmet",
+      "category": "gaming",
+      "upstreamSha256": "32e1e5fff2ea6fb0c18f412b70f159204147a876654e692ec329525240f51ef2"
+    },
+    {
+      "name": "hula-hoop",
+      "category": "gaming",
+      "upstreamSha256": "4e13a009ff2c5359cd096957017ad1a54f524ccb8603d4488cc052320f403d95"
+    },
+    {
+      "name": "ice-skating",
+      "category": "gaming",
+      "upstreamSha256": "0efe2fc6c7fcb79449b0195b3893da8aa43bc08dbc09944a2a3852c4644e5961"
+    },
+    {
+      "name": "jump-rope",
+      "category": "gaming",
+      "upstreamSha256": "21ec957828675bd5a2fdd248e3afd7d1019ca7eaacb4bea8c483f5419aa82045"
+    },
+    {
+      "name": "karate",
+      "category": "gaming",
+      "upstreamSha256": "5c66e46ebe25c9685d98bec5932f182da392e6f096fe4452dc2c3b1fc5cd1aad"
+    },
+    {
+      "name": "meeple",
+      "category": "gaming",
+      "upstreamSha256": "4749075508e912fd169f4126a0fccec268672baefdcc9d8a7cbdec901595a291"
+    },
+    {
+      "name": "olympic-torch",
+      "category": "gaming",
+      "upstreamSha256": "a2ab3f29289d161c413cf269f241aaa8b919d763012d3c32388cb6ffe7f6f23e"
+    },
+    {
+      "name": "olympics",
+      "category": "gaming",
+      "upstreamSha256": "4ea39ab8abe0bbb2403e2d4fcefb00ae04a0590671c43817fbbe68f7d1283be9"
+    },
+    {
+      "name": "ping-pong",
+      "category": "gaming",
+      "upstreamSha256": "63d4dea2c4da91fb27c2b0c261233adec7094be52f0a7969669472fd2a890b4d"
+    },
+    {
+      "name": "play-basketball",
+      "category": "gaming",
+      "upstreamSha256": "0fc50b96697143787f018050d525cabf2209f97697f23596480e893e372c1b19"
+    },
+    {
+      "name": "play-football",
+      "category": "gaming",
+      "upstreamSha256": "914e8e6fca247357f57dc4dbd39420ad435633d894124c1ba337d7216e13e437"
+    },
+    {
+      "name": "play-handball",
+      "category": "gaming",
+      "upstreamSha256": "082311669cac35ce47d2645d882af2b38cd7bb9ed9f6fb493289956661d80e58"
+    },
+    {
+      "name": "play-volleyball",
+      "category": "gaming",
+      "upstreamSha256": "a7bb1b36f4b16714166fd40e2324e05786abe4ee01f342ae001585f9237fd405"
+    },
+    {
+      "name": "pool",
+      "category": "gaming",
+      "upstreamSha256": "4fbc3ee3aa4bdf206f96cdb62cb3bc6551cdab9fb01e0b000e239b1d4cc55747"
+    },
+    {
+      "name": "rings",
+      "category": "gaming",
+      "upstreamSha256": "579aa5d6e794d69f96d3625be941faacf0ef939fa3003d737e410544b3761a2a"
+    },
+    {
+      "name": "roller-skating",
+      "category": "gaming",
+      "upstreamSha256": "4724d174ee2ad944c395dff27e2fa27203dac193b20585a9dbc8f8dd8e909e3b"
+    },
+    {
+      "name": "rugby",
+      "category": "gaming",
+      "upstreamSha256": "8f11c6354019ca31e7100a1336bcad27708e0b0dfdfd9777810685e262a52041"
+    },
+    {
+      "name": "run-sprint",
+      "category": "gaming",
+      "upstreamSha256": "f4b0d697e01545fdd2963fbe3da6a7935557260f4ece0128b804e51d54d2fd51"
+    },
+    {
+      "name": "run",
+      "category": "gaming",
+      "upstreamSha256": "6260dd6b2004b81df8a52a5096c81b9a757f1742fa378c3cb0bb2334093ff950"
+    },
+    {
+      "name": "scoreboard",
+      "category": "gaming",
+      "upstreamSha256": "36ce749c186ea793857adf090b6c710b99e82bc0f04903bcb9f4ee7bc0355323"
+    },
+    {
+      "name": "scuba-diving-tank",
+      "category": "gaming",
+      "upstreamSha256": "b5294f990c13645eb6c7cbbcac3c8dcb5878fd00d71f34f89e46fbf5899493b8"
+    },
+    {
+      "name": "scuba-diving",
+      "category": "gaming",
+      "upstreamSha256": "e199e20a76fb76dfb481add8868b8004f8b0cca8c1d7ab57fb217acf70b14f87"
+    },
+    {
+      "name": "scuba-mask",
+      "category": "gaming",
+      "upstreamSha256": "b17f7a202dc4cae88fc90dcb59263387ecd42b77dd46b43d4fa6cc55eee588ae"
+    },
+    {
+      "name": "skateboarding",
+      "category": "gaming",
+      "upstreamSha256": "89ed50f0928aad3af33a9f28ab2f43e79734670ea880bb5dacf33821189ab2a4"
+    },
+    {
+      "name": "ski-jumping",
+      "category": "gaming",
+      "upstreamSha256": "091329b616b7d76a2d7e6fa528bf62d263006f7f887b53fdf2207c7775c3f630"
+    },
+    {
+      "name": "snowboarding",
+      "category": "gaming",
+      "upstreamSha256": "f786a49a13617aeecca8bdf38929e4344cc1154f0a206edf0d6527b92ea55397"
+    },
+    {
+      "name": "soccer-field",
+      "category": "gaming",
+      "upstreamSha256": "4ce91361de21dae448ee264f4474e4c8712d26cb421104146f5f4d003cbe311c"
+    },
+    {
+      "name": "sport-billiard",
+      "category": "gaming",
+      "upstreamSha256": "3337b62ec382b718bf5b87029232bdd319e2e78ec57277d39b15bf17ff0dce1e"
+    },
+    {
+      "name": "stretching",
+      "category": "gaming",
+      "upstreamSha256": "7eb8ebeaf6750bd5bcec71014dd7fc2036d07a5ba773e605dc07dd444f2d6dc7"
+    },
+    {
+      "name": "swimming",
+      "category": "gaming",
+      "upstreamSha256": "83af6f0de5e502f59d963cc9d4db4ab0a7b420076b179e0c23cf2e03c05f27b9"
+    },
+    {
+      "name": "target-arrow",
+      "category": "gaming",
+      "upstreamSha256": "10ce9252031adacbf2baff807dfb45e7bac1905491ca19ef810e3951311cca2b"
+    },
+    {
+      "name": "tic-tac",
+      "category": "gaming",
+      "upstreamSha256": "93b6a7a33bf0308b4cf2781ca09d110a828c3b2399aa94486bb5e2a0b52b0f95"
+    },
+    {
+      "name": "tournament",
+      "category": "gaming",
+      "upstreamSha256": "065dbaff1667e5144a9cb0acd1c5f29d565ec3e42e51b1d5f9979b0a8b6cf8a8"
+    },
+    {
+      "name": "treadmill",
+      "category": "gaming",
+      "upstreamSha256": "ac5692e54e0a96498329d2792a53d6115240141ccc62b28a28628336d9685b06"
+    },
+    {
+      "name": "trekking",
+      "category": "gaming",
+      "upstreamSha256": "797c4b1e4aad45005d2583251aec5ff972dccf40d7346785e9495cc49dc28582"
+    },
+    {
+      "name": "walk",
+      "category": "gaming",
+      "upstreamSha256": "528bc39aa76498a5ccded49e0ef6a07785377df861018e31f307188ed8e2e6fa"
+    },
+    {
+      "name": "waterpolo",
+      "category": "gaming",
+      "upstreamSha256": "dd134991424f607517bde5b3d81ba5b662c902af3d81ad84fb8666342d2b8c3e"
+    },
+    {
+      "name": "yoga",
+      "category": "gaming",
+      "upstreamSha256": "23642ab287caff024af52f35eba2cf372120cf2a449a73146c2292312559b146"
+    },
+    {
+      "name": "a-b",
+      "category": "development",
+      "upstreamSha256": "bfe90ede72877e179f285ba748b83e348b94f28d988584298cf4158d48c5a322"
+    },
+    {
+      "name": "alt",
+      "category": "development",
+      "upstreamSha256": "93c4b775a12d1d3e106b37dee48fc44ca1af94fd0227fc5acac6f41eac670636"
+    },
+    {
+      "name": "api-app",
+      "category": "development",
+      "upstreamSha256": "a19a32c31b89340315b3825478c8a3b51a0b15d542439dc929bf05dfe36b381f"
+    },
+    {
+      "name": "api-book",
+      "category": "development",
+      "upstreamSha256": "8009d1bac860aacac7ecd7f9591fd0f2e470fc0f846e247e1ce2188b7279e49f"
+    },
+    {
+      "name": "api",
+      "category": "development",
+      "upstreamSha256": "e1a61aa5ee1a1e334d3af1f3b8c5bd231c60e6d765286194ec16b30fc91b6b50"
+    },
+    {
+      "name": "apps",
+      "category": "development",
+      "upstreamSha256": "4e63bb172b7a1eef9f73d6d68c1b93b036d3546215c8a1f017d940d365c9adfb"
+    },
+    {
+      "name": "assembly",
+      "category": "development",
+      "upstreamSha256": "e4739a17821c4c859aa81a18d7f08fe5529154c2992edbb44deee2dfb064a208"
+    },
+    {
+      "name": "asset",
+      "category": "development",
+      "upstreamSha256": "2b5dd946067cd6e5238fc12be56e75cb6393e7b9ab76c10669433936ef2ccd7a"
+    },
+    {
+      "name": "canary",
+      "category": "development",
+      "upstreamSha256": "7d1fe5e6fe61fba30286d7e4b17bbc41abf8ffdc99c9d5f014cce09ef8578a7d"
+    },
+    {
+      "name": "code-variable",
+      "category": "development",
+      "upstreamSha256": "21ba08a6095f6418f68f2b2a5dc9cf7904f66a7c073eeb07c99aa8cec4c75517"
+    },
+    {
+      "name": "codeblock",
+      "category": "development",
+      "upstreamSha256": "16e6933281e862b3981618a5710dd93d0bf74da5f72f4546852f21b719b1532a"
+    },
+    {
+      "name": "connection",
+      "category": "development",
+      "upstreamSha256": "f929581f69903614060b93a6beb07cdfb8b5ff3804e63d54a6a7c356de986f25"
+    },
+    {
+      "name": "firewall-check",
+      "category": "development",
+      "upstreamSha256": "23b414aeb77b052bcd2be7f22c02fccb7210e400cb12ae509869dfe76b81daa9"
+    },
+    {
+      "name": "firewall-flame",
+      "category": "development",
+      "upstreamSha256": "aa6a659ebc65d10fdaf17e56c9f0aa7c7efe58548851dd50faca538b3578e757"
+    },
+    {
+      "name": "microfrontends",
+      "category": "development",
+      "upstreamSha256": "bf496c24830f7bdb50bf0579702e52dd10b7adfad8b5fb95e5aa3a970d6603ce"
+    },
+    {
+      "name": "middleware",
+      "category": "development",
+      "upstreamSha256": "556e2de4819559361e336ecefc4b39db76498525be0e66e84a19c690d4f194b7"
+    },
+    {
+      "name": "package-export",
+      "category": "development",
+      "upstreamSha256": "0cb68b99cec20f2c6960e4b4c07dd3a146b5c9dcf0bd763d2217f77ffa2cf8a7"
+    },
+    {
+      "name": "package-import",
+      "category": "development",
+      "upstreamSha256": "f314cded170980101448e1fa2ffc9bd55c340e99b03a2f56f860ea803f00da02"
+    },
+    {
+      "name": "packages",
+      "category": "development",
+      "upstreamSha256": "f21015b15412656c655c24a1eb240e2e8e0b6fac71ecf9dff3d76c594c13ecc2"
+    },
+    {
+      "name": "pipeline",
+      "category": "development",
+      "upstreamSha256": "bff0c19b67f15ba45f70bda48e3c73cb2e6811c32386d41631ad76b3ae353d01"
+    },
+    {
+      "name": "prompt",
+      "category": "development",
+      "upstreamSha256": "d9dc1a151c13b36ed8c83175bb4e0fc3761c2d6b6d47bdabdf3ddd7bd20ac0b2"
+    },
+    {
+      "name": "scan-traces",
+      "category": "development",
+      "upstreamSha256": "9c84b0b8f25a426312edf240963ca2f25ad10f99d352d2b14c764eb72a3c7024"
+    },
+    {
+      "name": "sdk",
+      "category": "development",
+      "upstreamSha256": "7feeb65972f8ac88233ad9e34b345da07558824112998913d36594f217af70f4"
+    },
+    {
+      "name": "seo",
+      "category": "development",
+      "upstreamSha256": "a09af608f0926bc0cbcbe5903708316f5395933ca8ce3c816c07a9739ec835b0"
+    },
+    {
+      "name": "serverless",
+      "category": "development",
+      "upstreamSha256": "25e481a5fda9e0fa5d07394882ac34ede88fcf176f534d7f57678ca6dabe3f07"
+    },
+    {
+      "name": "sitemap",
+      "category": "development",
+      "upstreamSha256": "fbff4fe370a4d9c1b1c9e78ab8785590b71b3b8389d442d4e1d005896021beac"
+    },
+    {
+      "name": "source-code",
+      "category": "development",
+      "upstreamSha256": "59806fd035d7270ca9efd4ce350be2f6b80cfe0a3bea09ddf071d87dde29dd07"
+    },
+    {
+      "name": "versions",
+      "category": "development",
+      "upstreamSha256": "2496ad1c182b3d8a22bfe18eca5a76c58ab03304326b36b3185d6a7ff371307b"
+    },
+    {
+      "name": "zsh",
+      "category": "development",
+      "upstreamSha256": "bfa5b646dad2763f1b47ab7f9ade39c168a2d533bbc1f85175f9952ea2748171"
+    },
+    {
+      "name": "ai-agent",
+      "category": "ai",
+      "upstreamSha256": "d860d441e6a2c1abdddfb86d59e1f69330f01864b681a2c67f4329c7161cbc31"
+    },
+    {
+      "name": "ai-agents",
+      "category": "ai",
+      "upstreamSha256": "ee5bdd4b536fc9633bd740aa22a1a00c1fb5e7fb549f2a9e7aac07bca1800107"
+    },
+    {
+      "name": "ai-gateway",
+      "category": "ai",
+      "upstreamSha256": "888db8a9766cdb5ec1fc06daff302193de4b55a9c9ea43884a4095571f23826e"
+    },
+    {
+      "name": "ai",
+      "category": "ai",
+      "upstreamSha256": "49fcea702e946a3a68fb5cf71b2bf0e573893e1b4332cc067b46cbe12a61b964"
+    },
+    {
+      "name": "bot-id",
+      "category": "ai",
+      "upstreamSha256": "8af21390b9c552c82b6e4345303760df5af2e20f075b10709c229f9bfbcc98a5"
+    },
+    {
+      "name": "code-ai",
+      "category": "ai",
+      "upstreamSha256": "4b816e5c6941c6645918d8b8351f5ecd03036399c65f6861159542e6b3e41d9d"
+    },
+    {
+      "name": "image-generation",
+      "category": "ai",
+      "upstreamSha256": "62f3549638be8f3738fdd99ed1a96d2f9c0ef067d35176810c573b542fa5638f"
+    },
+    {
+      "name": "mcp",
+      "category": "ai",
+      "upstreamSha256": "0e4e5035193ece6a521644389447bd849f63a483c2011411c8312daaf1bc7f60"
+    },
+    {
+      "name": "model-ai",
+      "category": "ai",
+      "upstreamSha256": "676b128d272e34434bf7eb0695bf9134fee86f7c7ebe0995516e005a33e35247"
+    },
+    {
+      "name": "brain-ai",
+      "category": "ai",
+      "upstreamSha256": "707a38a6bcaefe5670ea2d67dd49cacef868a3a2a7f8276cf3de2c0e0b919c68"
+    },
+    {
+      "name": "aerial-lift",
+      "category": "transportation",
+      "upstreamSha256": "2d7eaf6ca93203c40d4c6e3ff452de2317913bcab2430607871cb2d8476408cd"
+    },
+    {
+      "name": "air-balloon",
+      "category": "transportation",
+      "upstreamSha256": "b6e0cd8bcaf2305c45e24d31a0ae665e39151236032a7c8fa34ee66bde94ab90"
+    },
+    {
+      "name": "automatic-gearbox",
+      "category": "transportation",
+      "upstreamSha256": "0d0b101031176e2200726ab0e001d3505dfdccb25269a909d8fada6a48be5e33"
+    },
+    {
+      "name": "backhoe",
+      "category": "transportation",
+      "upstreamSha256": "ebbc485baf553e3f90f2e2e57089202e1079272ad5874fd093c78979b92514b5"
+    },
+    {
+      "name": "battery-automotive",
+      "category": "transportation",
+      "upstreamSha256": "7cf98c6708386ad48311fa5e9d0ec39634a2599af9023dde3f0a6c771774c81a"
+    },
+    {
+      "name": "bulldozer",
+      "category": "transportation",
+      "upstreamSha256": "642283619cebf773f90ce21d18d24919881a519f644910035929547e7ee826a7"
+    },
+    {
+      "name": "bus-stop",
+      "category": "transportation",
+      "upstreamSha256": "60115e331282c53dde2169f48bf3c56f803b5fa9f356ed72f57b3d818d6430b3"
+    },
+    {
+      "name": "camper",
+      "category": "transportation",
+      "upstreamSha256": "6bf76ada07d61ec10d40fd80f64bbfb19bc59cf163cf7ca88785ca64e2a3f0da"
+    },
+    {
+      "name": "car-crane",
+      "category": "transportation",
+      "upstreamSha256": "9e90bcaf0bff41c61d5b7a4b4c67b2956bcf9d6c58b81cae2b18b790420ecf59"
+    },
+    {
+      "name": "car-crash",
+      "category": "transportation",
+      "upstreamSha256": "53030a287f854692a827ab8f7cdd394406748c0939250be59737463f09c6ec98"
+    },
+    {
+      "name": "car-door",
+      "category": "transportation",
+      "upstreamSha256": "4d11bc26e76869ae60c6167c847d87e3a730cd6b2ad8e924c87486e1737dae4d"
+    },
+    {
+      "name": "car-lifter",
+      "category": "transportation",
+      "upstreamSha256": "bd30b7e1f82a59d9c08b1c7e20027c10fb19bdad2332495ef4853778a9908715"
+    },
+    {
+      "name": "car-off-road",
+      "category": "transportation",
+      "upstreamSha256": "9ebcee2fa5a789e42a9977eada31ccaf6c06d5d3de4adef60fe3015706cad202"
+    },
+    {
+      "name": "car-suspension",
+      "category": "transportation",
+      "upstreamSha256": "04bc83595a0b765da74e6c56eae644493e120abe9ec186c59040bbd3ae5bcefb"
+    },
+    {
+      "name": "car-suv",
+      "category": "transportation",
+      "upstreamSha256": "a972fb0a2b979524fa913caabc2c734ff682bbbf7a617b6db1b148e199d0a3b5"
+    },
+    {
+      "name": "car-turbine",
+      "category": "transportation",
+      "upstreamSha256": "8d6eb36a4ba0ca27cb438d482a6a1b93bb610dd60f4b805f7703a7dcf7559a03"
+    },
+    {
+      "name": "charging-pile",
+      "category": "transportation",
+      "upstreamSha256": "9baa942bf9c014b28c6bb30e649d390fcc64c826d7adcf881c0f41fbf7bf4b96"
+    },
+    {
+      "name": "crane",
+      "category": "transportation",
+      "upstreamSha256": "dbb8691b8fd9d2cfc0a9d57c145ec1baff2f6c830a678a3d4a550e197935a906"
+    },
+    {
+      "name": "drawbar-trailer",
+      "category": "transportation",
+      "upstreamSha256": "04d90039f4d8251a5aaf83c674a6d5c2d95e026d45cb6e253de44752bbce5f19"
+    },
+    {
+      "name": "ferry",
+      "category": "transportation",
+      "upstreamSha256": "8200f9490adb56d206e95004da473be994c3b3f2c6e052587538be5ea4d553b1"
+    },
+    {
+      "name": "firetruck",
+      "category": "transportation",
+      "upstreamSha256": "16ed37bbb577687faa361c04fd16a94a4a74553a68c1b249e6fe7fc916a32a42"
+    },
+    {
+      "name": "garden-cart",
+      "category": "transportation",
+      "upstreamSha256": "231a2e7fb873355abaca64c3a779e2d797cbaac6808bed5854d3423c685173e1"
+    },
+    {
+      "name": "gas-station",
+      "category": "transportation",
+      "upstreamSha256": "0097bd28718d0d5abe6bb133f19299779eaa0f52b6894a66e67988e8fc99c6e4"
+    },
+    {
+      "name": "helicopter-landing",
+      "category": "transportation",
+      "upstreamSha256": "3944de01be4b592f7ccf037aac254c40c827a7d9225735863ba198a9bdb13e0c"
+    },
+    {
+      "name": "jetpack",
+      "category": "transportation",
+      "upstreamSha256": "ccf2eb67c4198af5d5c299884ddce5955168b1d64a8ef1defcc83c0eff63c6f5"
+    },
+    {
+      "name": "jetski",
+      "category": "transportation",
+      "upstreamSha256": "0f1068e6f17b31f47c425308a6074c173518628c29edfe337a43dcbfafa0e8f6"
+    },
+    {
+      "name": "parachute",
+      "category": "transportation",
+      "upstreamSha256": "304cbe8d0dee9f1cd11f69021311d159a9d9b7a406ba438177a7fb86afbedc76"
+    },
+    {
+      "name": "plane-arrival",
+      "category": "transportation",
+      "upstreamSha256": "221af1c38041437e1679f102ef0b93d7049446c9ce8c9fba1c6fb657c32b47ac"
+    },
+    {
+      "name": "plane-departure",
+      "category": "transportation",
+      "upstreamSha256": "df35b828bac3b12832ac8178c3348213c9f0a4747872b9ad96e6ec4e57c81383"
+    },
+    {
+      "name": "plane-inflight",
+      "category": "transportation",
+      "upstreamSha256": "874cbe61bfb85b10bc8ab0c6b612070168011b34fd8270b3187f8937fa2e3738"
+    },
+    {
+      "name": "plane-tilt",
+      "category": "transportation",
+      "upstreamSha256": "25a88b231d61910f69271bfc480edc56a7287bccac3199b8a81c4ae1eb19b7c6"
+    },
+    {
+      "name": "propeller",
+      "category": "transportation",
+      "upstreamSha256": "4c87684f3af8824efa448c9268ab6b338fbeccdf11225828c40e66f6f4c09cb9"
+    },
+    {
+      "name": "rollercoaster",
+      "category": "transportation",
+      "upstreamSha256": "12bdd24e3110f5e8f5893b2c2bb020bb387536e07c5f2f6db572c367118844b1"
+    },
+    {
+      "name": "scooter-electric",
+      "category": "transportation",
+      "upstreamSha256": "546538abdce7940c319de142315a23e8f96c464e4baa281a1939c54a8be259cc"
+    },
+    {
+      "name": "segway",
+      "category": "transportation",
+      "upstreamSha256": "b5a9573070c01c718aa54f32c144e4210c0a6f1d4b9628a09cf97e585d1e4596"
+    },
+    {
+      "name": "semi-trailer",
+      "category": "transportation",
+      "upstreamSha256": "c64a365a4dc8bc2626de3d476c7db2d174afdb56bb2721b7f689b449ceb44304"
+    },
+    {
+      "name": "skateboard",
+      "category": "transportation",
+      "upstreamSha256": "a71ea97d717732aa7ab3cea76933d5c5e6482c3db130e4d272105309ae1b3209"
+    },
+    {
+      "name": "sleigh",
+      "category": "transportation",
+      "upstreamSha256": "0a4b4a3d588d7baa33fad09c21c3c7d24e775a52e93878dd910557daa859429d"
+    },
+    {
+      "name": "speedboat",
+      "category": "transportation",
+      "upstreamSha256": "f7fe8a129ad7860d58511e90dc5ada057c33564c4cd57539a905223e1314a7af"
+    },
+    {
+      "name": "submarine",
+      "category": "transportation",
+      "upstreamSha256": "12a3e171da65ba7257d748a0ddb3d254d71d972acd56ff7557a8452c3f20c16d"
+    },
+    {
+      "name": "tank",
+      "category": "transportation",
+      "upstreamSha256": "0513208ae7991ee19106f8791cab2d1f575d5d8e8610c9493596ff7c8ecc13be"
+    },
+    {
+      "name": "tir",
+      "category": "transportation",
+      "upstreamSha256": "e8fb262a193d0e3c384cc263b1fbe5a2fe955c368b2e8b3c9359bd8b6648c34f"
+    },
+    {
+      "name": "track",
+      "category": "transportation",
+      "upstreamSha256": "da80951a49c5175c24bf7b0ef817e61cdddeb43356ea5b758cd04b37b153ba7f"
+    },
+    {
+      "name": "train",
+      "category": "transportation",
+      "upstreamSha256": "abd59c1ab912f039d0d1885e1c78d4307d7c95bceb5e69a7d6e918603e38e7d6"
+    },
+    {
+      "name": "trolley",
+      "category": "transportation",
+      "upstreamSha256": "cfeaa4472bdf720372ef702056734aced6b517aeec05db6c8c2d53dc460f6d62"
+    },
+    {
+      "name": "unicycle",
+      "category": "transportation",
+      "upstreamSha256": "6ca77998923ba2f90b315fa944ad8de143850128291b986dd3c83e99b98f2e73"
+    },
+    {
+      "name": "utility-trailer",
+      "category": "transportation",
+      "upstreamSha256": "96ba52a243f0f4334ee4f5ca1ccef65ae4c74b29faacac2f271cdb215b5ea25f"
+    },
+    {
+      "name": "wheelchair",
+      "category": "transportation",
+      "upstreamSha256": "13e7d642b0e44dea366a48601c43eba80df3ebae906d56be94f90c377f817849"
+    },
+    {
+      "name": "wiper-wash",
+      "category": "transportation",
+      "upstreamSha256": "ca7e37b13d130591b31f9081382a91c46c0135d7ab5f0503297218ece111f340"
+    },
+    {
+      "name": "wiper",
+      "category": "transportation",
+      "upstreamSha256": "98dcfc690754a94ec8c9c969911f1d2581cbf6b68bbf745c4720ab5a0a93cc5d"
+    },
+    {
+      "name": "wrecking-ball",
+      "category": "transportation",
+      "upstreamSha256": "6740cebf0f50751a329b04c1e63921f467bc88c7222921de94c7b1217187f521"
+    },
+    {
+      "name": "zeppelin",
+      "category": "transportation",
+      "upstreamSha256": "af640ae8ae9f9870a10c167e0dec32556d291f854c6cdf19625e6c0c4a314b1c"
+    },
+    {
+      "name": "bed-flat",
+      "category": "buildings",
+      "upstreamSha256": "cedbbdaeaf2c98330b2da8e5b7768cd2de6dce5fbbde38ebf862a0cb27c3f91b"
+    },
+    {
+      "name": "bell-school",
+      "category": "buildings",
+      "upstreamSha256": "571f192300ef028198c2f8acfe5c9f01a7306cb9dd951b26e8da801d7f05b55d"
+    },
+    {
+      "name": "building-airport",
+      "category": "buildings",
+      "upstreamSha256": "d453ddbdf62679264c119ea0007d2db703dd7a3a01ef8b6af56554fd08c8a099"
+    },
+    {
+      "name": "building-arch",
+      "category": "buildings",
+      "upstreamSha256": "b57b44a35147059a5e664de4fd53510b02e5f516fd82291975b9a55f3765227d"
+    },
+    {
+      "name": "building-bank",
+      "category": "buildings",
+      "upstreamSha256": "e1e0562364007ab878d2293bd51e7371c9a1f79cee1b3d2cc10f3114b912149b"
+    },
+    {
+      "name": "building-bridge",
+      "category": "buildings",
+      "upstreamSha256": "bcec2a1228e483c91c6bdec3d18ef82b8381e6b00a60794cc90a95fb97d4b6a1"
+    },
+    {
+      "name": "building-broadcast-tower",
+      "category": "buildings",
+      "upstreamSha256": "ee22b9981a41088b805358f46c1c59049765a7dee6300ce1af7321569c95b82b"
+    },
+    {
+      "name": "building-burj-al-arab",
+      "category": "buildings",
+      "upstreamSha256": "1a06e9240c21017faab58521a75b798c69da1415c76268a3d09ba85bfba4b8e9"
+    },
+    {
+      "name": "building-carousel",
+      "category": "buildings",
+      "upstreamSha256": "27a23a10e825e743c84b4ec5280754cd5d69754133e9a51844656d7f97413eb2"
+    },
+    {
+      "name": "building-castle",
+      "category": "buildings",
+      "upstreamSha256": "5fcbfdaa1d2480a9654a875b76d40b84d69cb0f4e2b39838e521aba14f625bdc"
+    },
+    {
+      "name": "building-church",
+      "category": "buildings",
+      "upstreamSha256": "04479a74f0f05149c3cfda832b99b0670a42cf614159129f0fb6cdd3edeb3dd9"
+    },
+    {
+      "name": "building-circus",
+      "category": "buildings",
+      "upstreamSha256": "971dd30da0620a125bb30e2a1942844a9e5a4e9d955652628007f9e748d03b33"
+    },
+    {
+      "name": "building-community",
+      "category": "buildings",
+      "upstreamSha256": "1c4bbe2078ebb0b1ae5c913a3890d277b79993474f0bcb1a7e13f697d55fd7f7"
+    },
+    {
+      "name": "building-cottage",
+      "category": "buildings",
+      "upstreamSha256": "b407165e3efd2b2a27f86750bbf12327c31fc592475e3a324daa2e579beb4a1d"
+    },
+    {
+      "name": "building-eiffel-tower",
+      "category": "buildings",
+      "upstreamSha256": "ba42966a615b6b5b2587327122f4f2c138bc0988a150168c79287c2d5ba5446a"
+    },
+    {
+      "name": "building-estate",
+      "category": "buildings",
+      "upstreamSha256": "a0fab41af5a831e01eefbf9b93e7b4be4cb39a8237225f745ebad5edd33159b0"
+    },
+    {
+      "name": "building-factory",
+      "category": "buildings",
+      "upstreamSha256": "a1098824050a6a8bf2ce55cda737bb1d584d450d05e92b5e4ff6fb63fc5e5e67"
+    },
+    {
+      "name": "building-fortress",
+      "category": "buildings",
+      "upstreamSha256": "8ce0c1edb3866c2790d880f1012e51a3491334e5b0fcd3806211ff9f92fc080f"
+    },
+    {
+      "name": "building-hospital",
+      "category": "buildings",
+      "upstreamSha256": "cd1d508bb6f06ca7a5551587230d0d8e60da40ccbe115a5ab397396f5288ddf9"
+    },
+    {
+      "name": "building-lighthouse",
+      "category": "buildings",
+      "upstreamSha256": "86615c2b0312386d4e955a9010df14dee6ae1bf9dc2ae553de25dbb632c5470f"
+    },
+    {
+      "name": "building-monument",
+      "category": "buildings",
+      "upstreamSha256": "5f8b8f35a9715d5a7bfb42e3e8e63c8bb33ab6b846661555cdeec846b4f21877"
+    },
+    {
+      "name": "building-mosque",
+      "category": "buildings",
+      "upstreamSha256": "2c4ebaf0cacef0ebe493622dd769bce3e7de96453fa58fe63b7f51f8170eb20d"
+    },
+    {
+      "name": "building-pavilion",
+      "category": "buildings",
+      "upstreamSha256": "efb81834f5e5c4661613329608ad5fd21ea9bd85ecfcd6605e188f18537db828"
+    },
+    {
+      "name": "building-skyscraper",
+      "category": "buildings",
+      "upstreamSha256": "e7156119fc26c21765c9a5d3305315b381d3ef5d7e7a73be5afbc89ea2aac72d"
+    },
+    {
+      "name": "building-stadium",
+      "category": "buildings",
+      "upstreamSha256": "bd078943f23ff74910b4c0e4b296daec2692678ca1d25eff80331cd994939d64"
+    },
+    {
+      "name": "building-store",
+      "category": "buildings",
+      "upstreamSha256": "cd71cf844dcdf0ba2ce6f9df82d2619dc45e2225c84fa9bb70b6fb79aba0e112"
+    },
+    {
+      "name": "building-tunnel",
+      "category": "buildings",
+      "upstreamSha256": "ffb21962a2d3911cfa58597c4be5fff316f640a89a02dedb67513b7f3b5332b3"
+    },
+    {
+      "name": "building-warehouse",
+      "category": "buildings",
+      "upstreamSha256": "79ef3b8984dff84aa24f40d705a576d29bf2b1d0af4d505d2e36bf0cbaf4a0f7"
+    },
+    {
+      "name": "building-wind-turbine",
+      "category": "buildings",
+      "upstreamSha256": "748608ba16f506b755833cdd959dd6578dd0c14c8a1c3df622a6807fda6d7ea4"
+    },
+    {
+      "name": "car-garage",
+      "category": "buildings",
+      "upstreamSha256": "9600cc4eacdc60d47e09a8d35b5598764a55f87ab62a22374203d1087fb208a3"
+    },
+    {
+      "name": "chalkboard-teacher",
+      "category": "buildings",
+      "upstreamSha256": "3a78b6c3bf1387e01a985337a283a27d61f0321667ddb13fdd50147259ad6355"
+    },
+    {
+      "name": "desk",
+      "category": "buildings",
+      "upstreamSha256": "c2ff6ed827e9e6dc48ae3d13945400e5dba4603d0adf74d442d42900478c77b0"
+    },
+    {
+      "name": "door-enter",
+      "category": "buildings",
+      "upstreamSha256": "01e290e692c716b4353c8d6ec05320ae68e52bc64d1b708a89fdbced33682ecd"
+    },
+    {
+      "name": "door-exit",
+      "category": "buildings",
+      "upstreamSha256": "7f62c9f1503a13aed4b00cdb6b52d9973b4da1af85aef31eb519197f6df387b8"
+    },
+    {
+      "name": "door-hanger",
+      "category": "buildings",
+      "upstreamSha256": "8d018fb928bc4236b9ee14d20f6a033bfc1504057374dc2bd36b6ba7dd243ba1"
+    },
+    {
+      "name": "hotel-service",
+      "category": "buildings",
+      "upstreamSha256": "baa480c70a55ef234ed28682ff741f30496be49a091d43ba12ec301b6cb7ea25"
+    },
+    {
+      "name": "pillow",
+      "category": "buildings",
+      "upstreamSha256": "33e5ffbc57460394b37b2173dfdc4a4deb605b9dfd403130351618bc34723c72"
+    },
+    {
+      "name": "school-bell",
+      "category": "buildings",
+      "upstreamSha256": "96847d5fe7424e3004fb81219c98be7040032db9d0edda9fe38de628bf943467"
+    },
+    {
+      "name": "smart-home",
+      "category": "buildings",
+      "upstreamSha256": "c0f2bd49eea034e329acfc5fe37c8b6307c8c4aecdff4d6a41820c8110f38d1e"
+    },
+    {
+      "name": "binary-tree",
+      "category": "networking",
+      "upstreamSha256": "74e3634dde28411ca449fb8c90c1624173053900f402eddd640adb6481380aaf"
+    },
+    {
+      "name": "cloud-computing",
+      "category": "networking",
+      "upstreamSha256": "e71ec04753ef9a9217e9028339d1cb0b86e1bd78ce728d1e35f18b5736b79f8b"
+    },
+    {
+      "name": "cloud-data-connection",
+      "category": "networking",
+      "upstreamSha256": "57c14be08c4b01289070b5527dac1a77e5a4b516961bf003b1bacb4ab5f23bff"
+    },
+    {
+      "name": "http-connect",
+      "category": "networking",
+      "upstreamSha256": "559a8567d0ec32ade5b1e8159899c27559b5a01b2303b83a31adb0ddee987731"
+    },
+    {
+      "name": "http-delete",
+      "category": "networking",
+      "upstreamSha256": "6add3e1a819e4ec8bf72cdeffebf25e5f1fa1a1a93bed2fca4aae007ea442535"
+    },
+    {
+      "name": "http-get",
+      "category": "networking",
+      "upstreamSha256": "f63d2dc095e3ef6bd64b25b6d6cf3cf43c88ca24570c024f19ba637716d82168"
+    },
+    {
+      "name": "http-head",
+      "category": "networking",
+      "upstreamSha256": "dc25db24450f16544ae049ba6f77abb9c135f0be3ab9c682178e4b9801316292"
+    },
+    {
+      "name": "http-options",
+      "category": "networking",
+      "upstreamSha256": "26c9628d82b01086b205c65d3f03c3a45b9ea951462b31e9a54bd72035518fe5"
+    },
+    {
+      "name": "http-patch",
+      "category": "networking",
+      "upstreamSha256": "1e46aed1b6de48f45d1e03bdda2b6fe48fb7fffc1b4248d728b377c4fdec6dcc"
+    },
+    {
+      "name": "http-post",
+      "category": "networking",
+      "upstreamSha256": "7813e424720bc9f2c6dcbc40468f21062bfb637db1f6a9749dbe4d662d2a57a4"
+    },
+    {
+      "name": "http-put",
+      "category": "networking",
+      "upstreamSha256": "53b9baae28ed78f22b8dfb48575bf3053aad7d1517d1316ddea822bb5af8aeb7"
+    },
+    {
+      "name": "http-trace",
+      "category": "networking",
+      "upstreamSha256": "10e520df6733abc8e587a34bf1e889d12b8bae741e4556499437101d1107ef77"
+    },
+    {
+      "name": "load-balancer",
+      "category": "networking",
+      "upstreamSha256": "1e652e01f1d1d32eaa75d7d55f3ba8df541d9e908f139116b860c75f6e821d3a"
+    },
+    {
+      "name": "topology-bus",
+      "category": "networking",
+      "upstreamSha256": "58c6257da60510a307c2c7d3a481b844ae1bbd2d3f158b8ac48d5ba9be8c6f09"
+    },
+    {
+      "name": "topology-complex",
+      "category": "networking",
+      "upstreamSha256": "3b5d77c3af0e25a0ad4dc5966a01cc6a6c325762897de2c5cfdddd2a19f8d0b5"
+    },
+    {
+      "name": "topology-full-hierarchy",
+      "category": "networking",
+      "upstreamSha256": "2c550496e076e4a676afb82292f32a6c5687b837714058be351a879c8ebbaa11"
+    },
+    {
+      "name": "topology-full",
+      "category": "networking",
+      "upstreamSha256": "2ad9439721d567e61e771133b08ad02398aee1e52eba08604806d68476b8cd06"
+    },
+    {
+      "name": "topology-ring",
+      "category": "networking",
+      "upstreamSha256": "955169ce1e55c0941a331e5418551287db162c2f136ad0a15820487baf0806d9"
+    },
+    {
+      "name": "topology-star-ring",
+      "category": "networking",
+      "upstreamSha256": "4e387177d8b8d00d9ca4a79120baee168e130b797dc8e13602ec05e4e44feb7e"
+    },
+    {
+      "name": "topology-star",
+      "category": "networking",
+      "upstreamSha256": "d57aaa9c1500ef59bce56695d6abffd40237e5cf527945474c5e0f643795119c"
+    },
+    {
+      "name": "database-export",
+      "category": "databases",
+      "upstreamSha256": "8dc74e47086b93d9c6d935106fd3422a63b4f1a4fb290082c2bb6dcfa93f4a75"
+    },
+    {
+      "name": "database-import",
+      "category": "databases",
+      "upstreamSha256": "8d46a005e431888ac2ee957b27771a661cb9b99f5a7022300e646238c2d6fb63"
+    },
+    {
+      "name": "database-leak",
+      "category": "databases",
+      "upstreamSha256": "ca5ad7a34de1b92a0ee011b8261cce66cf969a5756a56b2df3096e39f75cd64e"
+    },
+    {
+      "name": "relation-many-to-many",
+      "category": "databases",
+      "upstreamSha256": "71214740cbfc5cf02adf5063436779d98c7ab72930d601f1f770a57f2527a9ce"
+    },
+    {
+      "name": "relation-one-to-many",
+      "category": "databases",
+      "upstreamSha256": "1dcf05cf1033c42abcb80111fe48d9898be32761354e53640f1a6349b4892e83"
+    },
+    {
+      "name": "relation-one-to-one",
+      "category": "databases",
+      "upstreamSha256": "89cc4662fca3c02a08c411b40b90c4edf38753473da90d97b9cb015db1c6956c"
+    },
+    {
+      "name": "schema",
+      "category": "databases",
+      "upstreamSha256": "cd9c58c7b91ed8b9593e6b217524c4304e4cb9c650b4de4475b0d1a2a640a2d4"
+    },
+    {
+      "name": "table-alias",
+      "category": "databases",
+      "upstreamSha256": "ba326caa25f3b46da9e1d7e2cbebdee883734e9e7b6ea8bf38af941cd1241710"
+    },
+    {
+      "name": "table-column",
+      "category": "databases",
+      "upstreamSha256": "6808db2f05b7e747697376d5c45105a18486c6f911aa74fd81de6dd03c1c4bb2"
+    },
+    {
+      "name": "table-export",
+      "category": "databases",
+      "upstreamSha256": "f48544b0f4ff6dbaabda2f2f00ecb440470ef1a06021c9d3baf8b30805f49b53"
+    },
+    {
+      "name": "table-import",
+      "category": "databases",
+      "upstreamSha256": "517773934fe385c8e962a63abc9290665d17e50ff40ca35311b91d0fc3912673"
+    },
+    {
+      "name": "table-options",
+      "category": "databases",
+      "upstreamSha256": "d3b9753f69bbfe84b54816ed2e5828f4e31603f380ccbbb3078761991e6f8bb8"
+    },
+    {
+      "name": "table-row",
+      "category": "databases",
+      "upstreamSha256": "230f32053d2be58a4ad16d744856554435a75c90891ca235e50b0c2a0281bbac"
+    },
+    {
+      "name": "table-shortcut",
+      "category": "databases",
+      "upstreamSha256": "7995cb3b6f8861d8c9d3c741fff0abd89ada63bcc807abe9805da3fe79141725"
+    }
+  ],
+  "noticeSha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+  "integrity": "sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg=="
+}

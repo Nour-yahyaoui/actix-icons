@@ -2,6 +2,21 @@
 
 All notable changes are documented here. This project follows semantic versioning.
 
+## 1.1.0 — Next release
+
+### Added
+
+- 414 distinct Tabler 3.55.0 outline icons, bringing the collection to **2,558 distinct SVGs** across 25 categories. Three aliases bring the public name/path count to **2,561**; aliases do not count as new artwork.
+- Charts (Sankey, treemap, histogram, funnel, cohort, donut), gestures, healthcare, circuits, sports, food, transport, buildings, AI, HTTP methods and database relationships.
+- `chart` → `chart-column` alias across dynamic lookup, Rust accessors, TypeScript, individual imports and direct SVG files. Existing `hand` and `clock` remain available.
+- Reproducible, bounded Tabler importer with pinned upstream archive integrity, per-icon hashes and full MIT attribution to Paweł Kuna.
+- Frozen 1.0.0 SVG/alias compatibility checks and expanded gallery, archive, Rust and TypeScript tests.
+
+### Compatibility and release
+
+- Every 1.0.0 icon name, alias and SVG remains unchanged; APIs and runtime dependency counts are unchanged.
+- Package manifests and lockfiles are prepared for 1.1.0. The published 1.0.0 packages remain usable. See [the 1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for registry publication and verification.
+
 ## 1.0.0
 
 Initial stable release, published on [npm](https://www.npmjs.com/package/actix-icons) and [crates.io](https://crates.io/crates/actix-icons). Use the JavaScript bundle and individual SVGs through jsDelivr, or install either package directly. [GitHub release and source downloads](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0).
