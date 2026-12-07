@@ -11,7 +11,7 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   await expect(page.locator('script[src$="actix-icons.min.js"]')).toHaveCount(1);
   expect(await page.evaluate(() => typeof window.ActixIcons?.create)).toBe('function');
   await expect(page.locator('.icon-card')).toHaveCount(64);
-  await expect(page.locator('#result-count')).toHaveText('2,558');
+  await expect(page.locator('#result-count')).toHaveText('2,908');
   await expect(page.locator('.site-header .version-pill')).toHaveText('v1.1.0 preview');
   await expect(page.locator('.install-commands')).toContainText('npm install actix-icons');
   await expect(page.locator('.install-commands')).toContainText('cargo add actix-icons');
@@ -56,7 +56,7 @@ test('browse, search, category/style filters, size, snippets, clipboard and down
   await page.locator('#search').fill('zzzz-no-matching-icons');
   await expect(page.locator('#empty-state')).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters' }).click();
-  await expect(page.locator('#result-count')).toHaveText('2,558');
+  await expect(page.locator('#result-count')).toHaveText('2,908');
   const themeButton = page.locator('.theme-toggle');
   const previous = await page.locator('html').getAttribute('data-theme');
   await themeButton.click();
@@ -153,4 +153,29 @@ test('requested icons and the 1.1.0 expansion are discoverable and usable', asyn
   }
   await page.goto('/documentation.html#license');
   await expect(page.locator('#license')).toContainText('Paweł Kuna');
+});
+
+test('missing-icon batch supports search, preview, snippets and SVG downloads', async ({ page, request }) => {
+  await page.goto('/');
+  const names = [
+    'abc', 'access-point', 'adjustments-alt', 'address-book', 'campfire',
+    'camera-ai', 'book-clone', 'arrow-autofit-content', 'artboard',
+    'circle-heart', 'polaroid', 'database-edit', 'currency-dinar', 'mood-happy',
+  ];
+  for (const name of names) {
+    await page.locator('#search').fill(name);
+    const card = page.locator(`.icon-card[data-icon-name="${name}"]`);
+    await expect(card).toBeVisible();
+    await expect(card.locator('svg')).toHaveCount(1);
+    await card.click();
+    await expect(page.locator('#detail-name')).toHaveText(name);
+    await page.getByRole('tab', { name: 'Rust', exact: true }).click();
+    await expect(page.locator('#detail-code')).toContainText(`icons::${name.replaceAll('-', '_')}()`);
+    await expect(page.locator('#download-svg')).toHaveAttribute('download', `${name}.svg`);
+    await page.getByRole('button', { name: 'Close icon details' }).click();
+    const response = await request.get(`/icons/${name}.svg`);
+    expect(response.status()).toBe(200);
+    expect(response.headers()['content-type']).toContain('image/svg+xml');
+    expect(await response.text()).toContain('viewBox="0 0 24 24"');
+  }
 });

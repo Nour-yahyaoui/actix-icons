@@ -3,6 +3,8 @@
 
 Download @tabler/icons@3.55.0, verify its registry integrity, and extract outside
 tracked source. Usage: python3 scripts/import-tabler.py --package PATH
+For the additional 350-icon batch, pass
+--manifest metadata/imports/missing-350-tabler-3.55.0.json.
 Normal builds never download or re-import upstream artwork.
 """
 import argparse
@@ -41,8 +43,10 @@ def signature(svg):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--package', type=Path, required=True)
+    parser.add_argument('--manifest', type=Path, default=ROOT / 'metadata/imports/tabler-3.55.0.json',
+                        help='Reviewed selection manifest (defaults to the original 414 additions)')
     args = parser.parse_args()
-    manifest = json.loads((ROOT / 'metadata/imports/tabler-3.55.0.json').read_text())
+    manifest = json.loads(args.manifest.read_text())
     package = json.loads((args.package / 'package.json').read_text())
     if package['name'] != manifest['package'] or package['version'] != manifest['version']:
         raise ValueError('Wrong upstream package/version')
@@ -73,7 +77,8 @@ def main():
         target = f'icons/{category}/{name}.svg'
         pending.append((target, svg))
         data['icons'].append({'name': name, 'file': target, 'categories': [category],
-            'tags': list(dict.fromkeys([*name.split('-'), *metadata[name]['tags']])),
+            'tags': list(dict.fromkeys(str(tag).strip() for tag in
+                [*name.split('-'), *metadata[name]['tags']] if str(tag).strip())),
             'style': 'outline', 'source': 'tabler', 'upstreamName': name,
             'upstreamSha256': digest})
     # All input checks pass before updating any canonical files.

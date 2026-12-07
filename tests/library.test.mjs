@@ -19,8 +19,8 @@ test('all SVGs and aliases are usable in SSR, ESM, CJS and the browser global', 
   const cjs = require('../packages/javascript/dist/actix-icons.cjs');
   const sandbox = {};
   vm.runInNewContext(browserBundle, sandbox);
-  assert.equal(catalog.count, 2558);
-  assert.equal(icons.names.length, 2561);
+  assert.equal(catalog.count, 2908);
+  assert.equal(icons.names.length, 2911);
   assert.equal(icons.get('home'), home);
   assert.equal(icons.get('home'), icons.get('house'));
   assert.equal(icons.get('clock-4'), icons.get('clock'));
@@ -130,11 +130,11 @@ test('every canonical SVG renders and has consistent geometry', () => {
 });
 
 
-test('1.1.0 adds 414 distinct icons without changing any 1.0.0 SVG or alias', async () => {
+test('1.1.0 adds 764 distinct icons without changing any 1.0.0 SVG or alias', async () => {
   const baseline = JSON.parse(await readFile('metadata/releases/1.0.0.json', 'utf8'));
   const selection = JSON.parse(await readFile('metadata/imports/tabler-3.55.0.json', 'utf8'));
   assert.equal(selection.icons.length, 414);
-  assert.equal(catalog.count - Object.keys(baseline.icons).length, 414);
+  assert.equal(catalog.count - Object.keys(baseline.icons).length, 764);
   assert.equal(catalog.version, '1.1.0');
   for (const [name, digest] of Object.entries(baseline.icons)) {
     assert.equal(createHash('sha256').update(icons.get(name) + '\n').digest('hex'), digest, `Changed published SVG: ${name}`);

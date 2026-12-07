@@ -78,7 +78,7 @@ class MetadataTests(unittest.TestCase):
     def test_collection_and_generated_registry(self):
         self.write(self.data)
         data, assets = generate.load_collection(self.root)
-        self.assertEqual(len(assets), 2558)
+        self.assertEqual(len(assets), 2908)
         self.assertEqual(len(data['categories']), 25)
         self.assertTrue(all(any(cat in icon['categories'] for icon in data['icons']) for cat in data['categories']))
 

@@ -6,7 +6,8 @@ All notable changes are documented here. This project follows semantic versionin
 
 ### Added
 
-- 414 distinct Tabler 3.55.0 outline icons, bringing the collection to **2,558 distinct SVGs** across 25 categories. Three aliases bring the public name/path count to **2,561**; aliases do not count as new artwork.
+- 764 distinct Tabler 3.55.0 outline icons, bringing the collection to **2,908 distinct SVGs** across 25 categories. Three aliases bring the public name/path count to **2,911**; aliases do not count as new artwork.
+- A separately tracked batch of 350 additional names across text/alignment, devices, system actions, communication, maps, media, documents, arrows, design, shapes, photography, databases, currencies and moods. See [the issue index](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/MISSING-350.md). Each requested name is a distinct canonical SVG, not an alias.
 - Charts (Sankey, treemap, histogram, funnel, cohort, donut), gestures, healthcare, circuits, sports, food, transport, buildings, AI, HTTP methods and database relationships.
 - `chart` → `chart-column` alias across dynamic lookup, Rust accessors, TypeScript, individual imports and direct SVG files. Existing `hand` and `clock` remain available.
 - Reproducible, bounded Tabler importer with pinned upstream archive integrity, per-icon hashes and full MIT attribution to Paweł Kuna.

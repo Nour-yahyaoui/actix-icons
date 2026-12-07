@@ -23,3 +23,15 @@ import sankey from 'actix-icons/icon/chart-sankey';
 import hand from 'actix-icons/icon/hand';
 const addedNames: IconName[] = ['chart', 'hand', 'clock', 'hand-click', 'chart-sankey', 'ai-agent', 'building-mosque'];
 void [chart, sankey, hand, addedNames];
+
+// One representative from each of the 14 categories in the 350-icon request batch.
+import accessPoint from 'actix-icons/icon/access-point';
+import addressBook from 'actix-icons/icon/address-book';
+import artboard from 'actix-icons/icon/artboard';
+import polaroid from 'actix-icons/icon/polaroid';
+const missingBatchNames: readonly IconName[] = [
+  'abc', 'access-point', 'adjustments-alt', 'address-book', 'campfire',
+  'camera-ai', 'book-clone', 'arrow-autofit-content', 'artboard',
+  'circle-heart', 'polaroid', 'database-edit', 'currency-dinar', 'mood-happy',
+];
+void [accessPoint, addressBook, artboard, polaroid, missingBatchNames];

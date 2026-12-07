@@ -1,0 +1,1756 @@
+{
+  "batch": "missing-350",
+  "manifest": "metadata/imports/missing-350-tabler-3.55.0.json",
+  "issues": [
+    {
+      "name": "abc",
+      "number": 16,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/16"
+    },
+    {
+      "name": "align-box-bottom-center",
+      "number": 17,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/17"
+    },
+    {
+      "name": "align-box-bottom-left",
+      "number": 18,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/18"
+    },
+    {
+      "name": "align-box-bottom-right",
+      "number": 19,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/19"
+    },
+    {
+      "name": "align-box-center-bottom",
+      "number": 20,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/20"
+    },
+    {
+      "name": "align-box-center-middle",
+      "number": 21,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/21"
+    },
+    {
+      "name": "align-box-center-stretch",
+      "number": 22,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/22"
+    },
+    {
+      "name": "align-box-center-top",
+      "number": 23,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/23"
+    },
+    {
+      "name": "align-box-left-bottom",
+      "number": 24,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/24"
+    },
+    {
+      "name": "align-box-left-middle",
+      "number": 25,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/25"
+    },
+    {
+      "name": "align-box-left-stretch",
+      "number": 26,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/26"
+    },
+    {
+      "name": "align-box-left-top",
+      "number": 27,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/27"
+    },
+    {
+      "name": "align-box-right-bottom",
+      "number": 28,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/28"
+    },
+    {
+      "name": "align-box-right-middle",
+      "number": 29,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/29"
+    },
+    {
+      "name": "align-box-right-stretch",
+      "number": 30,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/30"
+    },
+    {
+      "name": "align-box-right-top",
+      "number": 31,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/31"
+    },
+    {
+      "name": "align-box-top-center",
+      "number": 32,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/32"
+    },
+    {
+      "name": "align-box-top-left",
+      "number": 33,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/33"
+    },
+    {
+      "name": "align-box-top-right",
+      "number": 34,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/34"
+    },
+    {
+      "name": "align-center-justified",
+      "number": 35,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/35"
+    },
+    {
+      "name": "align-center",
+      "number": 36,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/36"
+    },
+    {
+      "name": "align-left-justified",
+      "number": 37,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/37"
+    },
+    {
+      "name": "align-left",
+      "number": 38,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/38"
+    },
+    {
+      "name": "align-right-justified",
+      "number": 39,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/39"
+    },
+    {
+      "name": "align-right",
+      "number": 40,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/40"
+    },
+    {
+      "name": "access-point",
+      "number": 41,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/41"
+    },
+    {
+      "name": "air-conditioning-disabled",
+      "number": 42,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/42"
+    },
+    {
+      "name": "air-conditioning",
+      "number": 43,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/43"
+    },
+    {
+      "name": "airpods-l",
+      "number": 44,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/44"
+    },
+    {
+      "name": "airpods-r",
+      "number": 45,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/45"
+    },
+    {
+      "name": "battery-eco",
+      "number": 46,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/46"
+    },
+    {
+      "name": "battery-exclamation",
+      "number": 47,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/47"
+    },
+    {
+      "name": "battery-spark",
+      "number": 48,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/48"
+    },
+    {
+      "name": "battery-vertical-charging",
+      "number": 49,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/49"
+    },
+    {
+      "name": "battery-vertical-eco",
+      "number": 50,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/50"
+    },
+    {
+      "name": "battery-vertical-exclamation",
+      "number": 51,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/51"
+    },
+    {
+      "name": "battery-vertical",
+      "number": 52,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/52"
+    },
+    {
+      "name": "bluetooth-x",
+      "number": 53,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/53"
+    },
+    {
+      "name": "broadcast",
+      "number": 54,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/54"
+    },
+    {
+      "name": "browser-check",
+      "number": 55,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/55"
+    },
+    {
+      "name": "browser-maximize",
+      "number": 56,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/56"
+    },
+    {
+      "name": "browser-minus",
+      "number": 57,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/57"
+    },
+    {
+      "name": "browser-plus",
+      "number": 58,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/58"
+    },
+    {
+      "name": "browser-share",
+      "number": 59,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/59"
+    },
+    {
+      "name": "browser-x",
+      "number": 60,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/60"
+    },
+    {
+      "name": "browser",
+      "number": 61,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/61"
+    },
+    {
+      "name": "cardboards",
+      "number": 62,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/62"
+    },
+    {
+      "name": "device-airpods-case",
+      "number": 63,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/63"
+    },
+    {
+      "name": "device-airpods",
+      "number": 64,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/64"
+    },
+    {
+      "name": "device-airtag",
+      "number": 65,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/65"
+    },
+    {
+      "name": "ad-circle",
+      "number": 66,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/66"
+    },
+    {
+      "name": "adjustments-alt",
+      "number": 67,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/67"
+    },
+    {
+      "name": "adjustments-bolt",
+      "number": 68,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/68"
+    },
+    {
+      "name": "adjustments-cancel",
+      "number": 69,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/69"
+    },
+    {
+      "name": "adjustments-check",
+      "number": 70,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/70"
+    },
+    {
+      "name": "adjustments-code",
+      "number": 71,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/71"
+    },
+    {
+      "name": "adjustments-cog",
+      "number": 72,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/72"
+    },
+    {
+      "name": "adjustments-dollar",
+      "number": 73,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/73"
+    },
+    {
+      "name": "adjustments-down",
+      "number": 74,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/74"
+    },
+    {
+      "name": "adjustments-exclamation",
+      "number": 75,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/75"
+    },
+    {
+      "name": "adjustments-flame",
+      "number": 76,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/76"
+    },
+    {
+      "name": "adjustments-heart",
+      "number": 77,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/77"
+    },
+    {
+      "name": "adjustments-horizontal",
+      "number": 78,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/78"
+    },
+    {
+      "name": "adjustments-key",
+      "number": 79,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/79"
+    },
+    {
+      "name": "adjustments-minus",
+      "number": 80,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/80"
+    },
+    {
+      "name": "adjustments-pause",
+      "number": 81,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/81"
+    },
+    {
+      "name": "adjustments-pin",
+      "number": 82,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/82"
+    },
+    {
+      "name": "adjustments-plus",
+      "number": 83,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/83"
+    },
+    {
+      "name": "adjustments-question",
+      "number": 84,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/84"
+    },
+    {
+      "name": "adjustments-search",
+      "number": 85,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/85"
+    },
+    {
+      "name": "adjustments-share",
+      "number": 86,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/86"
+    },
+    {
+      "name": "adjustments-spark",
+      "number": 87,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/87"
+    },
+    {
+      "name": "adjustments-star",
+      "number": 88,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/88"
+    },
+    {
+      "name": "adjustments-up",
+      "number": 89,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/89"
+    },
+    {
+      "name": "adjustments-x",
+      "number": 90,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/90"
+    },
+    {
+      "name": "address-book",
+      "number": 91,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/91"
+    },
+    {
+      "name": "bubble-minus",
+      "number": 92,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/92"
+    },
+    {
+      "name": "bubble-plus",
+      "number": 93,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/93"
+    },
+    {
+      "name": "bubble-text",
+      "number": 94,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/94"
+    },
+    {
+      "name": "bubble-x",
+      "number": 95,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/95"
+    },
+    {
+      "name": "bubble",
+      "number": 96,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/96"
+    },
+    {
+      "name": "email-stamp",
+      "number": 97,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/97"
+    },
+    {
+      "name": "mail-ai",
+      "number": 98,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/98"
+    },
+    {
+      "name": "mail-bitcoin",
+      "number": 99,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/99"
+    },
+    {
+      "name": "mail-bolt",
+      "number": 100,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/100"
+    },
+    {
+      "name": "mail-cancel",
+      "number": 101,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/101"
+    },
+    {
+      "name": "mail-code",
+      "number": 102,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/102"
+    },
+    {
+      "name": "mail-cog",
+      "number": 103,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/103"
+    },
+    {
+      "name": "mail-dollar",
+      "number": 104,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/104"
+    },
+    {
+      "name": "mail-down",
+      "number": 105,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/105"
+    },
+    {
+      "name": "mail-exclamation",
+      "number": 106,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/106"
+    },
+    {
+      "name": "mail-fast",
+      "number": 107,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/107"
+    },
+    {
+      "name": "mail-flame",
+      "number": 108,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/108"
+    },
+    {
+      "name": "mail-forward",
+      "number": 109,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/109"
+    },
+    {
+      "name": "mail-heart",
+      "number": 110,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/110"
+    },
+    {
+      "name": "mail-key",
+      "number": 111,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/111"
+    },
+    {
+      "name": "mail-opened",
+      "number": 112,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/112"
+    },
+    {
+      "name": "mail-pause",
+      "number": 113,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/113"
+    },
+    {
+      "name": "mail-pin",
+      "number": 114,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/114"
+    },
+    {
+      "name": "mail-question",
+      "number": 115,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/115"
+    },
+    {
+      "name": "air-traffic-control",
+      "number": 116,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/116"
+    },
+    {
+      "name": "beach-bag",
+      "number": 117,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/117"
+    },
+    {
+      "name": "beach",
+      "number": 118,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/118"
+    },
+    {
+      "name": "bed-pin",
+      "number": 119,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/119"
+    },
+    {
+      "name": "campfire",
+      "number": 120,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/120"
+    },
+    {
+      "name": "current-location",
+      "number": 121,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/121"
+    },
+    {
+      "name": "direction-arrows",
+      "number": 122,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/122"
+    },
+    {
+      "name": "direction-horizontal",
+      "number": 123,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/123"
+    },
+    {
+      "name": "direction-sign",
+      "number": 124,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/124"
+    },
+    {
+      "name": "direction",
+      "number": 125,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/125"
+    },
+    {
+      "name": "directions",
+      "number": 126,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/126"
+    },
+    {
+      "name": "escalator-down",
+      "number": 127,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/127"
+    },
+    {
+      "name": "escalator-up",
+      "number": 128,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/128"
+    },
+    {
+      "name": "escalator",
+      "number": 129,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/129"
+    },
+    {
+      "name": "fire-hydrant",
+      "number": 130,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/130"
+    },
+    {
+      "name": "flag-bolt",
+      "number": 131,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/131"
+    },
+    {
+      "name": "flag-cancel",
+      "number": 132,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/132"
+    },
+    {
+      "name": "flag-check",
+      "number": 133,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/133"
+    },
+    {
+      "name": "flag-code",
+      "number": 134,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/134"
+    },
+    {
+      "name": "flag-cog",
+      "number": 135,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/135"
+    },
+    {
+      "name": "flag-dollar",
+      "number": 136,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/136"
+    },
+    {
+      "name": "flag-down",
+      "number": 137,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/137"
+    },
+    {
+      "name": "flag-exclamation",
+      "number": 138,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/138"
+    },
+    {
+      "name": "flag-flame",
+      "number": 139,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/139"
+    },
+    {
+      "name": "flag-heart",
+      "number": 140,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/140"
+    },
+    {
+      "name": "album",
+      "number": 141,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/141"
+    },
+    {
+      "name": "aspect-ratio",
+      "number": 142,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/142"
+    },
+    {
+      "name": "camera-ai",
+      "number": 143,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/143"
+    },
+    {
+      "name": "camera-bitcoin",
+      "number": 144,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/144"
+    },
+    {
+      "name": "camera-bolt",
+      "number": 145,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/145"
+    },
+    {
+      "name": "camera-cancel",
+      "number": 146,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/146"
+    },
+    {
+      "name": "camera-check",
+      "number": 147,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/147"
+    },
+    {
+      "name": "camera-code",
+      "number": 148,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/148"
+    },
+    {
+      "name": "camera-cog",
+      "number": 149,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/149"
+    },
+    {
+      "name": "camera-dollar",
+      "number": 150,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/150"
+    },
+    {
+      "name": "camera-down",
+      "number": 151,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/151"
+    },
+    {
+      "name": "camera-exclamation",
+      "number": 152,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/152"
+    },
+    {
+      "name": "camera-flame",
+      "number": 153,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/153"
+    },
+    {
+      "name": "camera-heart",
+      "number": 154,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/154"
+    },
+    {
+      "name": "camera-key",
+      "number": 155,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/155"
+    },
+    {
+      "name": "camera-minus",
+      "number": 156,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/156"
+    },
+    {
+      "name": "camera-moon",
+      "number": 157,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/157"
+    },
+    {
+      "name": "camera-pause",
+      "number": 158,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/158"
+    },
+    {
+      "name": "camera-pin",
+      "number": 159,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/159"
+    },
+    {
+      "name": "camera-plus",
+      "number": 160,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/160"
+    },
+    {
+      "name": "camera-question",
+      "number": 161,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/161"
+    },
+    {
+      "name": "camera-search",
+      "number": 162,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/162"
+    },
+    {
+      "name": "camera-share",
+      "number": 163,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/163"
+    },
+    {
+      "name": "camera-spark",
+      "number": 164,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/164"
+    },
+    {
+      "name": "camera-star",
+      "number": 165,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/165"
+    },
+    {
+      "name": "archive-restore",
+      "number": 166,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/166"
+    },
+    {
+      "name": "article",
+      "number": 167,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/167"
+    },
+    {
+      "name": "book-clone",
+      "number": 168,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/168"
+    },
+    {
+      "name": "book-download",
+      "number": 169,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/169"
+    },
+    {
+      "name": "book-upload",
+      "number": 170,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/170"
+    },
+    {
+      "name": "bookmark-ai",
+      "number": 171,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/171"
+    },
+    {
+      "name": "bookmark-bolt",
+      "number": 172,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/172"
+    },
+    {
+      "name": "bookmark-cancel",
+      "number": 173,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/173"
+    },
+    {
+      "name": "bookmark-code",
+      "number": 174,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/174"
+    },
+    {
+      "name": "bookmark-cog",
+      "number": 175,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/175"
+    },
+    {
+      "name": "bookmark-dollar",
+      "number": 176,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/176"
+    },
+    {
+      "name": "bookmark-down",
+      "number": 177,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/177"
+    },
+    {
+      "name": "bookmark-edit",
+      "number": 178,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/178"
+    },
+    {
+      "name": "bookmark-exclamation",
+      "number": 179,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/179"
+    },
+    {
+      "name": "bookmark-heart",
+      "number": 180,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/180"
+    },
+    {
+      "name": "bookmark-pause",
+      "number": 181,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/181"
+    },
+    {
+      "name": "bookmark-pin",
+      "number": 182,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/182"
+    },
+    {
+      "name": "bookmark-question",
+      "number": 183,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/183"
+    },
+    {
+      "name": "bookmark-search",
+      "number": 184,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/184"
+    },
+    {
+      "name": "bookmark-share",
+      "number": 185,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/185"
+    },
+    {
+      "name": "bookmark-star",
+      "number": 186,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/186"
+    },
+    {
+      "name": "bookmark-up",
+      "number": 187,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/187"
+    },
+    {
+      "name": "bookmarks",
+      "number": 188,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/188"
+    },
+    {
+      "name": "books",
+      "number": 189,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/189"
+    },
+    {
+      "name": "chalkboard",
+      "number": 190,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/190"
+    },
+    {
+      "name": "arrow-autofit-content",
+      "number": 191,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/191"
+    },
+    {
+      "name": "arrow-autofit-down",
+      "number": 192,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/192"
+    },
+    {
+      "name": "arrow-autofit-height",
+      "number": 193,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/193"
+    },
+    {
+      "name": "arrow-autofit-left",
+      "number": 194,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/194"
+    },
+    {
+      "name": "arrow-autofit-right",
+      "number": 195,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/195"
+    },
+    {
+      "name": "arrow-autofit-up",
+      "number": 196,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/196"
+    },
+    {
+      "name": "arrow-autofit-width",
+      "number": 197,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/197"
+    },
+    {
+      "name": "arrow-back-up-double",
+      "number": 198,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/198"
+    },
+    {
+      "name": "arrow-back-up",
+      "number": 199,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/199"
+    },
+    {
+      "name": "arrow-back",
+      "number": 200,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/200"
+    },
+    {
+      "name": "arrow-badge-down",
+      "number": 201,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/201"
+    },
+    {
+      "name": "arrow-badge-left",
+      "number": 202,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/202"
+    },
+    {
+      "name": "arrow-badge-right",
+      "number": 203,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/203"
+    },
+    {
+      "name": "arrow-badge-up",
+      "number": 204,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/204"
+    },
+    {
+      "name": "arrow-bar-both",
+      "number": 205,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/205"
+    },
+    {
+      "name": "arrow-bar-down",
+      "number": 206,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/206"
+    },
+    {
+      "name": "arrow-bar-left",
+      "number": 207,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/207"
+    },
+    {
+      "name": "arrow-bar-right",
+      "number": 208,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/208"
+    },
+    {
+      "name": "arrow-bar-to-down-dashed",
+      "number": 209,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/209"
+    },
+    {
+      "name": "arrow-bar-to-down",
+      "number": 210,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/210"
+    },
+    {
+      "name": "arrow-bar-to-left-dashed",
+      "number": 211,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/211"
+    },
+    {
+      "name": "arrow-bar-to-left",
+      "number": 212,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/212"
+    },
+    {
+      "name": "arrow-bar-to-right-dashed",
+      "number": 213,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/213"
+    },
+    {
+      "name": "arrow-bar-to-right",
+      "number": 214,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/214"
+    },
+    {
+      "name": "arrow-bar-to-up-dashed",
+      "number": 215,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/215"
+    },
+    {
+      "name": "artboard",
+      "number": 216,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/216"
+    },
+    {
+      "name": "background",
+      "number": 217,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/217"
+    },
+    {
+      "name": "barrier-block",
+      "number": 218,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/218"
+    },
+    {
+      "name": "blade",
+      "number": 219,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/219"
+    },
+    {
+      "name": "blend-mode",
+      "number": 220,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/220"
+    },
+    {
+      "name": "blur",
+      "number": 221,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/221"
+    },
+    {
+      "name": "bong",
+      "number": 222,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/222"
+    },
+    {
+      "name": "boom",
+      "number": 223,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/223"
+    },
+    {
+      "name": "border-all",
+      "number": 224,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/224"
+    },
+    {
+      "name": "border-bottom-plus",
+      "number": 225,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/225"
+    },
+    {
+      "name": "border-bottom",
+      "number": 226,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/226"
+    },
+    {
+      "name": "border-corner-pill",
+      "number": 227,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/227"
+    },
+    {
+      "name": "border-corner-rounded",
+      "number": 228,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/228"
+    },
+    {
+      "name": "border-corner-square",
+      "number": 229,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/229"
+    },
+    {
+      "name": "border-corners",
+      "number": 230,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/230"
+    },
+    {
+      "name": "border-horizontal",
+      "number": 231,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/231"
+    },
+    {
+      "name": "border-inner",
+      "number": 232,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/232"
+    },
+    {
+      "name": "border-left-plus",
+      "number": 233,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/233"
+    },
+    {
+      "name": "border-left",
+      "number": 234,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/234"
+    },
+    {
+      "name": "border-none",
+      "number": 235,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/235"
+    },
+    {
+      "name": "border-outer",
+      "number": 236,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/236"
+    },
+    {
+      "name": "border-radius",
+      "number": 237,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/237"
+    },
+    {
+      "name": "border-right-plus",
+      "number": 238,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/238"
+    },
+    {
+      "name": "border-right",
+      "number": 239,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/239"
+    },
+    {
+      "name": "border-sides",
+      "number": 240,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/240"
+    },
+    {
+      "name": "border-corner-ios",
+      "number": 241,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/241"
+    },
+    {
+      "name": "cancel",
+      "number": 242,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/242"
+    },
+    {
+      "name": "capsule-horizontal",
+      "number": 243,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/243"
+    },
+    {
+      "name": "capsule",
+      "number": 244,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/244"
+    },
+    {
+      "name": "caret-left-right",
+      "number": 245,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/245"
+    },
+    {
+      "name": "category-minus",
+      "number": 246,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/246"
+    },
+    {
+      "name": "category-plus",
+      "number": 247,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/247"
+    },
+    {
+      "name": "category",
+      "number": 248,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/248"
+    },
+    {
+      "name": "circle-asterisk",
+      "number": 249,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/249"
+    },
+    {
+      "name": "circle-dashed-minus",
+      "number": 250,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/250"
+    },
+    {
+      "name": "circle-dashed-percentage",
+      "number": 251,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/251"
+    },
+    {
+      "name": "circle-dashed-plus",
+      "number": 252,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/252"
+    },
+    {
+      "name": "circle-dashed-x",
+      "number": 253,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/253"
+    },
+    {
+      "name": "circle-dotted",
+      "number": 254,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/254"
+    },
+    {
+      "name": "circle-half-vertical",
+      "number": 255,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/255"
+    },
+    {
+      "name": "circle-half",
+      "number": 256,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/256"
+    },
+    {
+      "name": "circle-heart",
+      "number": 257,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/257"
+    },
+    {
+      "name": "circle-key",
+      "number": 258,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/258"
+    },
+    {
+      "name": "circle-percentage",
+      "number": 259,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/259"
+    },
+    {
+      "name": "circle-plus-minus",
+      "number": 260,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/260"
+    },
+    {
+      "name": "circle-rectangle",
+      "number": 261,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/261"
+    },
+    {
+      "name": "circle-square",
+      "number": 262,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/262"
+    },
+    {
+      "name": "circle-triangle",
+      "number": 263,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/263"
+    },
+    {
+      "name": "circles-relation",
+      "number": 264,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/264"
+    },
+    {
+      "name": "circles",
+      "number": 265,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/265"
+    },
+    {
+      "name": "brightness-auto",
+      "number": 266,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/266"
+    },
+    {
+      "name": "brightness-down",
+      "number": 267,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/267"
+    },
+    {
+      "name": "brightness-half",
+      "number": 268,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/268"
+    },
+    {
+      "name": "brightness-up",
+      "number": 269,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/269"
+    },
+    {
+      "name": "brightness",
+      "number": 270,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/270"
+    },
+    {
+      "name": "camera-rotate",
+      "number": 271,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/271"
+    },
+    {
+      "name": "camera-selfie",
+      "number": 272,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/272"
+    },
+    {
+      "name": "exposure",
+      "number": 273,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/273"
+    },
+    {
+      "name": "focus-auto",
+      "number": 274,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/274"
+    },
+    {
+      "name": "hdr",
+      "number": 275,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/275"
+    },
+    {
+      "name": "image-in-picture",
+      "number": 276,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/276"
+    },
+    {
+      "name": "live-photo",
+      "number": 277,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/277"
+    },
+    {
+      "name": "macro",
+      "number": 278,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/278"
+    },
+    {
+      "name": "panorama-horizontal",
+      "number": 279,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/279"
+    },
+    {
+      "name": "panorama-vertical",
+      "number": 280,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/280"
+    },
+    {
+      "name": "photo-bitcoin",
+      "number": 281,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/281"
+    },
+    {
+      "name": "photo-circle",
+      "number": 282,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/282"
+    },
+    {
+      "name": "photo-hexagon",
+      "number": 283,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/283"
+    },
+    {
+      "name": "photo-pentagon",
+      "number": 284,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/284"
+    },
+    {
+      "name": "photo-sensor",
+      "number": 285,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/285"
+    },
+    {
+      "name": "photo-square-rounded",
+      "number": 286,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/286"
+    },
+    {
+      "name": "photo-video",
+      "number": 287,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/287"
+    },
+    {
+      "name": "polaroid",
+      "number": 288,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/288"
+    },
+    {
+      "name": "screenshot",
+      "number": 289,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/289"
+    },
+    {
+      "name": "shadow",
+      "number": 290,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/290"
+    },
+    {
+      "name": "column-insert-left",
+      "number": 291,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/291"
+    },
+    {
+      "name": "column-insert-right",
+      "number": 292,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/292"
+    },
+    {
+      "name": "column-remove",
+      "number": 293,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/293"
+    },
+    {
+      "name": "database-bolt",
+      "number": 294,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/294"
+    },
+    {
+      "name": "database-cancel",
+      "number": 295,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/295"
+    },
+    {
+      "name": "database-code",
+      "number": 296,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/296"
+    },
+    {
+      "name": "database-dollar",
+      "number": 297,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/297"
+    },
+    {
+      "name": "database-down",
+      "number": 298,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/298"
+    },
+    {
+      "name": "database-edit",
+      "number": 299,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/299"
+    },
+    {
+      "name": "database-exclamation",
+      "number": 300,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/300"
+    },
+    {
+      "name": "database-heart",
+      "number": 301,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/301"
+    },
+    {
+      "name": "database-pause",
+      "number": 302,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/302"
+    },
+    {
+      "name": "database-pin",
+      "number": 303,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/303"
+    },
+    {
+      "name": "database-question",
+      "number": 304,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/304"
+    },
+    {
+      "name": "database-share",
+      "number": 305,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/305"
+    },
+    {
+      "name": "database-star",
+      "number": 306,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/306"
+    },
+    {
+      "name": "database-up",
+      "number": 307,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/307"
+    },
+    {
+      "name": "row-insert-bottom",
+      "number": 308,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/308"
+    },
+    {
+      "name": "row-insert-top",
+      "number": 309,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/309"
+    },
+    {
+      "name": "row-remove",
+      "number": 310,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/310"
+    },
+    {
+      "name": "table-bolt",
+      "number": 311,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/311"
+    },
+    {
+      "name": "table-cancel",
+      "number": 312,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/312"
+    },
+    {
+      "name": "table-check",
+      "number": 313,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/313"
+    },
+    {
+      "name": "table-code",
+      "number": 314,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/314"
+    },
+    {
+      "name": "table-cog",
+      "number": 315,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/315"
+    },
+    {
+      "name": "currency-afghani",
+      "number": 316,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/316"
+    },
+    {
+      "name": "currency-bahraini",
+      "number": 317,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/317"
+    },
+    {
+      "name": "currency-baht",
+      "number": 318,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/318"
+    },
+    {
+      "name": "currency-bitcoin",
+      "number": 319,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/319"
+    },
+    {
+      "name": "currency-cent",
+      "number": 320,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/320"
+    },
+    {
+      "name": "currency-dinar",
+      "number": 321,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/321"
+    },
+    {
+      "name": "currency-dirham",
+      "number": 322,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/322"
+    },
+    {
+      "name": "currency-dogecoin",
+      "number": 323,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/323"
+    },
+    {
+      "name": "currency-dollar-australian",
+      "number": 324,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/324"
+    },
+    {
+      "name": "currency-dollar-brunei",
+      "number": 325,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/325"
+    },
+    {
+      "name": "currency-dollar-canadian",
+      "number": 326,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/326"
+    },
+    {
+      "name": "currency-dollar-guyanese",
+      "number": 327,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/327"
+    },
+    {
+      "name": "currency-dollar-singapore",
+      "number": 328,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/328"
+    },
+    {
+      "name": "currency-dollar-zimbabwean",
+      "number": 329,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/329"
+    },
+    {
+      "name": "currency-dollar",
+      "number": 330,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/330"
+    },
+    {
+      "name": "currency-dong",
+      "number": 331,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/331"
+    },
+    {
+      "name": "currency-dram",
+      "number": 332,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/332"
+    },
+    {
+      "name": "currency-ethereum",
+      "number": 333,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/333"
+    },
+    {
+      "name": "currency-euro",
+      "number": 334,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/334"
+    },
+    {
+      "name": "currency-florin",
+      "number": 335,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/335"
+    },
+    {
+      "name": "currency-forint",
+      "number": 336,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/336"
+    },
+    {
+      "name": "currency-frank",
+      "number": 337,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/337"
+    },
+    {
+      "name": "currency-guarani",
+      "number": 338,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/338"
+    },
+    {
+      "name": "currency-hryvnia",
+      "number": 339,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/339"
+    },
+    {
+      "name": "currency-husd",
+      "number": 340,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/340"
+    },
+    {
+      "name": "mood-angry",
+      "number": 341,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/341"
+    },
+    {
+      "name": "mood-annoyed",
+      "number": 342,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/342"
+    },
+    {
+      "name": "mood-bitcoin",
+      "number": 343,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/343"
+    },
+    {
+      "name": "mood-boy",
+      "number": 344,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/344"
+    },
+    {
+      "name": "mood-check",
+      "number": 345,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/345"
+    },
+    {
+      "name": "mood-cog",
+      "number": 346,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/346"
+    },
+    {
+      "name": "mood-confused",
+      "number": 347,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/347"
+    },
+    {
+      "name": "mood-crazy-happy",
+      "number": 348,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/348"
+    },
+    {
+      "name": "mood-cry",
+      "number": 349,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/349"
+    },
+    {
+      "name": "mood-dollar",
+      "number": 350,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/350"
+    },
+    {
+      "name": "mood-edit",
+      "number": 351,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/351"
+    },
+    {
+      "name": "mood-empty",
+      "number": 352,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/352"
+    },
+    {
+      "name": "mood-happy",
+      "number": 353,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/353"
+    },
+    {
+      "name": "mood-heart",
+      "number": 354,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/354"
+    },
+    {
+      "name": "mood-kid",
+      "number": 355,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/355"
+    },
+    {
+      "name": "mood-look-down",
+      "number": 356,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/356"
+    },
+    {
+      "name": "mood-look-left",
+      "number": 357,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/357"
+    },
+    {
+      "name": "mood-look-right",
+      "number": 358,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/358"
+    },
+    {
+      "name": "mood-look-up",
+      "number": 359,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/359"
+    },
+    {
+      "name": "mood-minus",
+      "number": 360,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/360"
+    },
+    {
+      "name": "mood-nerd",
+      "number": 361,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/361"
+    },
+    {
+      "name": "mood-nervous",
+      "number": 362,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/362"
+    },
+    {
+      "name": "mood-neutral",
+      "number": 363,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/363"
+    },
+    {
+      "name": "mood-pin",
+      "number": 364,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/364"
+    },
+    {
+      "name": "mood-plus",
+      "number": 365,
+      "url": "https://github.com/Nour-yahyaoui/actix-icons/issues/365"
+    }
+  ]
+}

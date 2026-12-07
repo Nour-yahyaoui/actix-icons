@@ -8,7 +8,7 @@ The steps below are a **maintainer checklist for future releases**, not prerequi
 
 ## Next version: 1.1.0
 
-The current checkout prepares 1.1.0 with 414 additional icons, the `chart` alias and unchanged 1.0.0 SVGs/APIs. See the [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for exact publish and consumer verification steps. The published 1.0.0 remains ready to use until the next registry release is verified.
+The current checkout prepares 1.1.0 with 764 additional icons, the `chart` alias and unchanged 1.0.0 SVGs/APIs. See the [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for exact publish and consumer verification steps. The published 1.0.0 remains ready to use until the next registry release is verified.
 
 ## 1. Prepare the next version
 

@@ -2,7 +2,7 @@
 
 ## What is changing
 
-- **414 additional distinct outline icons**, for **2,558 canonical icons** and **2,561 public names** including three aliases.
+- **764 additional distinct outline icons**, for **2,908 canonical icons** and **2,911 public names** including three aliases.
 - `hand` and `clock` were already supported and remain byte-for-byte compatible. The new `chart` alias resolves to `chart-column` in JavaScript, Rust, SVG paths and the gallery.
 - Additions cover charts, gestures, healthcare, mathematics, electrical circuits, nature, food, sports, vehicles, buildings, AI, development, networking and databases.
 - All additions are from **Tabler Icons 3.55.0**, MIT-licensed by Paweł Kuna. Original notices ship in both packages.
@@ -30,7 +30,7 @@ cargo test --workspace
 npm run check:packages
 ```
 
-The compatibility test compares every 1.0.0 canonical SVG hash and alias with `metadata/releases/1.0.0.json`. The import selection, upstream archive integrity, individual SVG hashes and reviewed license hash are pinned in `metadata/imports/tabler-3.55.0.json`.
+The compatibility test compares every 1.0.0 canonical SVG hash and alias with `metadata/releases/1.0.0.json`. The import selection, upstream archive integrity, individual SVG hashes and reviewed license hash are pinned in `metadata/imports/tabler-3.55.0.json` (the original 414 icons) and `metadata/imports/missing-350-tabler-3.55.0.json` (350 further icons). The latter batch has one issue per icon; see [the batch index](MISSING-350.md).
 
 ## Publish from the reviewed release checkout
 
