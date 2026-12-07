@@ -2,9 +2,9 @@
 
 ## One source, many targets
 
-Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather's artwork. The new 414 Tabler outlines are MIT-licensed and retain Paweł Kuna's notice. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
+Canonical artwork lives in `icons/<primary-category>/<name>.svg`. `metadata/collection.json` describes each asset's tags, categories, style and license provenance. This is an upstream-derived collection, not a claim that Actix created Lucide or Feather's artwork. The new 764 Tabler outlines are MIT-licensed and retain Paweł Kuna's notice. The code is MIT, Lucide artwork is ISC with MIT-derived Feather artwork, and the additional Feather brand marks are MIT. Preserve `THIRD_PARTY_NOTICES.md` and the original notices under `licenses/`.
 
-The 1.1.0 collection has **2,558 distinct icons** (2,144 from 1.0.0 plus 414 reviewed Tabler additions), including 13 Feather brand marks and eight filled adaptations. `chart` aliases `chart-column`; `home` is a documented alias of `house`; the identical upstream `clock-4` artwork is deduplicated as an alias of `clock`. Aliases never inflate the collection count. Lucide's other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.
+The 1.1.0 collection has **2,908 distinct icons** (2,144 from 1.0.0 plus 764 reviewed Tabler additions), including 13 Feather brand marks and eight filled adaptations. `chart` aliases `chart-column`; `home` is a documented alias of `house`; the identical upstream `clock-4` artwork is deduplicated as an alias of `clock`. Aliases never inflate the collection count. Lucide's other deprecated aliases are intentionally not imported. Eight useful filled shapes are supported, not a full duplicate of every outline icon. Brand marks may be trademarks; open-source copyright licenses do not imply endorsement or grant trademark rights.
 
 ## Canonical SVG specification
 
@@ -56,7 +56,7 @@ Adding an SVG requires its one metadata record, not manual edits to multiple SDK
 
 - Lucide **1.82.0**, Git commit `9cb3934c3628dfe3fbb34bc4c12209b2cee3a49f`: https://github.com/lucide-icons/lucide/tree/1.82.0
 - Feather **4.29.2** npm distribution: https://github.com/feathericons/feather/tree/v4.29.2
-- Tabler **3.55.0** npm distribution (414 selected outlines): https://github.com/tabler/tabler-icons/tree/v3.55.0
+- Tabler **3.55.0** npm distribution (764 selected outlines): https://github.com/tabler/tabler-icons/tree/v3.55.0
 - Exact license texts: `licenses/LUCIDE.txt`, `licenses/FEATHER.txt`, `licenses/TABLER.txt`; their hashes are pinned in `metadata/collection.json`.
 
 The initial import is reproducible with:
@@ -93,3 +93,15 @@ The gallery pages through 64 icons at a time, filters names/tags/categories loca
 The bounded selection is `metadata/imports/tabler-3.55.0.json`, pinned to `@tabler/icons@3.55.0` by SHA-512 archive integrity and per-SVG SHA-256. Download that npm archive into an ignored cache, verify its integrity, and extract it. Run `python3 scripts/import-tabler.py --package PATH/TO/package`, then `npm run generate`. Normal builds do not download upstream packages. The importer removes only the invisible viewport helper and root class, preserves visible geometry, applies the canonical root attributes, and rejects duplicate geometry and unsafe markup. `licenses/TABLER.txt` is checksum-verified and bundled into both packages.
 
 `metadata/releases/1.0.0.json` freezes every original SVG hash and alias so regression tests prevent accidental breaking changes. Aliases are never counted as additional icons.
+
+### Additional 350-icon batch
+
+The subsequent manifest `metadata/imports/missing-350-tabler-3.55.0.json` pins the exact 350 missing names requested by the user, each upstream SVG hash, category, archive integrity and license hash. After the original 414-icon import, reproduce this batch with:
+
+```sh
+python3 scripts/import-tabler.py --package PATH/TO/package \
+  --manifest metadata/imports/missing-350-tabler-3.55.0.json
+npm run generate
+```
+
+The 350 shapes are distinct after normalizing element/attribute order and whitespace. All 2,558 pre-batch SVGs and three aliases remain unchanged, checked against `metadata/baselines/pre-missing-350.json`. The original 414-icon manifest is intentionally unchanged; both manifests together account for the 764 Tabler additions. Issue links for every request are recorded in `metadata/requests/missing-350.json` and [the batch index](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/MISSING-350.md).

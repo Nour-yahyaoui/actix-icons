@@ -1,0 +1,2 @@
+// Generated; artwork licenses: ../../THIRD_PARTY_NOTICES.md
+export default "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M9.535 21h-4.535c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v7.535\"/><path d=\"M3 10h18\"/><path d=\"M10 3v13.355\"/><path d=\"M20 21l2 -2l-2 -2\"/><path d=\"M17 17l-2 2l2 2\"/></svg>";

@@ -1,10 +1,10 @@
 # Actix Icons · JavaScript & HTML
 
-2,558 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather/Tabler artwork; bundled ISC/MIT attribution must be retained.
+2,908 consistent icons, a dependency-free DOM engine, ESM, CommonJS, browser global, TypeScript types, individual SVG files and tree-shakable SVG-string modules. Lucide/Feather/Tabler artwork; bundled ISC/MIT attribution must be retained.
 
 **Stable release 1.0.0 is published on [npm](https://www.npmjs.com/package/actix-icons).** Install it with `npm install actix-icons`, or use the versioned jsDelivr script below without installing any build tools.
 
-**1.1.0 update:** this guide and checkout include 414 new Tabler outline icons (2,558 distinct icons total) and `chart` → `chart-column`. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for publication steps.
+**1.1.0 update:** this guide and checkout include 764 new Tabler outline icons (2,908 distinct icons total) and `chart` → `chart-column`. These additions require version 1.1.0; the published 1.0.0 package remains usable with its original 2,144 icons. See the repository [1.1.0 release checklist](https://github.com/Nour-yahyaoui/actix-icons/blob/main/docs/RELEASE-1.1.0.md) for publication steps.
 
 ## Plain HTML (no Node, npm or build tool)
 

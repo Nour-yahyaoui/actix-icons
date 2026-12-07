@@ -8,6 +8,8 @@ pub const ALL: &[Icon] = &[
     Icon { name: "a-b", svg: include_str!("../icons/a-b.svg"), categories: &["development"], style: "outline" },
     Icon { name: "a-large-small", svg: include_str!("../icons/a-large-small.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "abacus", svg: include_str!("../icons/abacus.svg"), categories: &["science"], style: "outline" },
+    Icon { name: "abc", svg: include_str!("../icons/abc.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "access-point", svg: include_str!("../icons/access-point.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "accessibility", svg: include_str!("../icons/accessibility.svg"), categories: &["users", "science"], style: "outline" },
     Icon { name: "accessible", svg: include_str!("../icons/accessible.svg"), categories: &["science"], style: "outline" },
     Icon { name: "acorn", svg: include_str!("../icons/acorn.svg"), categories: &["nature"], style: "outline" },
@@ -15,22 +17,74 @@ pub const ALL: &[Icon] = &[
     Icon { name: "activity", svg: include_str!("../icons/activity.svg"), categories: &["science", "users", "social"], style: "outline" },
     Icon { name: "activity-heartbeat", svg: include_str!("../icons/activity-heartbeat.svg"), categories: &["science"], style: "outline" },
     Icon { name: "ad", svg: include_str!("../icons/ad.svg"), categories: &["media", "users"], style: "outline" },
+    Icon { name: "ad-circle", svg: include_str!("../icons/ad-circle.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "address-book", svg: include_str!("../icons/address-book.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "adjustments-alt", svg: include_str!("../icons/adjustments-alt.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-bolt", svg: include_str!("../icons/adjustments-bolt.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-cancel", svg: include_str!("../icons/adjustments-cancel.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-check", svg: include_str!("../icons/adjustments-check.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-code", svg: include_str!("../icons/adjustments-code.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-cog", svg: include_str!("../icons/adjustments-cog.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-dollar", svg: include_str!("../icons/adjustments-dollar.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-down", svg: include_str!("../icons/adjustments-down.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-exclamation", svg: include_str!("../icons/adjustments-exclamation.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-flame", svg: include_str!("../icons/adjustments-flame.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-heart", svg: include_str!("../icons/adjustments-heart.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-horizontal", svg: include_str!("../icons/adjustments-horizontal.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-key", svg: include_str!("../icons/adjustments-key.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-minus", svg: include_str!("../icons/adjustments-minus.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-pause", svg: include_str!("../icons/adjustments-pause.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-pin", svg: include_str!("../icons/adjustments-pin.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-plus", svg: include_str!("../icons/adjustments-plus.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-question", svg: include_str!("../icons/adjustments-question.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-search", svg: include_str!("../icons/adjustments-search.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-share", svg: include_str!("../icons/adjustments-share.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-spark", svg: include_str!("../icons/adjustments-spark.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-star", svg: include_str!("../icons/adjustments-star.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-up", svg: include_str!("../icons/adjustments-up.svg"), categories: &["system"], style: "outline" },
+    Icon { name: "adjustments-x", svg: include_str!("../icons/adjustments-x.svg"), categories: &["system"], style: "outline" },
     Icon { name: "aerial-lift", svg: include_str!("../icons/aerial-lift.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "ai", svg: include_str!("../icons/ai.svg"), categories: &["ai"], style: "outline" },
     Icon { name: "ai-agent", svg: include_str!("../icons/ai-agent.svg"), categories: &["ai"], style: "outline" },
     Icon { name: "ai-agents", svg: include_str!("../icons/ai-agents.svg"), categories: &["ai"], style: "outline" },
     Icon { name: "ai-gateway", svg: include_str!("../icons/ai-gateway.svg"), categories: &["ai"], style: "outline" },
     Icon { name: "air-balloon", svg: include_str!("../icons/air-balloon.svg"), categories: &["transportation"], style: "outline" },
+    Icon { name: "air-conditioning", svg: include_str!("../icons/air-conditioning.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "air-conditioning-disabled", svg: include_str!("../icons/air-conditioning-disabled.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "air-traffic-control", svg: include_str!("../icons/air-traffic-control.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "air-vent", svg: include_str!("../icons/air-vent.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "airplay", svg: include_str!("../icons/airplay.svg"), categories: &["media", "networking"], style: "outline" },
+    Icon { name: "airpods-l", svg: include_str!("../icons/airpods-l.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "airpods-r", svg: include_str!("../icons/airpods-r.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "alarm-clock", svg: include_str!("../icons/alarm-clock.svg"), categories: &["devices", "notifications", "system"], style: "outline" },
     Icon { name: "alarm-clock-check", svg: include_str!("../icons/alarm-clock-check.svg"), categories: &["devices", "notifications", "system"], style: "outline" },
     Icon { name: "alarm-clock-minus", svg: include_str!("../icons/alarm-clock-minus.svg"), categories: &["devices", "notifications", "system"], style: "outline" },
     Icon { name: "alarm-clock-off", svg: include_str!("../icons/alarm-clock-off.svg"), categories: &["devices", "notifications", "system"], style: "outline" },
     Icon { name: "alarm-clock-plus", svg: include_str!("../icons/alarm-clock-plus.svg"), categories: &["devices", "notifications", "system"], style: "outline" },
     Icon { name: "alarm-smoke", svg: include_str!("../icons/alarm-smoke.svg"), categories: &["buildings", "devices", "transportation"], style: "outline" },
+    Icon { name: "album", svg: include_str!("../icons/album.svg"), categories: &["media"], style: "outline" },
     Icon { name: "alien", svg: include_str!("../icons/alien.svg"), categories: &["nature"], style: "outline" },
+    Icon { name: "align-box-bottom-center", svg: include_str!("../icons/align-box-bottom-center.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-bottom-left", svg: include_str!("../icons/align-box-bottom-left.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-bottom-right", svg: include_str!("../icons/align-box-bottom-right.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-center-bottom", svg: include_str!("../icons/align-box-center-bottom.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-center-middle", svg: include_str!("../icons/align-box-center-middle.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-center-stretch", svg: include_str!("../icons/align-box-center-stretch.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-center-top", svg: include_str!("../icons/align-box-center-top.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-left-bottom", svg: include_str!("../icons/align-box-left-bottom.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-left-middle", svg: include_str!("../icons/align-box-left-middle.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-left-stretch", svg: include_str!("../icons/align-box-left-stretch.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-left-top", svg: include_str!("../icons/align-box-left-top.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-right-bottom", svg: include_str!("../icons/align-box-right-bottom.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-right-middle", svg: include_str!("../icons/align-box-right-middle.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-right-stretch", svg: include_str!("../icons/align-box-right-stretch.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-right-top", svg: include_str!("../icons/align-box-right-top.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-top-center", svg: include_str!("../icons/align-box-top-center.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-top-left", svg: include_str!("../icons/align-box-top-left.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-box-top-right", svg: include_str!("../icons/align-box-top-right.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-center", svg: include_str!("../icons/align-center.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-center-horizontal", svg: include_str!("../icons/align-center-horizontal.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-center-justified", svg: include_str!("../icons/align-center-justified.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-center-vertical", svg: include_str!("../icons/align-center-vertical.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-end-horizontal", svg: include_str!("../icons/align-end-horizontal.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-end-vertical", svg: include_str!("../icons/align-end-vertical.svg"), categories: &["interface"], style: "outline" },
@@ -42,6 +96,10 @@ pub const ALL: &[Icon] = &[
     Icon { name: "align-horizontal-justify-start", svg: include_str!("../icons/align-horizontal-justify-start.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-horizontal-space-around", svg: include_str!("../icons/align-horizontal-space-around.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-horizontal-space-between", svg: include_str!("../icons/align-horizontal-space-between.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-left", svg: include_str!("../icons/align-left.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-left-justified", svg: include_str!("../icons/align-left-justified.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-right", svg: include_str!("../icons/align-right.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "align-right-justified", svg: include_str!("../icons/align-right-justified.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-start-horizontal", svg: include_str!("../icons/align-start-horizontal.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-start-vertical", svg: include_str!("../icons/align-start-vertical.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "align-vertical-distribute-center", svg: include_str!("../icons/align-vertical-distribute-center.svg"), categories: &["interface"], style: "outline" },
@@ -76,9 +134,35 @@ pub const ALL: &[Icon] = &[
     Icon { name: "archive", svg: include_str!("../icons/archive.svg"), categories: &["files", "communication"], style: "outline" },
     Icon { name: "archive-arrow-down", svg: include_str!("../icons/archive-arrow-down.svg"), categories: &["files", "communication"], style: "outline" },
     Icon { name: "archive-arrow-up", svg: include_str!("../icons/archive-arrow-up.svg"), categories: &["files", "communication"], style: "outline" },
+    Icon { name: "archive-restore", svg: include_str!("../icons/archive-restore.svg"), categories: &["files"], style: "outline" },
     Icon { name: "archive-x", svg: include_str!("../icons/archive-x.svg"), categories: &["files", "communication"], style: "outline" },
     Icon { name: "armchair", svg: include_str!("../icons/armchair.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "armenian-dram", svg: include_str!("../icons/armenian-dram.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "arrow-autofit-content", svg: include_str!("../icons/arrow-autofit-content.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-down", svg: include_str!("../icons/arrow-autofit-down.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-height", svg: include_str!("../icons/arrow-autofit-height.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-left", svg: include_str!("../icons/arrow-autofit-left.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-right", svg: include_str!("../icons/arrow-autofit-right.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-up", svg: include_str!("../icons/arrow-autofit-up.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-autofit-width", svg: include_str!("../icons/arrow-autofit-width.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-back", svg: include_str!("../icons/arrow-back.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-back-up", svg: include_str!("../icons/arrow-back-up.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-back-up-double", svg: include_str!("../icons/arrow-back-up-double.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-badge-down", svg: include_str!("../icons/arrow-badge-down.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-badge-left", svg: include_str!("../icons/arrow-badge-left.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-badge-right", svg: include_str!("../icons/arrow-badge-right.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-badge-up", svg: include_str!("../icons/arrow-badge-up.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-both", svg: include_str!("../icons/arrow-bar-both.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-down", svg: include_str!("../icons/arrow-bar-down.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-left", svg: include_str!("../icons/arrow-bar-left.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-right", svg: include_str!("../icons/arrow-bar-right.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-down", svg: include_str!("../icons/arrow-bar-to-down.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-down-dashed", svg: include_str!("../icons/arrow-bar-to-down-dashed.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-left", svg: include_str!("../icons/arrow-bar-to-left.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-left-dashed", svg: include_str!("../icons/arrow-bar-to-left-dashed.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-right", svg: include_str!("../icons/arrow-bar-to-right.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-right-dashed", svg: include_str!("../icons/arrow-bar-to-right-dashed.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "arrow-bar-to-up-dashed", svg: include_str!("../icons/arrow-bar-to-up-dashed.svg"), categories: &["arrows"], style: "outline" },
     Icon { name: "arrow-big-down", svg: include_str!("../icons/arrow-big-down.svg"), categories: &["arrows", "gaming"], style: "outline" },
     Icon { name: "arrow-big-down-dash", svg: include_str!("../icons/arrow-big-down-dash.svg"), categories: &["arrows", "gaming", "files"], style: "outline" },
     Icon { name: "arrow-big-left", svg: include_str!("../icons/arrow-big-left.svg"), categories: &["arrows", "gaming"], style: "outline" },
@@ -130,6 +214,9 @@ pub const ALL: &[Icon] = &[
     Icon { name: "arrows-to-axis-horizontal", svg: include_str!("../icons/arrows-to-axis-horizontal.svg"), categories: &["arrows", "interface"], style: "outline" },
     Icon { name: "arrows-to-axis-vertical", svg: include_str!("../icons/arrows-to-axis-vertical.svg"), categories: &["arrows", "interface"], style: "outline" },
     Icon { name: "arrows-up-from-line", svg: include_str!("../icons/arrows-up-from-line.svg"), categories: &["arrows", "transportation"], style: "outline" },
+    Icon { name: "artboard", svg: include_str!("../icons/artboard.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "article", svg: include_str!("../icons/article.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "aspect-ratio", svg: include_str!("../icons/aspect-ratio.svg"), categories: &["media"], style: "outline" },
     Icon { name: "assembly", svg: include_str!("../icons/assembly.svg"), categories: &["development"], style: "outline" },
     Icon { name: "asset", svg: include_str!("../icons/asset.svg"), categories: &["development"], style: "outline" },
     Icon { name: "asterisk", svg: include_str!("../icons/asterisk.svg"), categories: &["interface", "science", "development"], style: "outline" },
@@ -150,6 +237,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "baby", svg: include_str!("../icons/baby.svg"), categories: &["users"], style: "outline" },
     Icon { name: "baby-bottle", svg: include_str!("../icons/baby-bottle.svg"), categories: &["science"], style: "outline" },
     Icon { name: "baby-carriage", svg: include_str!("../icons/baby-carriage.svg"), categories: &["science"], style: "outline" },
+    Icon { name: "background", svg: include_str!("../icons/background.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "backhoe", svg: include_str!("../icons/backhoe.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "backpack", svg: include_str!("../icons/backpack.svg"), categories: &["gaming", "transportation", "education"], style: "outline" },
     Icon { name: "bacon", svg: include_str!("../icons/bacon.svg"), categories: &["nature"], style: "outline" },
@@ -194,23 +282,34 @@ pub const ALL: &[Icon] = &[
     Icon { name: "barbell", svg: include_str!("../icons/barbell.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "barcode", svg: include_str!("../icons/barcode.svg"), categories: &["shopping", "transportation"], style: "outline" },
     Icon { name: "barrel", svg: include_str!("../icons/barrel.svg"), categories: &["nature"], style: "outline" },
+    Icon { name: "barrier-block", svg: include_str!("../icons/barrier-block.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "baseline", svg: include_str!("../icons/baseline.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "bat", svg: include_str!("../icons/bat.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "bath", svg: include_str!("../icons/bath.svg"), categories: &["transportation", "buildings"], style: "outline" },
     Icon { name: "battery", svg: include_str!("../icons/battery.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-automotive", svg: include_str!("../icons/battery-automotive.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "battery-charging", svg: include_str!("../icons/battery-charging.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-eco", svg: include_str!("../icons/battery-eco.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-exclamation", svg: include_str!("../icons/battery-exclamation.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-exclamation-point", svg: include_str!("../icons/battery-exclamation-point.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-full", svg: include_str!("../icons/battery-full.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-low", svg: include_str!("../icons/battery-low.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-medium", svg: include_str!("../icons/battery-medium.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "battery-plus", svg: include_str!("../icons/battery-plus.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-spark", svg: include_str!("../icons/battery-spark.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-vertical", svg: include_str!("../icons/battery-vertical.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-vertical-charging", svg: include_str!("../icons/battery-vertical-charging.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-vertical-eco", svg: include_str!("../icons/battery-vertical-eco.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "battery-vertical-exclamation", svg: include_str!("../icons/battery-vertical-exclamation.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "beach", svg: include_str!("../icons/beach.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "beach-bag", svg: include_str!("../icons/beach-bag.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "beaker", svg: include_str!("../icons/beaker.svg"), categories: &["science", "gaming"], style: "outline" },
     Icon { name: "bean", svg: include_str!("../icons/bean.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "bean-off", svg: include_str!("../icons/bean-off.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "bed", svg: include_str!("../icons/bed.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "bed-double", svg: include_str!("../icons/bed-double.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "bed-flat", svg: include_str!("../icons/bed-flat.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "bed-pin", svg: include_str!("../icons/bed-pin.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "bed-single", svg: include_str!("../icons/bed-single.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "beef", svg: include_str!("../icons/beef.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "beef-off", svg: include_str!("../icons/beef-off.svg"), categories: &["nature"], style: "outline" },
@@ -239,7 +338,9 @@ pub const ALL: &[Icon] = &[
     Icon { name: "bird", svg: include_str!("../icons/bird.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "birdhouse", svg: include_str!("../icons/birdhouse.svg"), categories: &["nature", "buildings"], style: "outline" },
     Icon { name: "bitcoin", svg: include_str!("../icons/bitcoin.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "blade", svg: include_str!("../icons/blade.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "blend", svg: include_str!("../icons/blend.svg"), categories: &["interface", "media"], style: "outline" },
+    Icon { name: "blend-mode", svg: include_str!("../icons/blend-mode.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "blender", svg: include_str!("../icons/blender.svg"), categories: &["nature", "buildings"], style: "outline" },
     Icon { name: "blind", svg: include_str!("../icons/blind.svg"), categories: &["science"], style: "outline" },
     Icon { name: "blinds", svg: include_str!("../icons/blinds.svg"), categories: &["buildings"], style: "outline" },
@@ -248,18 +349,23 @@ pub const ALL: &[Icon] = &[
     Icon { name: "bluetooth-connected", svg: include_str!("../icons/bluetooth-connected.svg"), categories: &["networking", "devices"], style: "outline" },
     Icon { name: "bluetooth-off", svg: include_str!("../icons/bluetooth-off.svg"), categories: &["networking", "devices"], style: "outline" },
     Icon { name: "bluetooth-searching", svg: include_str!("../icons/bluetooth-searching.svg"), categories: &["networking", "devices"], style: "outline" },
+    Icon { name: "bluetooth-x", svg: include_str!("../icons/bluetooth-x.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "blur", svg: include_str!("../icons/blur.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "bolt", svg: include_str!("../icons/bolt.svg"), categories: &["system", "buildings"], style: "outline" },
     Icon { name: "bomb", svg: include_str!("../icons/bomb.svg"), categories: &["gaming", "development"], style: "outline" },
     Icon { name: "bone", svg: include_str!("../icons/bone.svg"), categories: &["nature", "science", "gaming"], style: "outline" },
     Icon { name: "bone-fracture", svg: include_str!("../icons/bone-fracture.svg"), categories: &["science"], style: "outline" },
+    Icon { name: "bong", svg: include_str!("../icons/bong.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "book", svg: include_str!("../icons/book.svg"), categories: &["interface", "development", "gaming", "education"], style: "outline" },
     Icon { name: "book-a", svg: include_str!("../icons/book-a.svg"), categories: &["interface", "gaming"], style: "outline" },
     Icon { name: "book-audio", svg: include_str!("../icons/book-audio.svg"), categories: &["media", "interface"], style: "outline" },
     Icon { name: "book-bookmark", svg: include_str!("../icons/book-bookmark.svg"), categories: &["interface", "development", "gaming", "education"], style: "outline" },
     Icon { name: "book-check", svg: include_str!("../icons/book-check.svg"), categories: &["interface", "development", "gaming", "education"], style: "outline" },
+    Icon { name: "book-clone", svg: include_str!("../icons/book-clone.svg"), categories: &["files"], style: "outline" },
     Icon { name: "book-copy", svg: include_str!("../icons/book-copy.svg"), categories: &["interface", "development", "gaming", "education"], style: "outline" },
     Icon { name: "book-dashed", svg: include_str!("../icons/book-dashed.svg"), categories: &["development", "interface"], style: "outline" },
     Icon { name: "book-down", svg: include_str!("../icons/book-down.svg"), categories: &["development"], style: "outline" },
+    Icon { name: "book-download", svg: include_str!("../icons/book-download.svg"), categories: &["files"], style: "outline" },
     Icon { name: "book-exclamation-point", svg: include_str!("../icons/book-exclamation-point.svg"), categories: &["interface", "development", "gaming", "education"], style: "outline" },
     Icon { name: "book-headphones", svg: include_str!("../icons/book-headphones.svg"), categories: &["media", "interface"], style: "outline" },
     Icon { name: "book-heart", svg: include_str!("../icons/book-heart.svg"), categories: &["social", "interface", "gaming"], style: "outline" },
@@ -276,16 +382,55 @@ pub const ALL: &[Icon] = &[
     Icon { name: "book-type", svg: include_str!("../icons/book-type.svg"), categories: &["interface", "gaming"], style: "outline" },
     Icon { name: "book-up", svg: include_str!("../icons/book-up.svg"), categories: &["development"], style: "outline" },
     Icon { name: "book-up-2", svg: include_str!("../icons/book-up-2.svg"), categories: &["development"], style: "outline" },
+    Icon { name: "book-upload", svg: include_str!("../icons/book-upload.svg"), categories: &["files"], style: "outline" },
     Icon { name: "book-user", svg: include_str!("../icons/book-user.svg"), categories: &["users", "communication", "social"], style: "outline" },
     Icon { name: "book-x", svg: include_str!("../icons/book-x.svg"), categories: &["interface", "gaming"], style: "outline" },
     Icon { name: "bookmark", svg: include_str!("../icons/bookmark.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "bookmark-ai", svg: include_str!("../icons/bookmark-ai.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-bolt", svg: include_str!("../icons/bookmark-bolt.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-cancel", svg: include_str!("../icons/bookmark-cancel.svg"), categories: &["files"], style: "outline" },
     Icon { name: "bookmark-check", svg: include_str!("../icons/bookmark-check.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "bookmark-code", svg: include_str!("../icons/bookmark-code.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-cog", svg: include_str!("../icons/bookmark-cog.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-dollar", svg: include_str!("../icons/bookmark-dollar.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-down", svg: include_str!("../icons/bookmark-down.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-edit", svg: include_str!("../icons/bookmark-edit.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-exclamation", svg: include_str!("../icons/bookmark-exclamation.svg"), categories: &["files"], style: "outline" },
     Icon { name: "bookmark-filled", svg: include_str!("../icons/bookmark-filled.svg"), categories: &["users"], style: "filled" },
+    Icon { name: "bookmark-heart", svg: include_str!("../icons/bookmark-heart.svg"), categories: &["files"], style: "outline" },
     Icon { name: "bookmark-minus", svg: include_str!("../icons/bookmark-minus.svg"), categories: &["users"], style: "outline" },
     Icon { name: "bookmark-off", svg: include_str!("../icons/bookmark-off.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "bookmark-pause", svg: include_str!("../icons/bookmark-pause.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-pin", svg: include_str!("../icons/bookmark-pin.svg"), categories: &["files"], style: "outline" },
     Icon { name: "bookmark-plus", svg: include_str!("../icons/bookmark-plus.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "bookmark-question", svg: include_str!("../icons/bookmark-question.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-search", svg: include_str!("../icons/bookmark-search.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-share", svg: include_str!("../icons/bookmark-share.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-star", svg: include_str!("../icons/bookmark-star.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "bookmark-up", svg: include_str!("../icons/bookmark-up.svg"), categories: &["files"], style: "outline" },
     Icon { name: "bookmark-x", svg: include_str!("../icons/bookmark-x.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "bookmarks", svg: include_str!("../icons/bookmarks.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "books", svg: include_str!("../icons/books.svg"), categories: &["files"], style: "outline" },
+    Icon { name: "boom", svg: include_str!("../icons/boom.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "boom-box", svg: include_str!("../icons/boom-box.svg"), categories: &["devices", "media"], style: "outline" },
+    Icon { name: "border-all", svg: include_str!("../icons/border-all.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-bottom", svg: include_str!("../icons/border-bottom.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-bottom-plus", svg: include_str!("../icons/border-bottom-plus.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-corner-ios", svg: include_str!("../icons/border-corner-ios.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "border-corner-pill", svg: include_str!("../icons/border-corner-pill.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-corner-rounded", svg: include_str!("../icons/border-corner-rounded.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-corner-square", svg: include_str!("../icons/border-corner-square.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-corners", svg: include_str!("../icons/border-corners.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-horizontal", svg: include_str!("../icons/border-horizontal.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-inner", svg: include_str!("../icons/border-inner.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-left", svg: include_str!("../icons/border-left.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-left-plus", svg: include_str!("../icons/border-left-plus.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-none", svg: include_str!("../icons/border-none.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-outer", svg: include_str!("../icons/border-outer.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-radius", svg: include_str!("../icons/border-radius.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-right", svg: include_str!("../icons/border-right.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-right-plus", svg: include_str!("../icons/border-right-plus.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "border-sides", svg: include_str!("../icons/border-sides.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "bot", svg: include_str!("../icons/bot.svg"), categories: &["development", "social", "ai"], style: "outline" },
     Icon { name: "bot-check", svg: include_str!("../icons/bot-check.svg"), categories: &["development", "social", "ai"], style: "outline" },
     Icon { name: "bot-id", svg: include_str!("../icons/bot-id.svg"), categories: &["ai"], style: "outline" },
@@ -325,13 +470,31 @@ pub const ALL: &[Icon] = &[
     Icon { name: "briefcase-conveyor-belt", svg: include_str!("../icons/briefcase-conveyor-belt.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "briefcase-medical", svg: include_str!("../icons/briefcase-medical.svg"), categories: &["science"], style: "outline" },
     Icon { name: "briefcase-plus", svg: include_str!("../icons/briefcase-plus.svg"), categories: &["transportation", "files", "users"], style: "outline" },
+    Icon { name: "brightness", svg: include_str!("../icons/brightness.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "brightness-auto", svg: include_str!("../icons/brightness-auto.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "brightness-down", svg: include_str!("../icons/brightness-down.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "brightness-half", svg: include_str!("../icons/brightness-half.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "brightness-up", svg: include_str!("../icons/brightness-up.svg"), categories: &["media"], style: "outline" },
     Icon { name: "bring-to-front", svg: include_str!("../icons/bring-to-front.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "broadcast", svg: include_str!("../icons/broadcast.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "broccoli", svg: include_str!("../icons/broccoli.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "broom", svg: include_str!("../icons/broom.svg"), categories: &["system", "buildings", "gaming"], style: "outline" },
     Icon { name: "broom-sparkles", svg: include_str!("../icons/broom-sparkles.svg"), categories: &["system", "buildings", "gaming"], style: "outline" },
+    Icon { name: "browser", svg: include_str!("../icons/browser.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-check", svg: include_str!("../icons/browser-check.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-maximize", svg: include_str!("../icons/browser-maximize.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-minus", svg: include_str!("../icons/browser-minus.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-plus", svg: include_str!("../icons/browser-plus.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-share", svg: include_str!("../icons/browser-share.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "browser-x", svg: include_str!("../icons/browser-x.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "brush", svg: include_str!("../icons/brush.svg"), categories: &["interface", "system"], style: "outline" },
     Icon { name: "brush-cleaning", svg: include_str!("../icons/brush-cleaning.svg"), categories: &["buildings", "system", "interface"], style: "outline" },
+    Icon { name: "bubble", svg: include_str!("../icons/bubble.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "bubble-minus", svg: include_str!("../icons/bubble-minus.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "bubble-plus", svg: include_str!("../icons/bubble-plus.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "bubble-tea", svg: include_str!("../icons/bubble-tea.svg"), categories: &["nature"], style: "outline" },
+    Icon { name: "bubble-text", svg: include_str!("../icons/bubble-text.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "bubble-x", svg: include_str!("../icons/bubble-x.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "bubbles", svg: include_str!("../icons/bubbles.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "bug", svg: include_str!("../icons/bug.svg"), categories: &["development", "nature"], style: "outline" },
     Icon { name: "bug-off", svg: include_str!("../icons/bug-off.svg"), categories: &["development", "nature"], style: "outline" },
@@ -406,11 +569,38 @@ pub const ALL: &[Icon] = &[
     Icon { name: "calendar-x-2", svg: include_str!("../icons/calendar-x-2.svg"), categories: &["system"], style: "outline" },
     Icon { name: "calendars", svg: include_str!("../icons/calendars.svg"), categories: &["system"], style: "outline" },
     Icon { name: "camera", svg: include_str!("../icons/camera.svg"), categories: &["media", "devices", "communication"], style: "outline" },
+    Icon { name: "camera-ai", svg: include_str!("../icons/camera-ai.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-bitcoin", svg: include_str!("../icons/camera-bitcoin.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-bolt", svg: include_str!("../icons/camera-bolt.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-cancel", svg: include_str!("../icons/camera-cancel.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-check", svg: include_str!("../icons/camera-check.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-code", svg: include_str!("../icons/camera-code.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-cog", svg: include_str!("../icons/camera-cog.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-dollar", svg: include_str!("../icons/camera-dollar.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-down", svg: include_str!("../icons/camera-down.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-exclamation", svg: include_str!("../icons/camera-exclamation.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-flame", svg: include_str!("../icons/camera-flame.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-heart", svg: include_str!("../icons/camera-heart.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-key", svg: include_str!("../icons/camera-key.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-minus", svg: include_str!("../icons/camera-minus.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-moon", svg: include_str!("../icons/camera-moon.svg"), categories: &["media"], style: "outline" },
     Icon { name: "camera-off", svg: include_str!("../icons/camera-off.svg"), categories: &["media", "devices", "communication"], style: "outline" },
+    Icon { name: "camera-pause", svg: include_str!("../icons/camera-pause.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-pin", svg: include_str!("../icons/camera-pin.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-plus", svg: include_str!("../icons/camera-plus.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-question", svg: include_str!("../icons/camera-question.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-rotate", svg: include_str!("../icons/camera-rotate.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-search", svg: include_str!("../icons/camera-search.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-selfie", svg: include_str!("../icons/camera-selfie.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-share", svg: include_str!("../icons/camera-share.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-spark", svg: include_str!("../icons/camera-spark.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "camera-star", svg: include_str!("../icons/camera-star.svg"), categories: &["media"], style: "outline" },
     Icon { name: "camper", svg: include_str!("../icons/camper.svg"), categories: &["transportation"], style: "outline" },
+    Icon { name: "campfire", svg: include_str!("../icons/campfire.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "can", svg: include_str!("../icons/can.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "can-soda", svg: include_str!("../icons/can-soda.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "canary", svg: include_str!("../icons/canary.svg"), categories: &["development"], style: "outline" },
+    Icon { name: "cancel", svg: include_str!("../icons/cancel.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "candy", svg: include_str!("../icons/candy.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "candy-cane", svg: include_str!("../icons/candy-cane.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "candy-off", svg: include_str!("../icons/candy-off.svg"), categories: &["nature"], style: "outline" },
@@ -418,6 +608,8 @@ pub const ALL: &[Icon] = &[
     Icon { name: "cannabis", svg: include_str!("../icons/cannabis.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "cannabis-off", svg: include_str!("../icons/cannabis-off.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "cap", svg: include_str!("../icons/cap.svg"), categories: &["shopping", "gaming"], style: "outline" },
+    Icon { name: "capsule", svg: include_str!("../icons/capsule.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "capsule-horizontal", svg: include_str!("../icons/capsule-horizontal.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "captions", svg: include_str!("../icons/captions.svg"), categories: &["media", "users"], style: "outline" },
     Icon { name: "captions-off", svg: include_str!("../icons/captions-off.svg"), categories: &["media", "users"], style: "outline" },
     Icon { name: "car", svg: include_str!("../icons/car.svg"), categories: &["transportation"], style: "outline" },
@@ -436,6 +628,8 @@ pub const ALL: &[Icon] = &[
     Icon { name: "carambola", svg: include_str!("../icons/carambola.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "caravan", svg: include_str!("../icons/caravan.svg"), categories: &["transportation", "nature"], style: "outline" },
     Icon { name: "card-sim", svg: include_str!("../icons/card-sim.svg"), categories: &["networking", "communication", "devices"], style: "outline" },
+    Icon { name: "cardboards", svg: include_str!("../icons/cardboards.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "caret-left-right", svg: include_str!("../icons/caret-left-right.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "carets-from-axis-dashed-horizontal", svg: include_str!("../icons/carets-from-axis-dashed-horizontal.svg"), categories: &["arrows", "interface", "media"], style: "outline" },
     Icon { name: "carets-from-axis-dashed-vertical", svg: include_str!("../icons/carets-from-axis-dashed-vertical.svg"), categories: &["arrows", "interface", "media"], style: "outline" },
     Icon { name: "carets-from-axis-horizontal", svg: include_str!("../icons/carets-from-axis-horizontal.svg"), categories: &["arrows", "interface", "media"], style: "outline" },
@@ -454,9 +648,13 @@ pub const ALL: &[Icon] = &[
     Icon { name: "cast", svg: include_str!("../icons/cast.svg"), categories: &["devices", "networking"], style: "outline" },
     Icon { name: "castle", svg: include_str!("../icons/castle.svg"), categories: &["buildings", "gaming", "arrows"], style: "outline" },
     Icon { name: "cat", svg: include_str!("../icons/cat.svg"), categories: &["nature"], style: "outline" },
+    Icon { name: "category", svg: include_str!("../icons/category.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "category-minus", svg: include_str!("../icons/category-minus.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "category-plus", svg: include_str!("../icons/category-plus.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "cctv", svg: include_str!("../icons/cctv.svg"), categories: &["security", "devices", "media"], style: "outline" },
     Icon { name: "cctv-off", svg: include_str!("../icons/cctv-off.svg"), categories: &["security", "devices", "media"], style: "outline" },
     Icon { name: "certificate", svg: include_str!("../icons/certificate.svg"), categories: &["security", "files"], style: "outline" },
+    Icon { name: "chalkboard", svg: include_str!("../icons/chalkboard.svg"), categories: &["files"], style: "outline" },
     Icon { name: "chalkboard-teacher", svg: include_str!("../icons/chalkboard-teacher.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "charging-pile", svg: include_str!("../icons/charging-pile.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "chart-arcs", svg: include_str!("../icons/chart-arcs.svg"), categories: &["finance"], style: "outline" },
@@ -557,6 +755,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "circle-arrow-up", svg: include_str!("../icons/circle-arrow-up.svg"), categories: &["arrows"], style: "outline" },
     Icon { name: "circle-arrow-up-left-exit", svg: include_str!("../icons/circle-arrow-up-left-exit.svg"), categories: &["arrows"], style: "outline" },
     Icon { name: "circle-arrow-up-right-exit", svg: include_str!("../icons/circle-arrow-up-right-exit.svg"), categories: &["arrows"], style: "outline" },
+    Icon { name: "circle-asterisk", svg: include_str!("../icons/circle-asterisk.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-bounce", svg: include_str!("../icons/circle-bounce.svg"), categories: &["science", "interface"], style: "outline" },
     Icon { name: "circle-check", svg: include_str!("../icons/circle-check.svg"), categories: &["notifications"], style: "outline" },
     Icon { name: "circle-check-big", svg: include_str!("../icons/circle-check-big.svg"), categories: &["notifications"], style: "outline" },
@@ -570,10 +769,15 @@ pub const ALL: &[Icon] = &[
     Icon { name: "circle-chevrons-up", svg: include_str!("../icons/circle-chevrons-up.svg"), categories: &["arrows"], style: "outline" },
     Icon { name: "circle-dashed", svg: include_str!("../icons/circle-dashed.svg"), categories: &["shapes", "development"], style: "outline" },
     Icon { name: "circle-dashed-check", svg: include_str!("../icons/circle-dashed-check.svg"), categories: &["shapes", "development", "notifications"], style: "outline" },
+    Icon { name: "circle-dashed-minus", svg: include_str!("../icons/circle-dashed-minus.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-dashed-percentage", svg: include_str!("../icons/circle-dashed-percentage.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-dashed-plus", svg: include_str!("../icons/circle-dashed-plus.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-dashed-x", svg: include_str!("../icons/circle-dashed-x.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-divide", svg: include_str!("../icons/circle-divide.svg"), categories: &["science"], style: "outline" },
     Icon { name: "circle-dollar-sign", svg: include_str!("../icons/circle-dollar-sign.svg"), categories: &["finance"], style: "outline" },
     Icon { name: "circle-dot", svg: include_str!("../icons/circle-dot.svg"), categories: &["shapes", "development"], style: "outline" },
     Icon { name: "circle-dot-dashed", svg: include_str!("../icons/circle-dot-dashed.svg"), categories: &["shapes", "development"], style: "outline" },
+    Icon { name: "circle-dotted", svg: include_str!("../icons/circle-dotted.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-ellipsis", svg: include_str!("../icons/circle-ellipsis.svg"), categories: &["interface", "development"], style: "outline" },
     Icon { name: "circle-equal", svg: include_str!("../icons/circle-equal.svg"), categories: &["science"], style: "outline" },
     Icon { name: "circle-euro", svg: include_str!("../icons/circle-euro.svg"), categories: &["finance"], style: "outline" },
@@ -584,6 +788,10 @@ pub const ALL: &[Icon] = &[
     Icon { name: "circle-fading-plus", svg: include_str!("../icons/circle-fading-plus.svg"), categories: &["communication", "social"], style: "outline" },
     Icon { name: "circle-filled", svg: include_str!("../icons/circle-filled.svg"), categories: &["shapes"], style: "filled" },
     Icon { name: "circle-gauge", svg: include_str!("../icons/circle-gauge.svg"), categories: &["transportation", "gaming", "science"], style: "outline" },
+    Icon { name: "circle-half", svg: include_str!("../icons/circle-half.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-half-vertical", svg: include_str!("../icons/circle-half-vertical.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-heart", svg: include_str!("../icons/circle-heart.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circle-key", svg: include_str!("../icons/circle-key.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-letter-a", svg: include_str!("../icons/circle-letter-a.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-letter-b", svg: include_str!("../icons/circle-letter-b.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-letter-c", svg: include_str!("../icons/circle-letter-c.svg"), categories: &["shapes", "interface"], style: "outline" },
@@ -615,22 +823,29 @@ pub const ALL: &[Icon] = &[
     Icon { name: "circle-off", svg: include_str!("../icons/circle-off.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-pause", svg: include_str!("../icons/circle-pause.svg"), categories: &["media"], style: "outline" },
     Icon { name: "circle-percent", svg: include_str!("../icons/circle-percent.svg"), categories: &["social", "finance", "shopping", "science"], style: "outline" },
+    Icon { name: "circle-percentage", svg: include_str!("../icons/circle-percentage.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-person-arms-spread", svg: include_str!("../icons/circle-person-arms-spread.svg"), categories: &["users"], style: "outline" },
     Icon { name: "circle-pile", svg: include_str!("../icons/circle-pile.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-play", svg: include_str!("../icons/circle-play.svg"), categories: &["media"], style: "outline" },
     Icon { name: "circle-plus", svg: include_str!("../icons/circle-plus.svg"), categories: &["science", "development"], style: "outline" },
+    Icon { name: "circle-plus-minus", svg: include_str!("../icons/circle-plus-minus.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-pound-sterling", svg: include_str!("../icons/circle-pound-sterling.svg"), categories: &["finance"], style: "outline" },
     Icon { name: "circle-power", svg: include_str!("../icons/circle-power.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "circle-question-mark", svg: include_str!("../icons/circle-question-mark.svg"), categories: &["users", "interface", "notifications"], style: "outline" },
+    Icon { name: "circle-rectangle", svg: include_str!("../icons/circle-rectangle.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-slash", svg: include_str!("../icons/circle-slash.svg"), categories: &["development", "science"], style: "outline" },
     Icon { name: "circle-slash-2", svg: include_str!("../icons/circle-slash-2.svg"), categories: &["development", "science", "shapes"], style: "outline" },
     Icon { name: "circle-small", svg: include_str!("../icons/circle-small.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-speed-lines", svg: include_str!("../icons/circle-speed-lines.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "circle-square", svg: include_str!("../icons/circle-square.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-star", svg: include_str!("../icons/circle-star.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "circle-stop", svg: include_str!("../icons/circle-stop.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "circle-triangle", svg: include_str!("../icons/circle-triangle.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circle-user", svg: include_str!("../icons/circle-user.svg"), categories: &["users"], style: "outline" },
     Icon { name: "circle-user-round", svg: include_str!("../icons/circle-user-round.svg"), categories: &["users"], style: "outline" },
     Icon { name: "circle-x", svg: include_str!("../icons/circle-x.svg"), categories: &["science", "notifications"], style: "outline" },
+    Icon { name: "circles", svg: include_str!("../icons/circles.svg"), categories: &["shapes"], style: "outline" },
+    Icon { name: "circles-relation", svg: include_str!("../icons/circles-relation.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "circuit-ammeter", svg: include_str!("../icons/circuit-ammeter.svg"), categories: &["science"], style: "outline" },
     Icon { name: "circuit-battery", svg: include_str!("../icons/circuit-battery.svg"), categories: &["science"], style: "outline" },
     Icon { name: "circuit-board", svg: include_str!("../icons/circuit-board.svg"), categories: &["science", "development", "devices"], style: "outline" },
@@ -724,6 +939,9 @@ pub const ALL: &[Icon] = &[
     Icon { name: "coffee", svg: include_str!("../icons/coffee.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "cog", svg: include_str!("../icons/cog.svg"), categories: &["system", "users"], style: "outline" },
     Icon { name: "coins", svg: include_str!("../icons/coins.svg"), categories: &["gaming", "finance"], style: "outline" },
+    Icon { name: "column-insert-left", svg: include_str!("../icons/column-insert-left.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "column-insert-right", svg: include_str!("../icons/column-insert-right.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "column-remove", svg: include_str!("../icons/column-remove.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "columns-2", svg: include_str!("../icons/columns-2.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "columns-2-plus-left", svg: include_str!("../icons/columns-2-plus-left.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "columns-2-plus-right", svg: include_str!("../icons/columns-2-plus-right.svg"), categories: &["interface"], style: "outline" },
@@ -787,20 +1005,60 @@ pub const ALL: &[Icon] = &[
     Icon { name: "cupcake", svg: include_str!("../icons/cupcake.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "curling", svg: include_str!("../icons/curling.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "currency", svg: include_str!("../icons/currency.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-afghani", svg: include_str!("../icons/currency-afghani.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-bahraini", svg: include_str!("../icons/currency-bahraini.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-baht", svg: include_str!("../icons/currency-baht.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-bitcoin", svg: include_str!("../icons/currency-bitcoin.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-cent", svg: include_str!("../icons/currency-cent.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dinar", svg: include_str!("../icons/currency-dinar.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dirham", svg: include_str!("../icons/currency-dirham.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dogecoin", svg: include_str!("../icons/currency-dogecoin.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar", svg: include_str!("../icons/currency-dollar.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-australian", svg: include_str!("../icons/currency-dollar-australian.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-brunei", svg: include_str!("../icons/currency-dollar-brunei.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-canadian", svg: include_str!("../icons/currency-dollar-canadian.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-guyanese", svg: include_str!("../icons/currency-dollar-guyanese.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-singapore", svg: include_str!("../icons/currency-dollar-singapore.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dollar-zimbabwean", svg: include_str!("../icons/currency-dollar-zimbabwean.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dong", svg: include_str!("../icons/currency-dong.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-dram", svg: include_str!("../icons/currency-dram.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-ethereum", svg: include_str!("../icons/currency-ethereum.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-euro", svg: include_str!("../icons/currency-euro.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-florin", svg: include_str!("../icons/currency-florin.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-forint", svg: include_str!("../icons/currency-forint.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-frank", svg: include_str!("../icons/currency-frank.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-guarani", svg: include_str!("../icons/currency-guarani.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-hryvnia", svg: include_str!("../icons/currency-hryvnia.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "currency-husd", svg: include_str!("../icons/currency-husd.svg"), categories: &["finance"], style: "outline" },
+    Icon { name: "current-location", svg: include_str!("../icons/current-location.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "cylinder", svg: include_str!("../icons/cylinder.svg"), categories: &["shapes", "interface", "science"], style: "outline" },
     Icon { name: "dam", svg: include_str!("../icons/dam.svg"), categories: &["buildings", "nature", "arrows"], style: "outline" },
     Icon { name: "database", svg: include_str!("../icons/database.svg"), categories: &["databases", "devices", "development"], style: "outline" },
     Icon { name: "database-arrow-down", svg: include_str!("../icons/database-arrow-down.svg"), categories: &["databases", "devices", "development"], style: "outline" },
     Icon { name: "database-arrow-up", svg: include_str!("../icons/database-arrow-up.svg"), categories: &["databases", "devices", "development"], style: "outline" },
     Icon { name: "database-backup", svg: include_str!("../icons/database-backup.svg"), categories: &["databases", "devices", "development"], style: "outline" },
+    Icon { name: "database-bolt", svg: include_str!("../icons/database-bolt.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-cancel", svg: include_str!("../icons/database-cancel.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-check", svg: include_str!("../icons/database-check.svg"), categories: &["databases", "devices", "development"], style: "outline" },
+    Icon { name: "database-code", svg: include_str!("../icons/database-code.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-cog", svg: include_str!("../icons/database-cog.svg"), categories: &["databases", "development"], style: "outline" },
+    Icon { name: "database-dollar", svg: include_str!("../icons/database-dollar.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-down", svg: include_str!("../icons/database-down.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-edit", svg: include_str!("../icons/database-edit.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-exclamation", svg: include_str!("../icons/database-exclamation.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-export", svg: include_str!("../icons/database-export.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-heart", svg: include_str!("../icons/database-heart.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-import", svg: include_str!("../icons/database-import.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-leak", svg: include_str!("../icons/database-leak.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-minus", svg: include_str!("../icons/database-minus.svg"), categories: &["databases", "devices", "development"], style: "outline" },
+    Icon { name: "database-pause", svg: include_str!("../icons/database-pause.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-pin", svg: include_str!("../icons/database-pin.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-plus", svg: include_str!("../icons/database-plus.svg"), categories: &["databases", "devices", "development"], style: "outline" },
+    Icon { name: "database-question", svg: include_str!("../icons/database-question.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-search", svg: include_str!("../icons/database-search.svg"), categories: &["databases", "devices", "development"], style: "outline" },
+    Icon { name: "database-share", svg: include_str!("../icons/database-share.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-star", svg: include_str!("../icons/database-star.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "database-up", svg: include_str!("../icons/database-up.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "database-x", svg: include_str!("../icons/database-x.svg"), categories: &["databases", "devices", "development"], style: "outline" },
     Icon { name: "database-zap", svg: include_str!("../icons/database-zap.svg"), categories: &["databases", "devices", "development"], style: "outline" },
     Icon { name: "deaf", svg: include_str!("../icons/deaf.svg"), categories: &["science"], style: "outline" },
@@ -813,6 +1071,9 @@ pub const ALL: &[Icon] = &[
     Icon { name: "dental-broken", svg: include_str!("../icons/dental-broken.svg"), categories: &["science"], style: "outline" },
     Icon { name: "desk", svg: include_str!("../icons/desk.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "dessert", svg: include_str!("../icons/dessert.svg"), categories: &["nature"], style: "outline" },
+    Icon { name: "device-airpods", svg: include_str!("../icons/device-airpods.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "device-airpods-case", svg: include_str!("../icons/device-airpods-case.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "device-airtag", svg: include_str!("../icons/device-airtag.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "diagram-flow-horizontal", svg: include_str!("../icons/diagram-flow-horizontal.svg"), categories: &["interface", "finance"], style: "outline" },
     Icon { name: "diagram-flow-vertical", svg: include_str!("../icons/diagram-flow-vertical.svg"), categories: &["interface", "finance", "development"], style: "outline" },
     Icon { name: "diagram-sankey", svg: include_str!("../icons/diagram-sankey.svg"), categories: &["finance", "science"], style: "outline" },
@@ -830,6 +1091,11 @@ pub const ALL: &[Icon] = &[
     Icon { name: "dice-6", svg: include_str!("../icons/dice-6.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "dices", svg: include_str!("../icons/dices.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "diff", svg: include_str!("../icons/diff.svg"), categories: &["development", "files"], style: "outline" },
+    Icon { name: "direction", svg: include_str!("../icons/direction.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "direction-arrows", svg: include_str!("../icons/direction-arrows.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "direction-horizontal", svg: include_str!("../icons/direction-horizontal.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "direction-sign", svg: include_str!("../icons/direction-sign.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "directions", svg: include_str!("../icons/directions.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "disabled", svg: include_str!("../icons/disabled.svg"), categories: &["science"], style: "outline" },
     Icon { name: "disc", svg: include_str!("../icons/disc.svg"), categories: &["devices", "media"], style: "outline" },
     Icon { name: "disc-2", svg: include_str!("../icons/disc-2.svg"), categories: &["devices", "media"], style: "outline" },
@@ -890,6 +1156,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "ellipse", svg: include_str!("../icons/ellipse.svg"), categories: &["shapes"], style: "outline" },
     Icon { name: "ellipsis", svg: include_str!("../icons/ellipsis.svg"), categories: &["interface", "development"], style: "outline" },
     Icon { name: "ellipsis-vertical", svg: include_str!("../icons/ellipsis-vertical.svg"), categories: &["interface"], style: "outline" },
+    Icon { name: "email-stamp", svg: include_str!("../icons/email-stamp.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "emergency-bed", svg: include_str!("../icons/emergency-bed.svg"), categories: &["science"], style: "outline" },
     Icon { name: "emirati-dirham", svg: include_str!("../icons/emirati-dirham.svg"), categories: &["finance"], style: "outline" },
     Icon { name: "empathize", svg: include_str!("../icons/empathize.svg"), categories: &["science"], style: "outline" },
@@ -900,12 +1167,16 @@ pub const ALL: &[Icon] = &[
     Icon { name: "equal-double", svg: include_str!("../icons/equal-double.svg"), categories: &["science"], style: "outline" },
     Icon { name: "equal-not", svg: include_str!("../icons/equal-not.svg"), categories: &["science", "development"], style: "outline" },
     Icon { name: "eraser", svg: include_str!("../icons/eraser.svg"), categories: &["actions", "interface", "education"], style: "outline" },
+    Icon { name: "escalator", svg: include_str!("../icons/escalator.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "escalator-down", svg: include_str!("../icons/escalator-down.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "escalator-up", svg: include_str!("../icons/escalator-up.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "ethernet-port", svg: include_str!("../icons/ethernet-port.svg"), categories: &["devices", "networking"], style: "outline" },
     Icon { name: "euro", svg: include_str!("../icons/euro.svg"), categories: &["finance"], style: "outline" },
     Icon { name: "ev-charger", svg: include_str!("../icons/ev-charger.svg"), categories: &["transportation", "arrows"], style: "outline" },
     Icon { name: "exclamation-mark", svg: include_str!("../icons/exclamation-mark.svg"), categories: &["shapes", "interface", "notifications"], style: "outline" },
     Icon { name: "exercise-ball", svg: include_str!("../icons/exercise-ball.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "expand", svg: include_str!("../icons/expand.svg"), categories: &["arrows", "interface"], style: "outline" },
+    Icon { name: "exposure", svg: include_str!("../icons/exposure.svg"), categories: &["media"], style: "outline" },
     Icon { name: "external-link", svg: include_str!("../icons/external-link.svg"), categories: &["arrows", "interface", "social"], style: "outline" },
     Icon { name: "eye", svg: include_str!("../icons/eye.svg"), categories: &["users", "media", "interface", "security"], style: "outline" },
     Icon { name: "eye-closed", svg: include_str!("../icons/eye-closed.svg"), categories: &["users", "media", "interface", "security"], style: "outline" },
@@ -992,6 +1263,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "film", svg: include_str!("../icons/film.svg"), categories: &["media"], style: "outline" },
     Icon { name: "fingerprint-pattern", svg: include_str!("../icons/fingerprint-pattern.svg"), categories: &["users", "security"], style: "outline" },
     Icon { name: "fire-extinguisher", svg: include_str!("../icons/fire-extinguisher.svg"), categories: &["buildings", "system"], style: "outline" },
+    Icon { name: "fire-hydrant", svg: include_str!("../icons/fire-hydrant.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "firetruck", svg: include_str!("../icons/firetruck.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "firewall-check", svg: include_str!("../icons/firewall-check.svg"), categories: &["development"], style: "outline" },
     Icon { name: "firewall-flame", svg: include_str!("../icons/firewall-flame.svg"), categories: &["development"], style: "outline" },
@@ -1004,6 +1276,16 @@ pub const ALL: &[Icon] = &[
     Icon { name: "fishing-hook", svg: include_str!("../icons/fishing-hook.svg"), categories: &["gaming", "transportation"], style: "outline" },
     Icon { name: "fishing-rod", svg: include_str!("../icons/fishing-rod.svg"), categories: &["gaming", "transportation"], style: "outline" },
     Icon { name: "flag", svg: include_str!("../icons/flag.svg"), categories: &["users", "social"], style: "outline" },
+    Icon { name: "flag-bolt", svg: include_str!("../icons/flag-bolt.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-cancel", svg: include_str!("../icons/flag-cancel.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-check", svg: include_str!("../icons/flag-check.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-code", svg: include_str!("../icons/flag-code.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-cog", svg: include_str!("../icons/flag-cog.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-dollar", svg: include_str!("../icons/flag-dollar.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-down", svg: include_str!("../icons/flag-down.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-exclamation", svg: include_str!("../icons/flag-exclamation.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-flame", svg: include_str!("../icons/flag-flame.svg"), categories: &["buildings"], style: "outline" },
+    Icon { name: "flag-heart", svg: include_str!("../icons/flag-heart.svg"), categories: &["buildings"], style: "outline" },
     Icon { name: "flag-off", svg: include_str!("../icons/flag-off.svg"), categories: &["users", "social"], style: "outline" },
     Icon { name: "flag-triangle-left", svg: include_str!("../icons/flag-triangle-left.svg"), categories: &["development", "arrows"], style: "outline" },
     Icon { name: "flag-triangle-right", svg: include_str!("../icons/flag-triangle-right.svg"), categories: &["development", "arrows"], style: "outline" },
@@ -1019,6 +1301,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "flower", svg: include_str!("../icons/flower.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "flower-2", svg: include_str!("../icons/flower-2.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "focus", svg: include_str!("../icons/focus.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "focus-auto", svg: include_str!("../icons/focus-auto.svg"), categories: &["media"], style: "outline" },
     Icon { name: "folder", svg: include_str!("../icons/folder.svg"), categories: &["files"], style: "outline" },
     Icon { name: "folder-archive", svg: include_str!("../icons/folder-archive.svg"), categories: &["files"], style: "outline" },
     Icon { name: "folder-bookmark", svg: include_str!("../icons/folder-bookmark.svg"), categories: &["files"], style: "outline" },
@@ -1189,6 +1472,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "haze-moon", svg: include_str!("../icons/haze-moon.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "hd", svg: include_str!("../icons/hd.svg"), categories: &["devices", "media"], style: "outline" },
     Icon { name: "hdmi-port", svg: include_str!("../icons/hdmi-port.svg"), categories: &["devices", "media", "networking"], style: "outline" },
+    Icon { name: "hdr", svg: include_str!("../icons/hdr.svg"), categories: &["media"], style: "outline" },
     Icon { name: "heading-1", svg: include_str!("../icons/heading-1.svg"), categories: &["shapes", "interface"], style: "outline" },
     Icon { name: "heading-2", svg: include_str!("../icons/heading-2.svg"), categories: &["shapes", "interface"], style: "outline" },
     Icon { name: "heading-3", svg: include_str!("../icons/heading-3.svg"), categories: &["shapes", "interface"], style: "outline" },
@@ -1258,6 +1542,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "image", svg: include_str!("../icons/image.svg"), categories: &["media", "interface", "files"], style: "outline" },
     Icon { name: "image-down", svg: include_str!("../icons/image-down.svg"), categories: &["media", "interface", "files"], style: "outline" },
     Icon { name: "image-generation", svg: include_str!("../icons/image-generation.svg"), categories: &["ai"], style: "outline" },
+    Icon { name: "image-in-picture", svg: include_str!("../icons/image-in-picture.svg"), categories: &["media"], style: "outline" },
     Icon { name: "image-minus", svg: include_str!("../icons/image-minus.svg"), categories: &["media", "files"], style: "outline" },
     Icon { name: "image-off", svg: include_str!("../icons/image-off.svg"), categories: &["media", "files"], style: "outline" },
     Icon { name: "image-play", svg: include_str!("../icons/image-play.svg"), categories: &["media", "interface", "files"], style: "outline" },
@@ -1407,6 +1692,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "list-video", svg: include_str!("../icons/list-video.svg"), categories: &["media"], style: "outline" },
     Icon { name: "list-x", svg: include_str!("../icons/list-x.svg"), categories: &["interface", "media"], style: "outline" },
     Icon { name: "list-x-corner", svg: include_str!("../icons/list-x-corner.svg"), categories: &["interface", "media"], style: "outline" },
+    Icon { name: "live-photo", svg: include_str!("../icons/live-photo.svg"), categories: &["media"], style: "outline" },
     Icon { name: "load-balancer", svg: include_str!("../icons/load-balancer.svg"), categories: &["networking"], style: "outline" },
     Icon { name: "loader", svg: include_str!("../icons/loader.svg"), categories: &["actions"], style: "outline" },
     Icon { name: "loader-circle", svg: include_str!("../icons/loader-circle.svg"), categories: &["actions"], style: "outline" },
@@ -1424,17 +1710,36 @@ pub const ALL: &[Icon] = &[
     Icon { name: "lollipop", svg: include_str!("../icons/lollipop.svg"), categories: &["nature"], style: "outline" },
     Icon { name: "luggage", svg: include_str!("../icons/luggage.svg"), categories: &["transportation"], style: "outline" },
     Icon { name: "lungs", svg: include_str!("../icons/lungs.svg"), categories: &["science"], style: "outline" },
+    Icon { name: "macro", svg: include_str!("../icons/macro.svg"), categories: &["media"], style: "outline" },
     Icon { name: "magnet", svg: include_str!("../icons/magnet.svg"), categories: &["interface", "science"], style: "outline" },
     Icon { name: "mail", svg: include_str!("../icons/mail.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-ai", svg: include_str!("../icons/mail-ai.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-badge", svg: include_str!("../icons/mail-badge.svg"), categories: &["communication", "security"], style: "outline" },
+    Icon { name: "mail-bitcoin", svg: include_str!("../icons/mail-bitcoin.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-bolt", svg: include_str!("../icons/mail-bolt.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-cancel", svg: include_str!("../icons/mail-cancel.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-check", svg: include_str!("../icons/mail-check.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-clock", svg: include_str!("../icons/mail-clock.svg"), categories: &["communication", "system", "notifications"], style: "outline" },
+    Icon { name: "mail-code", svg: include_str!("../icons/mail-code.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-cog", svg: include_str!("../icons/mail-cog.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-dollar", svg: include_str!("../icons/mail-dollar.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-dot", svg: include_str!("../icons/mail-dot.svg"), categories: &["communication", "notifications"], style: "outline" },
+    Icon { name: "mail-down", svg: include_str!("../icons/mail-down.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-exclamation", svg: include_str!("../icons/mail-exclamation.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-exclamation-point", svg: include_str!("../icons/mail-exclamation-point.svg"), categories: &["communication", "notifications"], style: "outline" },
+    Icon { name: "mail-fast", svg: include_str!("../icons/mail-fast.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-flame", svg: include_str!("../icons/mail-flame.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-forward", svg: include_str!("../icons/mail-forward.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-heart", svg: include_str!("../icons/mail-heart.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-key", svg: include_str!("../icons/mail-key.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-minus", svg: include_str!("../icons/mail-minus.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-open", svg: include_str!("../icons/mail-open.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-opened", svg: include_str!("../icons/mail-opened.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-pause", svg: include_str!("../icons/mail-pause.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-pen", svg: include_str!("../icons/mail-pen.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-pin", svg: include_str!("../icons/mail-pin.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-plus", svg: include_str!("../icons/mail-plus.svg"), categories: &["communication"], style: "outline" },
+    Icon { name: "mail-question", svg: include_str!("../icons/mail-question.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-question-mark", svg: include_str!("../icons/mail-question-mark.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-search", svg: include_str!("../icons/mail-search.svg"), categories: &["communication"], style: "outline" },
     Icon { name: "mail-x", svg: include_str!("../icons/mail-x.svg"), categories: &["communication"], style: "outline" },
@@ -1568,6 +1873,31 @@ pub const ALL: &[Icon] = &[
     Icon { name: "monitor-stop", svg: include_str!("../icons/monitor-stop.svg"), categories: &["devices", "media"], style: "outline" },
     Icon { name: "monitor-up", svg: include_str!("../icons/monitor-up.svg"), categories: &["devices"], style: "outline" },
     Icon { name: "monitor-x", svg: include_str!("../icons/monitor-x.svg"), categories: &["devices"], style: "outline" },
+    Icon { name: "mood-angry", svg: include_str!("../icons/mood-angry.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-annoyed", svg: include_str!("../icons/mood-annoyed.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-bitcoin", svg: include_str!("../icons/mood-bitcoin.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-boy", svg: include_str!("../icons/mood-boy.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-check", svg: include_str!("../icons/mood-check.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-cog", svg: include_str!("../icons/mood-cog.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-confused", svg: include_str!("../icons/mood-confused.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-crazy-happy", svg: include_str!("../icons/mood-crazy-happy.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-cry", svg: include_str!("../icons/mood-cry.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-dollar", svg: include_str!("../icons/mood-dollar.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-edit", svg: include_str!("../icons/mood-edit.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-empty", svg: include_str!("../icons/mood-empty.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-happy", svg: include_str!("../icons/mood-happy.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-heart", svg: include_str!("../icons/mood-heart.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-kid", svg: include_str!("../icons/mood-kid.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-look-down", svg: include_str!("../icons/mood-look-down.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-look-left", svg: include_str!("../icons/mood-look-left.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-look-right", svg: include_str!("../icons/mood-look-right.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-look-up", svg: include_str!("../icons/mood-look-up.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-minus", svg: include_str!("../icons/mood-minus.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-nerd", svg: include_str!("../icons/mood-nerd.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-nervous", svg: include_str!("../icons/mood-nervous.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-neutral", svg: include_str!("../icons/mood-neutral.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-pin", svg: include_str!("../icons/mood-pin.svg"), categories: &["users"], style: "outline" },
+    Icon { name: "mood-plus", svg: include_str!("../icons/mood-plus.svg"), categories: &["users"], style: "outline" },
     Icon { name: "moon", svg: include_str!("../icons/moon.svg"), categories: &["users", "nature"], style: "outline" },
     Icon { name: "moon-star", svg: include_str!("../icons/moon-star.svg"), categories: &["users", "nature"], style: "outline" },
     Icon { name: "moon-stars", svg: include_str!("../icons/moon-stars.svg"), categories: &["nature"], style: "outline" },
@@ -1682,6 +2012,8 @@ pub const ALL: &[Icon] = &[
     Icon { name: "panels-left-bottom", svg: include_str!("../icons/panels-left-bottom.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "panels-right-bottom", svg: include_str!("../icons/panels-right-bottom.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "panels-top-left", svg: include_str!("../icons/panels-top-left.svg"), categories: &["interface", "development"], style: "outline" },
+    Icon { name: "panorama-horizontal", svg: include_str!("../icons/panorama-horizontal.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "panorama-vertical", svg: include_str!("../icons/panorama-vertical.svg"), categories: &["media"], style: "outline" },
     Icon { name: "paper-bag", svg: include_str!("../icons/paper-bag.svg"), categories: &["nature", "shopping"], style: "outline" },
     Icon { name: "paperclip", svg: include_str!("../icons/paperclip.svg"), categories: &["files", "communication"], style: "outline" },
     Icon { name: "parachute", svg: include_str!("../icons/parachute.svg"), categories: &["transportation"], style: "outline" },
@@ -1720,6 +2052,13 @@ pub const ALL: &[Icon] = &[
     Icon { name: "phone-missed", svg: include_str!("../icons/phone-missed.svg"), categories: &["networking", "devices", "communication"], style: "outline" },
     Icon { name: "phone-off", svg: include_str!("../icons/phone-off.svg"), categories: &["networking", "devices", "communication"], style: "outline" },
     Icon { name: "phone-outgoing", svg: include_str!("../icons/phone-outgoing.svg"), categories: &["networking", "devices", "communication"], style: "outline" },
+    Icon { name: "photo-bitcoin", svg: include_str!("../icons/photo-bitcoin.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-circle", svg: include_str!("../icons/photo-circle.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-hexagon", svg: include_str!("../icons/photo-hexagon.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-pentagon", svg: include_str!("../icons/photo-pentagon.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-sensor", svg: include_str!("../icons/photo-sensor.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-square-rounded", svg: include_str!("../icons/photo-square-rounded.svg"), categories: &["media"], style: "outline" },
+    Icon { name: "photo-video", svg: include_str!("../icons/photo-video.svg"), categories: &["media"], style: "outline" },
     Icon { name: "physiotherapist", svg: include_str!("../icons/physiotherapist.svg"), categories: &["science"], style: "outline" },
     Icon { name: "pi", svg: include_str!("../icons/pi.svg"), categories: &["shapes", "development", "science"], style: "outline" },
     Icon { name: "piano", svg: include_str!("../icons/piano.svg"), categories: &["media", "devices"], style: "outline" },
@@ -1770,6 +2109,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "podium", svg: include_str!("../icons/podium.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "pointer", svg: include_str!("../icons/pointer.svg"), categories: &["actions"], style: "outline" },
     Icon { name: "pointer-off", svg: include_str!("../icons/pointer-off.svg"), categories: &["actions"], style: "outline" },
+    Icon { name: "polaroid", svg: include_str!("../icons/polaroid.svg"), categories: &["media"], style: "outline" },
     Icon { name: "pool", svg: include_str!("../icons/pool.svg"), categories: &["gaming"], style: "outline" },
     Icon { name: "popcorn", svg: include_str!("../icons/popcorn.svg"), categories: &["nature", "media"], style: "outline" },
     Icon { name: "popsicle", svg: include_str!("../icons/popsicle.svg"), categories: &["nature"], style: "outline" },
@@ -1869,6 +2209,9 @@ pub const ALL: &[Icon] = &[
     Icon { name: "route-arrow-right", svg: include_str!("../icons/route-arrow-right.svg"), categories: &["arrows", "transportation"], style: "outline" },
     Icon { name: "route-off", svg: include_str!("../icons/route-off.svg"), categories: &["arrows", "transportation"], style: "outline" },
     Icon { name: "router", svg: include_str!("../icons/router.svg"), categories: &["devices", "networking", "buildings"], style: "outline" },
+    Icon { name: "row-insert-bottom", svg: include_str!("../icons/row-insert-bottom.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "row-insert-top", svg: include_str!("../icons/row-insert-top.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "row-remove", svg: include_str!("../icons/row-remove.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "rows-2", svg: include_str!("../icons/rows-2.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "rows-2-plus-bottom", svg: include_str!("../icons/rows-2-plus-bottom.svg"), categories: &["interface"], style: "outline" },
     Icon { name: "rows-2-plus-top", svg: include_str!("../icons/rows-2-plus-top.svg"), categories: &["interface"], style: "outline" },
@@ -1922,6 +2265,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "scratch-blocks", svg: include_str!("../icons/scratch-blocks.svg"), categories: &["development", "education"], style: "outline" },
     Icon { name: "screen-share", svg: include_str!("../icons/screen-share.svg"), categories: &["networking", "devices", "communication"], style: "outline" },
     Icon { name: "screen-share-off", svg: include_str!("../icons/screen-share-off.svg"), categories: &["networking", "devices", "communication"], style: "outline" },
+    Icon { name: "screenshot", svg: include_str!("../icons/screenshot.svg"), categories: &["media"], style: "outline" },
     Icon { name: "screw", svg: include_str!("../icons/screw.svg"), categories: &["system"], style: "outline" },
     Icon { name: "screwdriver", svg: include_str!("../icons/screwdriver.svg"), categories: &["system"], style: "outline" },
     Icon { name: "scroll", svg: include_str!("../icons/scroll.svg"), categories: &["gaming", "development", "interface"], style: "outline" },
@@ -1955,6 +2299,7 @@ pub const ALL: &[Icon] = &[
     Icon { name: "serverless", svg: include_str!("../icons/serverless.svg"), categories: &["development"], style: "outline" },
     Icon { name: "settings", svg: include_str!("../icons/settings.svg"), categories: &["system", "users"], style: "outline" },
     Icon { name: "settings-2", svg: include_str!("../icons/settings-2.svg"), categories: &["system", "users"], style: "outline" },
+    Icon { name: "shadow", svg: include_str!("../icons/shadow.svg"), categories: &["media"], style: "outline" },
     Icon { name: "shapes", svg: include_str!("../icons/shapes.svg"), categories: &["shapes", "gaming"], style: "outline" },
     Icon { name: "share", svg: include_str!("../icons/share.svg"), categories: &["social"], style: "outline" },
     Icon { name: "share-2", svg: include_str!("../icons/share-2.svg"), categories: &["social"], style: "outline" },
@@ -2256,8 +2601,13 @@ pub const ALL: &[Icon] = &[
     Icon { name: "table", svg: include_str!("../icons/table.svg"), categories: &["interface", "files"], style: "outline" },
     Icon { name: "table-2", svg: include_str!("../icons/table-2.svg"), categories: &["interface", "files"], style: "outline" },
     Icon { name: "table-alias", svg: include_str!("../icons/table-alias.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "table-bolt", svg: include_str!("../icons/table-bolt.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "table-cancel", svg: include_str!("../icons/table-cancel.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "table-cells-merge", svg: include_str!("../icons/table-cells-merge.svg"), categories: &["interface", "files"], style: "outline" },
     Icon { name: "table-cells-split", svg: include_str!("../icons/table-cells-split.svg"), categories: &["interface", "files"], style: "outline" },
+    Icon { name: "table-check", svg: include_str!("../icons/table-check.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "table-code", svg: include_str!("../icons/table-code.svg"), categories: &["databases"], style: "outline" },
+    Icon { name: "table-cog", svg: include_str!("../icons/table-cog.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "table-column", svg: include_str!("../icons/table-column.svg"), categories: &["databases"], style: "outline" },
     Icon { name: "table-columns-split", svg: include_str!("../icons/table-columns-split.svg"), categories: &["interface", "files"], style: "outline" },
     Icon { name: "table-export", svg: include_str!("../icons/table-export.svg"), categories: &["databases"], style: "outline" },
@@ -2570,6 +2920,8 @@ pub const NAMES: &[&str] = &[
     "a-b",
     "a-large-small",
     "abacus",
+    "abc",
+    "access-point",
     "accessibility",
     "accessible",
     "acorn",
@@ -2577,22 +2929,74 @@ pub const NAMES: &[&str] = &[
     "activity",
     "activity-heartbeat",
     "ad",
+    "ad-circle",
+    "address-book",
+    "adjustments-alt",
+    "adjustments-bolt",
+    "adjustments-cancel",
+    "adjustments-check",
+    "adjustments-code",
+    "adjustments-cog",
+    "adjustments-dollar",
+    "adjustments-down",
+    "adjustments-exclamation",
+    "adjustments-flame",
+    "adjustments-heart",
+    "adjustments-horizontal",
+    "adjustments-key",
+    "adjustments-minus",
+    "adjustments-pause",
+    "adjustments-pin",
+    "adjustments-plus",
+    "adjustments-question",
+    "adjustments-search",
+    "adjustments-share",
+    "adjustments-spark",
+    "adjustments-star",
+    "adjustments-up",
+    "adjustments-x",
     "aerial-lift",
     "ai",
     "ai-agent",
     "ai-agents",
     "ai-gateway",
     "air-balloon",
+    "air-conditioning",
+    "air-conditioning-disabled",
+    "air-traffic-control",
     "air-vent",
     "airplay",
+    "airpods-l",
+    "airpods-r",
     "alarm-clock",
     "alarm-clock-check",
     "alarm-clock-minus",
     "alarm-clock-off",
     "alarm-clock-plus",
     "alarm-smoke",
+    "album",
     "alien",
+    "align-box-bottom-center",
+    "align-box-bottom-left",
+    "align-box-bottom-right",
+    "align-box-center-bottom",
+    "align-box-center-middle",
+    "align-box-center-stretch",
+    "align-box-center-top",
+    "align-box-left-bottom",
+    "align-box-left-middle",
+    "align-box-left-stretch",
+    "align-box-left-top",
+    "align-box-right-bottom",
+    "align-box-right-middle",
+    "align-box-right-stretch",
+    "align-box-right-top",
+    "align-box-top-center",
+    "align-box-top-left",
+    "align-box-top-right",
+    "align-center",
     "align-center-horizontal",
+    "align-center-justified",
     "align-center-vertical",
     "align-end-horizontal",
     "align-end-vertical",
@@ -2604,6 +3008,10 @@ pub const NAMES: &[&str] = &[
     "align-horizontal-justify-start",
     "align-horizontal-space-around",
     "align-horizontal-space-between",
+    "align-left",
+    "align-left-justified",
+    "align-right",
+    "align-right-justified",
     "align-start-horizontal",
     "align-start-vertical",
     "align-vertical-distribute-center",
@@ -2638,9 +3046,35 @@ pub const NAMES: &[&str] = &[
     "archive",
     "archive-arrow-down",
     "archive-arrow-up",
+    "archive-restore",
     "archive-x",
     "armchair",
     "armenian-dram",
+    "arrow-autofit-content",
+    "arrow-autofit-down",
+    "arrow-autofit-height",
+    "arrow-autofit-left",
+    "arrow-autofit-right",
+    "arrow-autofit-up",
+    "arrow-autofit-width",
+    "arrow-back",
+    "arrow-back-up",
+    "arrow-back-up-double",
+    "arrow-badge-down",
+    "arrow-badge-left",
+    "arrow-badge-right",
+    "arrow-badge-up",
+    "arrow-bar-both",
+    "arrow-bar-down",
+    "arrow-bar-left",
+    "arrow-bar-right",
+    "arrow-bar-to-down",
+    "arrow-bar-to-down-dashed",
+    "arrow-bar-to-left",
+    "arrow-bar-to-left-dashed",
+    "arrow-bar-to-right",
+    "arrow-bar-to-right-dashed",
+    "arrow-bar-to-up-dashed",
     "arrow-big-down",
     "arrow-big-down-dash",
     "arrow-big-left",
@@ -2692,6 +3126,9 @@ pub const NAMES: &[&str] = &[
     "arrows-to-axis-horizontal",
     "arrows-to-axis-vertical",
     "arrows-up-from-line",
+    "artboard",
+    "article",
+    "aspect-ratio",
     "assembly",
     "asset",
     "asterisk",
@@ -2712,6 +3149,7 @@ pub const NAMES: &[&str] = &[
     "baby",
     "baby-bottle",
     "baby-carriage",
+    "background",
     "backhoe",
     "backpack",
     "bacon",
@@ -2756,23 +3194,34 @@ pub const NAMES: &[&str] = &[
     "barbell",
     "barcode",
     "barrel",
+    "barrier-block",
     "baseline",
     "bat",
     "bath",
     "battery",
     "battery-automotive",
     "battery-charging",
+    "battery-eco",
+    "battery-exclamation",
     "battery-exclamation-point",
     "battery-full",
     "battery-low",
     "battery-medium",
     "battery-plus",
+    "battery-spark",
+    "battery-vertical",
+    "battery-vertical-charging",
+    "battery-vertical-eco",
+    "battery-vertical-exclamation",
+    "beach",
+    "beach-bag",
     "beaker",
     "bean",
     "bean-off",
     "bed",
     "bed-double",
     "bed-flat",
+    "bed-pin",
     "bed-single",
     "beef",
     "beef-off",
@@ -2801,7 +3250,9 @@ pub const NAMES: &[&str] = &[
     "bird",
     "birdhouse",
     "bitcoin",
+    "blade",
     "blend",
+    "blend-mode",
     "blender",
     "blind",
     "blinds",
@@ -2810,18 +3261,23 @@ pub const NAMES: &[&str] = &[
     "bluetooth-connected",
     "bluetooth-off",
     "bluetooth-searching",
+    "bluetooth-x",
+    "blur",
     "bolt",
     "bomb",
     "bone",
     "bone-fracture",
+    "bong",
     "book",
     "book-a",
     "book-audio",
     "book-bookmark",
     "book-check",
+    "book-clone",
     "book-copy",
     "book-dashed",
     "book-down",
+    "book-download",
     "book-exclamation-point",
     "book-headphones",
     "book-heart",
@@ -2838,16 +3294,55 @@ pub const NAMES: &[&str] = &[
     "book-type",
     "book-up",
     "book-up-2",
+    "book-upload",
     "book-user",
     "book-x",
     "bookmark",
+    "bookmark-ai",
+    "bookmark-bolt",
+    "bookmark-cancel",
     "bookmark-check",
+    "bookmark-code",
+    "bookmark-cog",
+    "bookmark-dollar",
+    "bookmark-down",
+    "bookmark-edit",
+    "bookmark-exclamation",
     "bookmark-filled",
+    "bookmark-heart",
     "bookmark-minus",
     "bookmark-off",
+    "bookmark-pause",
+    "bookmark-pin",
     "bookmark-plus",
+    "bookmark-question",
+    "bookmark-search",
+    "bookmark-share",
+    "bookmark-star",
+    "bookmark-up",
     "bookmark-x",
+    "bookmarks",
+    "books",
+    "boom",
     "boom-box",
+    "border-all",
+    "border-bottom",
+    "border-bottom-plus",
+    "border-corner-ios",
+    "border-corner-pill",
+    "border-corner-rounded",
+    "border-corner-square",
+    "border-corners",
+    "border-horizontal",
+    "border-inner",
+    "border-left",
+    "border-left-plus",
+    "border-none",
+    "border-outer",
+    "border-radius",
+    "border-right",
+    "border-right-plus",
+    "border-sides",
     "bot",
     "bot-check",
     "bot-id",
@@ -2887,13 +3382,31 @@ pub const NAMES: &[&str] = &[
     "briefcase-conveyor-belt",
     "briefcase-medical",
     "briefcase-plus",
+    "brightness",
+    "brightness-auto",
+    "brightness-down",
+    "brightness-half",
+    "brightness-up",
     "bring-to-front",
+    "broadcast",
     "broccoli",
     "broom",
     "broom-sparkles",
+    "browser",
+    "browser-check",
+    "browser-maximize",
+    "browser-minus",
+    "browser-plus",
+    "browser-share",
+    "browser-x",
     "brush",
     "brush-cleaning",
+    "bubble",
+    "bubble-minus",
+    "bubble-plus",
     "bubble-tea",
+    "bubble-text",
+    "bubble-x",
     "bubbles",
     "bug",
     "bug-off",
@@ -2968,11 +3481,38 @@ pub const NAMES: &[&str] = &[
     "calendar-x-2",
     "calendars",
     "camera",
+    "camera-ai",
+    "camera-bitcoin",
+    "camera-bolt",
+    "camera-cancel",
+    "camera-check",
+    "camera-code",
+    "camera-cog",
+    "camera-dollar",
+    "camera-down",
+    "camera-exclamation",
+    "camera-flame",
+    "camera-heart",
+    "camera-key",
+    "camera-minus",
+    "camera-moon",
     "camera-off",
+    "camera-pause",
+    "camera-pin",
+    "camera-plus",
+    "camera-question",
+    "camera-rotate",
+    "camera-search",
+    "camera-selfie",
+    "camera-share",
+    "camera-spark",
+    "camera-star",
     "camper",
+    "campfire",
     "can",
     "can-soda",
     "canary",
+    "cancel",
     "candy",
     "candy-cane",
     "candy-off",
@@ -2980,6 +3520,8 @@ pub const NAMES: &[&str] = &[
     "cannabis",
     "cannabis-off",
     "cap",
+    "capsule",
+    "capsule-horizontal",
     "captions",
     "captions-off",
     "car",
@@ -2998,6 +3540,8 @@ pub const NAMES: &[&str] = &[
     "carambola",
     "caravan",
     "card-sim",
+    "cardboards",
+    "caret-left-right",
     "carets-from-axis-dashed-horizontal",
     "carets-from-axis-dashed-vertical",
     "carets-from-axis-horizontal",
@@ -3016,9 +3560,13 @@ pub const NAMES: &[&str] = &[
     "cast",
     "castle",
     "cat",
+    "category",
+    "category-minus",
+    "category-plus",
     "cctv",
     "cctv-off",
     "certificate",
+    "chalkboard",
     "chalkboard-teacher",
     "charging-pile",
     "chart-arcs",
@@ -3119,6 +3667,7 @@ pub const NAMES: &[&str] = &[
     "circle-arrow-up",
     "circle-arrow-up-left-exit",
     "circle-arrow-up-right-exit",
+    "circle-asterisk",
     "circle-bounce",
     "circle-check",
     "circle-check-big",
@@ -3132,10 +3681,15 @@ pub const NAMES: &[&str] = &[
     "circle-chevrons-up",
     "circle-dashed",
     "circle-dashed-check",
+    "circle-dashed-minus",
+    "circle-dashed-percentage",
+    "circle-dashed-plus",
+    "circle-dashed-x",
     "circle-divide",
     "circle-dollar-sign",
     "circle-dot",
     "circle-dot-dashed",
+    "circle-dotted",
     "circle-ellipsis",
     "circle-equal",
     "circle-euro",
@@ -3146,6 +3700,10 @@ pub const NAMES: &[&str] = &[
     "circle-fading-plus",
     "circle-filled",
     "circle-gauge",
+    "circle-half",
+    "circle-half-vertical",
+    "circle-heart",
+    "circle-key",
     "circle-letter-a",
     "circle-letter-b",
     "circle-letter-c",
@@ -3177,22 +3735,29 @@ pub const NAMES: &[&str] = &[
     "circle-off",
     "circle-pause",
     "circle-percent",
+    "circle-percentage",
     "circle-person-arms-spread",
     "circle-pile",
     "circle-play",
     "circle-plus",
+    "circle-plus-minus",
     "circle-pound-sterling",
     "circle-power",
     "circle-question-mark",
+    "circle-rectangle",
     "circle-slash",
     "circle-slash-2",
     "circle-small",
     "circle-speed-lines",
+    "circle-square",
     "circle-star",
     "circle-stop",
+    "circle-triangle",
     "circle-user",
     "circle-user-round",
     "circle-x",
+    "circles",
+    "circles-relation",
     "circuit-ammeter",
     "circuit-battery",
     "circuit-board",
@@ -3286,6 +3851,9 @@ pub const NAMES: &[&str] = &[
     "coffee",
     "cog",
     "coins",
+    "column-insert-left",
+    "column-insert-right",
+    "column-remove",
     "columns-2",
     "columns-2-plus-left",
     "columns-2-plus-right",
@@ -3349,20 +3917,60 @@ pub const NAMES: &[&str] = &[
     "cupcake",
     "curling",
     "currency",
+    "currency-afghani",
+    "currency-bahraini",
+    "currency-baht",
+    "currency-bitcoin",
+    "currency-cent",
+    "currency-dinar",
+    "currency-dirham",
+    "currency-dogecoin",
+    "currency-dollar",
+    "currency-dollar-australian",
+    "currency-dollar-brunei",
+    "currency-dollar-canadian",
+    "currency-dollar-guyanese",
+    "currency-dollar-singapore",
+    "currency-dollar-zimbabwean",
+    "currency-dong",
+    "currency-dram",
+    "currency-ethereum",
+    "currency-euro",
+    "currency-florin",
+    "currency-forint",
+    "currency-frank",
+    "currency-guarani",
+    "currency-hryvnia",
+    "currency-husd",
+    "current-location",
     "cylinder",
     "dam",
     "database",
     "database-arrow-down",
     "database-arrow-up",
     "database-backup",
+    "database-bolt",
+    "database-cancel",
     "database-check",
+    "database-code",
     "database-cog",
+    "database-dollar",
+    "database-down",
+    "database-edit",
+    "database-exclamation",
     "database-export",
+    "database-heart",
     "database-import",
     "database-leak",
     "database-minus",
+    "database-pause",
+    "database-pin",
     "database-plus",
+    "database-question",
     "database-search",
+    "database-share",
+    "database-star",
+    "database-up",
     "database-x",
     "database-zap",
     "deaf",
@@ -3375,6 +3983,9 @@ pub const NAMES: &[&str] = &[
     "dental-broken",
     "desk",
     "dessert",
+    "device-airpods",
+    "device-airpods-case",
+    "device-airtag",
     "diagram-flow-horizontal",
     "diagram-flow-vertical",
     "diagram-sankey",
@@ -3392,6 +4003,11 @@ pub const NAMES: &[&str] = &[
     "dice-6",
     "dices",
     "diff",
+    "direction",
+    "direction-arrows",
+    "direction-horizontal",
+    "direction-sign",
+    "directions",
     "disabled",
     "disc",
     "disc-2",
@@ -3452,6 +4068,7 @@ pub const NAMES: &[&str] = &[
     "ellipse",
     "ellipsis",
     "ellipsis-vertical",
+    "email-stamp",
     "emergency-bed",
     "emirati-dirham",
     "empathize",
@@ -3462,12 +4079,16 @@ pub const NAMES: &[&str] = &[
     "equal-double",
     "equal-not",
     "eraser",
+    "escalator",
+    "escalator-down",
+    "escalator-up",
     "ethernet-port",
     "euro",
     "ev-charger",
     "exclamation-mark",
     "exercise-ball",
     "expand",
+    "exposure",
     "external-link",
     "eye",
     "eye-closed",
@@ -3554,6 +4175,7 @@ pub const NAMES: &[&str] = &[
     "film",
     "fingerprint-pattern",
     "fire-extinguisher",
+    "fire-hydrant",
     "firetruck",
     "firewall-check",
     "firewall-flame",
@@ -3566,6 +4188,16 @@ pub const NAMES: &[&str] = &[
     "fishing-hook",
     "fishing-rod",
     "flag",
+    "flag-bolt",
+    "flag-cancel",
+    "flag-check",
+    "flag-code",
+    "flag-cog",
+    "flag-dollar",
+    "flag-down",
+    "flag-exclamation",
+    "flag-flame",
+    "flag-heart",
     "flag-off",
     "flag-triangle-left",
     "flag-triangle-right",
@@ -3581,6 +4213,7 @@ pub const NAMES: &[&str] = &[
     "flower",
     "flower-2",
     "focus",
+    "focus-auto",
     "folder",
     "folder-archive",
     "folder-bookmark",
@@ -3751,6 +4384,7 @@ pub const NAMES: &[&str] = &[
     "haze-moon",
     "hd",
     "hdmi-port",
+    "hdr",
     "heading-1",
     "heading-2",
     "heading-3",
@@ -3820,6 +4454,7 @@ pub const NAMES: &[&str] = &[
     "image",
     "image-down",
     "image-generation",
+    "image-in-picture",
     "image-minus",
     "image-off",
     "image-play",
@@ -3969,6 +4604,7 @@ pub const NAMES: &[&str] = &[
     "list-video",
     "list-x",
     "list-x-corner",
+    "live-photo",
     "load-balancer",
     "loader",
     "loader-circle",
@@ -3986,17 +4622,36 @@ pub const NAMES: &[&str] = &[
     "lollipop",
     "luggage",
     "lungs",
+    "macro",
     "magnet",
     "mail",
+    "mail-ai",
     "mail-badge",
+    "mail-bitcoin",
+    "mail-bolt",
+    "mail-cancel",
     "mail-check",
     "mail-clock",
+    "mail-code",
+    "mail-cog",
+    "mail-dollar",
     "mail-dot",
+    "mail-down",
+    "mail-exclamation",
     "mail-exclamation-point",
+    "mail-fast",
+    "mail-flame",
+    "mail-forward",
+    "mail-heart",
+    "mail-key",
     "mail-minus",
     "mail-open",
+    "mail-opened",
+    "mail-pause",
     "mail-pen",
+    "mail-pin",
     "mail-plus",
+    "mail-question",
     "mail-question-mark",
     "mail-search",
     "mail-x",
@@ -4130,6 +4785,31 @@ pub const NAMES: &[&str] = &[
     "monitor-stop",
     "monitor-up",
     "monitor-x",
+    "mood-angry",
+    "mood-annoyed",
+    "mood-bitcoin",
+    "mood-boy",
+    "mood-check",
+    "mood-cog",
+    "mood-confused",
+    "mood-crazy-happy",
+    "mood-cry",
+    "mood-dollar",
+    "mood-edit",
+    "mood-empty",
+    "mood-happy",
+    "mood-heart",
+    "mood-kid",
+    "mood-look-down",
+    "mood-look-left",
+    "mood-look-right",
+    "mood-look-up",
+    "mood-minus",
+    "mood-nerd",
+    "mood-nervous",
+    "mood-neutral",
+    "mood-pin",
+    "mood-plus",
     "moon",
     "moon-star",
     "moon-stars",
@@ -4244,6 +4924,8 @@ pub const NAMES: &[&str] = &[
     "panels-left-bottom",
     "panels-right-bottom",
     "panels-top-left",
+    "panorama-horizontal",
+    "panorama-vertical",
     "paper-bag",
     "paperclip",
     "parachute",
@@ -4282,6 +4964,13 @@ pub const NAMES: &[&str] = &[
     "phone-missed",
     "phone-off",
     "phone-outgoing",
+    "photo-bitcoin",
+    "photo-circle",
+    "photo-hexagon",
+    "photo-pentagon",
+    "photo-sensor",
+    "photo-square-rounded",
+    "photo-video",
     "physiotherapist",
     "pi",
     "piano",
@@ -4332,6 +5021,7 @@ pub const NAMES: &[&str] = &[
     "podium",
     "pointer",
     "pointer-off",
+    "polaroid",
     "pool",
     "popcorn",
     "popsicle",
@@ -4431,6 +5121,9 @@ pub const NAMES: &[&str] = &[
     "route-arrow-right",
     "route-off",
     "router",
+    "row-insert-bottom",
+    "row-insert-top",
+    "row-remove",
     "rows-2",
     "rows-2-plus-bottom",
     "rows-2-plus-top",
@@ -4484,6 +5177,7 @@ pub const NAMES: &[&str] = &[
     "scratch-blocks",
     "screen-share",
     "screen-share-off",
+    "screenshot",
     "screw",
     "screwdriver",
     "scroll",
@@ -4517,6 +5211,7 @@ pub const NAMES: &[&str] = &[
     "serverless",
     "settings",
     "settings-2",
+    "shadow",
     "shapes",
     "share",
     "share-2",
@@ -4818,8 +5513,13 @@ pub const NAMES: &[&str] = &[
     "table",
     "table-2",
     "table-alias",
+    "table-bolt",
+    "table-cancel",
     "table-cells-merge",
     "table-cells-split",
+    "table-check",
+    "table-code",
+    "table-cog",
     "table-column",
     "table-columns-split",
     "table-export",
@@ -5144,7674 +5844,8724 @@ pub mod icons {
     /// The `abacus` icon.
     #[inline]
     pub const fn abacus() -> crate::Icon { super::ALL[4] }
+    /// The `abc` icon.
+    #[inline]
+    pub const fn abc() -> crate::Icon { super::ALL[5] }
+    /// The `access-point` icon.
+    #[inline]
+    pub const fn access_point() -> crate::Icon { super::ALL[6] }
     /// The `accessibility` icon.
     #[inline]
-    pub const fn accessibility() -> crate::Icon { super::ALL[5] }
+    pub const fn accessibility() -> crate::Icon { super::ALL[7] }
     /// The `accessible` icon.
     #[inline]
-    pub const fn accessible() -> crate::Icon { super::ALL[6] }
+    pub const fn accessible() -> crate::Icon { super::ALL[8] }
     /// The `acorn` icon.
     #[inline]
-    pub const fn acorn() -> crate::Icon { super::ALL[7] }
+    pub const fn acorn() -> crate::Icon { super::ALL[9] }
     /// The `acrobatic` icon.
     #[inline]
-    pub const fn acrobatic() -> crate::Icon { super::ALL[8] }
+    pub const fn acrobatic() -> crate::Icon { super::ALL[10] }
     /// The `activity` icon.
     #[inline]
-    pub const fn activity() -> crate::Icon { super::ALL[9] }
+    pub const fn activity() -> crate::Icon { super::ALL[11] }
     /// The `activity-heartbeat` icon.
     #[inline]
-    pub const fn activity_heartbeat() -> crate::Icon { super::ALL[10] }
+    pub const fn activity_heartbeat() -> crate::Icon { super::ALL[12] }
     /// The `ad` icon.
     #[inline]
-    pub const fn ad() -> crate::Icon { super::ALL[11] }
+    pub const fn ad() -> crate::Icon { super::ALL[13] }
+    /// The `ad-circle` icon.
+    #[inline]
+    pub const fn ad_circle() -> crate::Icon { super::ALL[14] }
+    /// The `address-book` icon.
+    #[inline]
+    pub const fn address_book() -> crate::Icon { super::ALL[15] }
+    /// The `adjustments-alt` icon.
+    #[inline]
+    pub const fn adjustments_alt() -> crate::Icon { super::ALL[16] }
+    /// The `adjustments-bolt` icon.
+    #[inline]
+    pub const fn adjustments_bolt() -> crate::Icon { super::ALL[17] }
+    /// The `adjustments-cancel` icon.
+    #[inline]
+    pub const fn adjustments_cancel() -> crate::Icon { super::ALL[18] }
+    /// The `adjustments-check` icon.
+    #[inline]
+    pub const fn adjustments_check() -> crate::Icon { super::ALL[19] }
+    /// The `adjustments-code` icon.
+    #[inline]
+    pub const fn adjustments_code() -> crate::Icon { super::ALL[20] }
+    /// The `adjustments-cog` icon.
+    #[inline]
+    pub const fn adjustments_cog() -> crate::Icon { super::ALL[21] }
+    /// The `adjustments-dollar` icon.
+    #[inline]
+    pub const fn adjustments_dollar() -> crate::Icon { super::ALL[22] }
+    /// The `adjustments-down` icon.
+    #[inline]
+    pub const fn adjustments_down() -> crate::Icon { super::ALL[23] }
+    /// The `adjustments-exclamation` icon.
+    #[inline]
+    pub const fn adjustments_exclamation() -> crate::Icon { super::ALL[24] }
+    /// The `adjustments-flame` icon.
+    #[inline]
+    pub const fn adjustments_flame() -> crate::Icon { super::ALL[25] }
+    /// The `adjustments-heart` icon.
+    #[inline]
+    pub const fn adjustments_heart() -> crate::Icon { super::ALL[26] }
+    /// The `adjustments-horizontal` icon.
+    #[inline]
+    pub const fn adjustments_horizontal() -> crate::Icon { super::ALL[27] }
+    /// The `adjustments-key` icon.
+    #[inline]
+    pub const fn adjustments_key() -> crate::Icon { super::ALL[28] }
+    /// The `adjustments-minus` icon.
+    #[inline]
+    pub const fn adjustments_minus() -> crate::Icon { super::ALL[29] }
+    /// The `adjustments-pause` icon.
+    #[inline]
+    pub const fn adjustments_pause() -> crate::Icon { super::ALL[30] }
+    /// The `adjustments-pin` icon.
+    #[inline]
+    pub const fn adjustments_pin() -> crate::Icon { super::ALL[31] }
+    /// The `adjustments-plus` icon.
+    #[inline]
+    pub const fn adjustments_plus() -> crate::Icon { super::ALL[32] }
+    /// The `adjustments-question` icon.
+    #[inline]
+    pub const fn adjustments_question() -> crate::Icon { super::ALL[33] }
+    /// The `adjustments-search` icon.
+    #[inline]
+    pub const fn adjustments_search() -> crate::Icon { super::ALL[34] }
+    /// The `adjustments-share` icon.
+    #[inline]
+    pub const fn adjustments_share() -> crate::Icon { super::ALL[35] }
+    /// The `adjustments-spark` icon.
+    #[inline]
+    pub const fn adjustments_spark() -> crate::Icon { super::ALL[36] }
+    /// The `adjustments-star` icon.
+    #[inline]
+    pub const fn adjustments_star() -> crate::Icon { super::ALL[37] }
+    /// The `adjustments-up` icon.
+    #[inline]
+    pub const fn adjustments_up() -> crate::Icon { super::ALL[38] }
+    /// The `adjustments-x` icon.
+    #[inline]
+    pub const fn adjustments_x() -> crate::Icon { super::ALL[39] }
     /// The `aerial-lift` icon.
     #[inline]
-    pub const fn aerial_lift() -> crate::Icon { super::ALL[12] }
+    pub const fn aerial_lift() -> crate::Icon { super::ALL[40] }
     /// The `ai` icon.
     #[inline]
-    pub const fn ai() -> crate::Icon { super::ALL[13] }
+    pub const fn ai() -> crate::Icon { super::ALL[41] }
     /// The `ai-agent` icon.
     #[inline]
-    pub const fn ai_agent() -> crate::Icon { super::ALL[14] }
+    pub const fn ai_agent() -> crate::Icon { super::ALL[42] }
     /// The `ai-agents` icon.
     #[inline]
-    pub const fn ai_agents() -> crate::Icon { super::ALL[15] }
+    pub const fn ai_agents() -> crate::Icon { super::ALL[43] }
     /// The `ai-gateway` icon.
     #[inline]
-    pub const fn ai_gateway() -> crate::Icon { super::ALL[16] }
+    pub const fn ai_gateway() -> crate::Icon { super::ALL[44] }
     /// The `air-balloon` icon.
     #[inline]
-    pub const fn air_balloon() -> crate::Icon { super::ALL[17] }
+    pub const fn air_balloon() -> crate::Icon { super::ALL[45] }
+    /// The `air-conditioning` icon.
+    #[inline]
+    pub const fn air_conditioning() -> crate::Icon { super::ALL[46] }
+    /// The `air-conditioning-disabled` icon.
+    #[inline]
+    pub const fn air_conditioning_disabled() -> crate::Icon { super::ALL[47] }
+    /// The `air-traffic-control` icon.
+    #[inline]
+    pub const fn air_traffic_control() -> crate::Icon { super::ALL[48] }
     /// The `air-vent` icon.
     #[inline]
-    pub const fn air_vent() -> crate::Icon { super::ALL[18] }
+    pub const fn air_vent() -> crate::Icon { super::ALL[49] }
     /// The `airplay` icon.
     #[inline]
-    pub const fn airplay() -> crate::Icon { super::ALL[19] }
+    pub const fn airplay() -> crate::Icon { super::ALL[50] }
+    /// The `airpods-l` icon.
+    #[inline]
+    pub const fn airpods_l() -> crate::Icon { super::ALL[51] }
+    /// The `airpods-r` icon.
+    #[inline]
+    pub const fn airpods_r() -> crate::Icon { super::ALL[52] }
     /// The `alarm-clock` icon.
     #[inline]
-    pub const fn alarm_clock() -> crate::Icon { super::ALL[20] }
+    pub const fn alarm_clock() -> crate::Icon { super::ALL[53] }
     /// The `alarm-clock-check` icon.
     #[inline]
-    pub const fn alarm_clock_check() -> crate::Icon { super::ALL[21] }
+    pub const fn alarm_clock_check() -> crate::Icon { super::ALL[54] }
     /// The `alarm-clock-minus` icon.
     #[inline]
-    pub const fn alarm_clock_minus() -> crate::Icon { super::ALL[22] }
+    pub const fn alarm_clock_minus() -> crate::Icon { super::ALL[55] }
     /// The `alarm-clock-off` icon.
     #[inline]
-    pub const fn alarm_clock_off() -> crate::Icon { super::ALL[23] }
+    pub const fn alarm_clock_off() -> crate::Icon { super::ALL[56] }
     /// The `alarm-clock-plus` icon.
     #[inline]
-    pub const fn alarm_clock_plus() -> crate::Icon { super::ALL[24] }
+    pub const fn alarm_clock_plus() -> crate::Icon { super::ALL[57] }
     /// The `alarm-smoke` icon.
     #[inline]
-    pub const fn alarm_smoke() -> crate::Icon { super::ALL[25] }
+    pub const fn alarm_smoke() -> crate::Icon { super::ALL[58] }
+    /// The `album` icon.
+    #[inline]
+    pub const fn album() -> crate::Icon { super::ALL[59] }
     /// The `alien` icon.
     #[inline]
-    pub const fn alien() -> crate::Icon { super::ALL[26] }
+    pub const fn alien() -> crate::Icon { super::ALL[60] }
+    /// The `align-box-bottom-center` icon.
+    #[inline]
+    pub const fn align_box_bottom_center() -> crate::Icon { super::ALL[61] }
+    /// The `align-box-bottom-left` icon.
+    #[inline]
+    pub const fn align_box_bottom_left() -> crate::Icon { super::ALL[62] }
+    /// The `align-box-bottom-right` icon.
+    #[inline]
+    pub const fn align_box_bottom_right() -> crate::Icon { super::ALL[63] }
+    /// The `align-box-center-bottom` icon.
+    #[inline]
+    pub const fn align_box_center_bottom() -> crate::Icon { super::ALL[64] }
+    /// The `align-box-center-middle` icon.
+    #[inline]
+    pub const fn align_box_center_middle() -> crate::Icon { super::ALL[65] }
+    /// The `align-box-center-stretch` icon.
+    #[inline]
+    pub const fn align_box_center_stretch() -> crate::Icon { super::ALL[66] }
+    /// The `align-box-center-top` icon.
+    #[inline]
+    pub const fn align_box_center_top() -> crate::Icon { super::ALL[67] }
+    /// The `align-box-left-bottom` icon.
+    #[inline]
+    pub const fn align_box_left_bottom() -> crate::Icon { super::ALL[68] }
+    /// The `align-box-left-middle` icon.
+    #[inline]
+    pub const fn align_box_left_middle() -> crate::Icon { super::ALL[69] }
+    /// The `align-box-left-stretch` icon.
+    #[inline]
+    pub const fn align_box_left_stretch() -> crate::Icon { super::ALL[70] }
+    /// The `align-box-left-top` icon.
+    #[inline]
+    pub const fn align_box_left_top() -> crate::Icon { super::ALL[71] }
+    /// The `align-box-right-bottom` icon.
+    #[inline]
+    pub const fn align_box_right_bottom() -> crate::Icon { super::ALL[72] }
+    /// The `align-box-right-middle` icon.
+    #[inline]
+    pub const fn align_box_right_middle() -> crate::Icon { super::ALL[73] }
+    /// The `align-box-right-stretch` icon.
+    #[inline]
+    pub const fn align_box_right_stretch() -> crate::Icon { super::ALL[74] }
+    /// The `align-box-right-top` icon.
+    #[inline]
+    pub const fn align_box_right_top() -> crate::Icon { super::ALL[75] }
+    /// The `align-box-top-center` icon.
+    #[inline]
+    pub const fn align_box_top_center() -> crate::Icon { super::ALL[76] }
+    /// The `align-box-top-left` icon.
+    #[inline]
+    pub const fn align_box_top_left() -> crate::Icon { super::ALL[77] }
+    /// The `align-box-top-right` icon.
+    #[inline]
+    pub const fn align_box_top_right() -> crate::Icon { super::ALL[78] }
+    /// The `align-center` icon.
+    #[inline]
+    pub const fn align_center() -> crate::Icon { super::ALL[79] }
     /// The `align-center-horizontal` icon.
     #[inline]
-    pub const fn align_center_horizontal() -> crate::Icon { super::ALL[27] }
+    pub const fn align_center_horizontal() -> crate::Icon { super::ALL[80] }
+    /// The `align-center-justified` icon.
+    #[inline]
+    pub const fn align_center_justified() -> crate::Icon { super::ALL[81] }
     /// The `align-center-vertical` icon.
     #[inline]
-    pub const fn align_center_vertical() -> crate::Icon { super::ALL[28] }
+    pub const fn align_center_vertical() -> crate::Icon { super::ALL[82] }
     /// The `align-end-horizontal` icon.
     #[inline]
-    pub const fn align_end_horizontal() -> crate::Icon { super::ALL[29] }
+    pub const fn align_end_horizontal() -> crate::Icon { super::ALL[83] }
     /// The `align-end-vertical` icon.
     #[inline]
-    pub const fn align_end_vertical() -> crate::Icon { super::ALL[30] }
+    pub const fn align_end_vertical() -> crate::Icon { super::ALL[84] }
     /// The `align-horizontal-distribute-center` icon.
     #[inline]
-    pub const fn align_horizontal_distribute_center() -> crate::Icon { super::ALL[31] }
+    pub const fn align_horizontal_distribute_center() -> crate::Icon { super::ALL[85] }
     /// The `align-horizontal-distribute-end` icon.
     #[inline]
-    pub const fn align_horizontal_distribute_end() -> crate::Icon { super::ALL[32] }
+    pub const fn align_horizontal_distribute_end() -> crate::Icon { super::ALL[86] }
     /// The `align-horizontal-distribute-start` icon.
     #[inline]
-    pub const fn align_horizontal_distribute_start() -> crate::Icon { super::ALL[33] }
+    pub const fn align_horizontal_distribute_start() -> crate::Icon { super::ALL[87] }
     /// The `align-horizontal-justify-center` icon.
     #[inline]
-    pub const fn align_horizontal_justify_center() -> crate::Icon { super::ALL[34] }
+    pub const fn align_horizontal_justify_center() -> crate::Icon { super::ALL[88] }
     /// The `align-horizontal-justify-end` icon.
     #[inline]
-    pub const fn align_horizontal_justify_end() -> crate::Icon { super::ALL[35] }
+    pub const fn align_horizontal_justify_end() -> crate::Icon { super::ALL[89] }
     /// The `align-horizontal-justify-start` icon.
     #[inline]
-    pub const fn align_horizontal_justify_start() -> crate::Icon { super::ALL[36] }
+    pub const fn align_horizontal_justify_start() -> crate::Icon { super::ALL[90] }
     /// The `align-horizontal-space-around` icon.
     #[inline]
-    pub const fn align_horizontal_space_around() -> crate::Icon { super::ALL[37] }
+    pub const fn align_horizontal_space_around() -> crate::Icon { super::ALL[91] }
     /// The `align-horizontal-space-between` icon.
     #[inline]
-    pub const fn align_horizontal_space_between() -> crate::Icon { super::ALL[38] }
+    pub const fn align_horizontal_space_between() -> crate::Icon { super::ALL[92] }
+    /// The `align-left` icon.
+    #[inline]
+    pub const fn align_left() -> crate::Icon { super::ALL[93] }
+    /// The `align-left-justified` icon.
+    #[inline]
+    pub const fn align_left_justified() -> crate::Icon { super::ALL[94] }
+    /// The `align-right` icon.
+    #[inline]
+    pub const fn align_right() -> crate::Icon { super::ALL[95] }
+    /// The `align-right-justified` icon.
+    #[inline]
+    pub const fn align_right_justified() -> crate::Icon { super::ALL[96] }
     /// The `align-start-horizontal` icon.
     #[inline]
-    pub const fn align_start_horizontal() -> crate::Icon { super::ALL[39] }
+    pub const fn align_start_horizontal() -> crate::Icon { super::ALL[97] }
     /// The `align-start-vertical` icon.
     #[inline]
-    pub const fn align_start_vertical() -> crate::Icon { super::ALL[40] }
+    pub const fn align_start_vertical() -> crate::Icon { super::ALL[98] }
     /// The `align-vertical-distribute-center` icon.
     #[inline]
-    pub const fn align_vertical_distribute_center() -> crate::Icon { super::ALL[41] }
+    pub const fn align_vertical_distribute_center() -> crate::Icon { super::ALL[99] }
     /// The `align-vertical-distribute-end` icon.
     #[inline]
-    pub const fn align_vertical_distribute_end() -> crate::Icon { super::ALL[42] }
+    pub const fn align_vertical_distribute_end() -> crate::Icon { super::ALL[100] }
     /// The `align-vertical-distribute-start` icon.
     #[inline]
-    pub const fn align_vertical_distribute_start() -> crate::Icon { super::ALL[43] }
+    pub const fn align_vertical_distribute_start() -> crate::Icon { super::ALL[101] }
     /// The `align-vertical-justify-center` icon.
     #[inline]
-    pub const fn align_vertical_justify_center() -> crate::Icon { super::ALL[44] }
+    pub const fn align_vertical_justify_center() -> crate::Icon { super::ALL[102] }
     /// The `align-vertical-justify-end` icon.
     #[inline]
-    pub const fn align_vertical_justify_end() -> crate::Icon { super::ALL[45] }
+    pub const fn align_vertical_justify_end() -> crate::Icon { super::ALL[103] }
     /// The `align-vertical-justify-start` icon.
     #[inline]
-    pub const fn align_vertical_justify_start() -> crate::Icon { super::ALL[46] }
+    pub const fn align_vertical_justify_start() -> crate::Icon { super::ALL[104] }
     /// The `align-vertical-space-around` icon.
     #[inline]
-    pub const fn align_vertical_space_around() -> crate::Icon { super::ALL[47] }
+    pub const fn align_vertical_space_around() -> crate::Icon { super::ALL[105] }
     /// The `align-vertical-space-between` icon.
     #[inline]
-    pub const fn align_vertical_space_between() -> crate::Icon { super::ALL[48] }
+    pub const fn align_vertical_space_between() -> crate::Icon { super::ALL[106] }
     /// The `alt` icon.
     #[inline]
-    pub const fn alt() -> crate::Icon { super::ALL[49] }
+    pub const fn alt() -> crate::Icon { super::ALL[107] }
     /// The `ambulance` icon.
     #[inline]
-    pub const fn ambulance() -> crate::Icon { super::ALL[50] }
+    pub const fn ambulance() -> crate::Icon { super::ALL[108] }
     /// The `ampersand` icon.
     #[inline]
-    pub const fn ampersand() -> crate::Icon { super::ALL[51] }
+    pub const fn ampersand() -> crate::Icon { super::ALL[109] }
     /// The `ampersands` icon.
     #[inline]
-    pub const fn ampersands() -> crate::Icon { super::ALL[52] }
+    pub const fn ampersands() -> crate::Icon { super::ALL[110] }
     /// The `amphora` icon.
     #[inline]
-    pub const fn amphora() -> crate::Icon { super::ALL[53] }
+    pub const fn amphora() -> crate::Icon { super::ALL[111] }
     /// The `anchor` icon.
     #[inline]
-    pub const fn anchor() -> crate::Icon { super::ALL[54] }
+    pub const fn anchor() -> crate::Icon { super::ALL[112] }
     /// The `angle` icon.
     #[inline]
-    pub const fn angle() -> crate::Icon { super::ALL[55] }
+    pub const fn angle() -> crate::Icon { super::ALL[113] }
     /// The `antenna` icon.
     #[inline]
-    pub const fn antenna() -> crate::Icon { super::ALL[56] }
+    pub const fn antenna() -> crate::Icon { super::ALL[114] }
     /// The `anvil` icon.
     #[inline]
-    pub const fn anvil() -> crate::Icon { super::ALL[57] }
+    pub const fn anvil() -> crate::Icon { super::ALL[115] }
     /// The `aperture` icon.
     #[inline]
-    pub const fn aperture() -> crate::Icon { super::ALL[58] }
+    pub const fn aperture() -> crate::Icon { super::ALL[116] }
     /// The `api` icon.
     #[inline]
-    pub const fn api() -> crate::Icon { super::ALL[59] }
+    pub const fn api() -> crate::Icon { super::ALL[117] }
     /// The `api-app` icon.
     #[inline]
-    pub const fn api_app() -> crate::Icon { super::ALL[60] }
+    pub const fn api_app() -> crate::Icon { super::ALL[118] }
     /// The `api-book` icon.
     #[inline]
-    pub const fn api_book() -> crate::Icon { super::ALL[61] }
+    pub const fn api_book() -> crate::Icon { super::ALL[119] }
     /// The `app-window` icon.
     #[inline]
-    pub const fn app_window() -> crate::Icon { super::ALL[62] }
+    pub const fn app_window() -> crate::Icon { super::ALL[120] }
     /// The `app-window-mac` icon.
     #[inline]
-    pub const fn app_window_mac() -> crate::Icon { super::ALL[63] }
+    pub const fn app_window_mac() -> crate::Icon { super::ALL[121] }
     /// The `app-window-mac-minus` icon.
     #[inline]
-    pub const fn app_window_mac_minus() -> crate::Icon { super::ALL[64] }
+    pub const fn app_window_mac_minus() -> crate::Icon { super::ALL[122] }
     /// The `app-window-mac-plus` icon.
     #[inline]
-    pub const fn app_window_mac_plus() -> crate::Icon { super::ALL[65] }
+    pub const fn app_window_mac_plus() -> crate::Icon { super::ALL[123] }
     /// The `app-window-minus` icon.
     #[inline]
-    pub const fn app_window_minus() -> crate::Icon { super::ALL[66] }
+    pub const fn app_window_minus() -> crate::Icon { super::ALL[124] }
     /// The `app-window-plus` icon.
     #[inline]
-    pub const fn app_window_plus() -> crate::Icon { super::ALL[67] }
+    pub const fn app_window_plus() -> crate::Icon { super::ALL[125] }
     /// The `apple` icon.
     #[inline]
-    pub const fn apple() -> crate::Icon { super::ALL[68] }
+    pub const fn apple() -> crate::Icon { super::ALL[126] }
     /// The `apps` icon.
     #[inline]
-    pub const fn apps() -> crate::Icon { super::ALL[69] }
+    pub const fn apps() -> crate::Icon { super::ALL[127] }
     /// The `archive` icon.
     #[inline]
-    pub const fn archive() -> crate::Icon { super::ALL[70] }
+    pub const fn archive() -> crate::Icon { super::ALL[128] }
     /// The `archive-arrow-down` icon.
     #[inline]
-    pub const fn archive_arrow_down() -> crate::Icon { super::ALL[71] }
+    pub const fn archive_arrow_down() -> crate::Icon { super::ALL[129] }
     /// The `archive-arrow-up` icon.
     #[inline]
-    pub const fn archive_arrow_up() -> crate::Icon { super::ALL[72] }
+    pub const fn archive_arrow_up() -> crate::Icon { super::ALL[130] }
+    /// The `archive-restore` icon.
+    #[inline]
+    pub const fn archive_restore() -> crate::Icon { super::ALL[131] }
     /// The `archive-x` icon.
     #[inline]
-    pub const fn archive_x() -> crate::Icon { super::ALL[73] }
+    pub const fn archive_x() -> crate::Icon { super::ALL[132] }
     /// The `armchair` icon.
     #[inline]
-    pub const fn armchair() -> crate::Icon { super::ALL[74] }
+    pub const fn armchair() -> crate::Icon { super::ALL[133] }
     /// The `armenian-dram` icon.
     #[inline]
-    pub const fn armenian_dram() -> crate::Icon { super::ALL[75] }
+    pub const fn armenian_dram() -> crate::Icon { super::ALL[134] }
+    /// The `arrow-autofit-content` icon.
+    #[inline]
+    pub const fn arrow_autofit_content() -> crate::Icon { super::ALL[135] }
+    /// The `arrow-autofit-down` icon.
+    #[inline]
+    pub const fn arrow_autofit_down() -> crate::Icon { super::ALL[136] }
+    /// The `arrow-autofit-height` icon.
+    #[inline]
+    pub const fn arrow_autofit_height() -> crate::Icon { super::ALL[137] }
+    /// The `arrow-autofit-left` icon.
+    #[inline]
+    pub const fn arrow_autofit_left() -> crate::Icon { super::ALL[138] }
+    /// The `arrow-autofit-right` icon.
+    #[inline]
+    pub const fn arrow_autofit_right() -> crate::Icon { super::ALL[139] }
+    /// The `arrow-autofit-up` icon.
+    #[inline]
+    pub const fn arrow_autofit_up() -> crate::Icon { super::ALL[140] }
+    /// The `arrow-autofit-width` icon.
+    #[inline]
+    pub const fn arrow_autofit_width() -> crate::Icon { super::ALL[141] }
+    /// The `arrow-back` icon.
+    #[inline]
+    pub const fn arrow_back() -> crate::Icon { super::ALL[142] }
+    /// The `arrow-back-up` icon.
+    #[inline]
+    pub const fn arrow_back_up() -> crate::Icon { super::ALL[143] }
+    /// The `arrow-back-up-double` icon.
+    #[inline]
+    pub const fn arrow_back_up_double() -> crate::Icon { super::ALL[144] }
+    /// The `arrow-badge-down` icon.
+    #[inline]
+    pub const fn arrow_badge_down() -> crate::Icon { super::ALL[145] }
+    /// The `arrow-badge-left` icon.
+    #[inline]
+    pub const fn arrow_badge_left() -> crate::Icon { super::ALL[146] }
+    /// The `arrow-badge-right` icon.
+    #[inline]
+    pub const fn arrow_badge_right() -> crate::Icon { super::ALL[147] }
+    /// The `arrow-badge-up` icon.
+    #[inline]
+    pub const fn arrow_badge_up() -> crate::Icon { super::ALL[148] }
+    /// The `arrow-bar-both` icon.
+    #[inline]
+    pub const fn arrow_bar_both() -> crate::Icon { super::ALL[149] }
+    /// The `arrow-bar-down` icon.
+    #[inline]
+    pub const fn arrow_bar_down() -> crate::Icon { super::ALL[150] }
+    /// The `arrow-bar-left` icon.
+    #[inline]
+    pub const fn arrow_bar_left() -> crate::Icon { super::ALL[151] }
+    /// The `arrow-bar-right` icon.
+    #[inline]
+    pub const fn arrow_bar_right() -> crate::Icon { super::ALL[152] }
+    /// The `arrow-bar-to-down` icon.
+    #[inline]
+    pub const fn arrow_bar_to_down() -> crate::Icon { super::ALL[153] }
+    /// The `arrow-bar-to-down-dashed` icon.
+    #[inline]
+    pub const fn arrow_bar_to_down_dashed() -> crate::Icon { super::ALL[154] }
+    /// The `arrow-bar-to-left` icon.
+    #[inline]
+    pub const fn arrow_bar_to_left() -> crate::Icon { super::ALL[155] }
+    /// The `arrow-bar-to-left-dashed` icon.
+    #[inline]
+    pub const fn arrow_bar_to_left_dashed() -> crate::Icon { super::ALL[156] }
+    /// The `arrow-bar-to-right` icon.
+    #[inline]
+    pub const fn arrow_bar_to_right() -> crate::Icon { super::ALL[157] }
+    /// The `arrow-bar-to-right-dashed` icon.
+    #[inline]
+    pub const fn arrow_bar_to_right_dashed() -> crate::Icon { super::ALL[158] }
+    /// The `arrow-bar-to-up-dashed` icon.
+    #[inline]
+    pub const fn arrow_bar_to_up_dashed() -> crate::Icon { super::ALL[159] }
     /// The `arrow-big-down` icon.
     #[inline]
-    pub const fn arrow_big_down() -> crate::Icon { super::ALL[76] }
+    pub const fn arrow_big_down() -> crate::Icon { super::ALL[160] }
     /// The `arrow-big-down-dash` icon.
     #[inline]
-    pub const fn arrow_big_down_dash() -> crate::Icon { super::ALL[77] }
+    pub const fn arrow_big_down_dash() -> crate::Icon { super::ALL[161] }
     /// The `arrow-big-left` icon.
     #[inline]
-    pub const fn arrow_big_left() -> crate::Icon { super::ALL[78] }
+    pub const fn arrow_big_left() -> crate::Icon { super::ALL[162] }
     /// The `arrow-big-left-dash` icon.
     #[inline]
-    pub const fn arrow_big_left_dash() -> crate::Icon { super::ALL[79] }
+    pub const fn arrow_big_left_dash() -> crate::Icon { super::ALL[163] }
     /// The `arrow-big-right` icon.
     #[inline]
-    pub const fn arrow_big_right() -> crate::Icon { super::ALL[80] }
+    pub const fn arrow_big_right() -> crate::Icon { super::ALL[164] }
     /// The `arrow-big-right-dash` icon.
     #[inline]
-    pub const fn arrow_big_right_dash() -> crate::Icon { super::ALL[81] }
+    pub const fn arrow_big_right_dash() -> crate::Icon { super::ALL[165] }
     /// The `arrow-big-up` icon.
     #[inline]
-    pub const fn arrow_big_up() -> crate::Icon { super::ALL[82] }
+    pub const fn arrow_big_up() -> crate::Icon { super::ALL[166] }
     /// The `arrow-big-up-dash` icon.
     #[inline]
-    pub const fn arrow_big_up_dash() -> crate::Icon { super::ALL[83] }
+    pub const fn arrow_big_up_dash() -> crate::Icon { super::ALL[167] }
     /// The `arrow-down` icon.
     #[inline]
-    pub const fn arrow_down() -> crate::Icon { super::ALL[84] }
+    pub const fn arrow_down() -> crate::Icon { super::ALL[168] }
     /// The `arrow-down-0-1` icon.
     #[inline]
-    pub const fn arrow_down_0_1() -> crate::Icon { super::ALL[85] }
+    pub const fn arrow_down_0_1() -> crate::Icon { super::ALL[169] }
     /// The `arrow-down-1-0` icon.
     #[inline]
-    pub const fn arrow_down_1_0() -> crate::Icon { super::ALL[86] }
+    pub const fn arrow_down_1_0() -> crate::Icon { super::ALL[170] }
     /// The `arrow-down-a-z` icon.
     #[inline]
-    pub const fn arrow_down_a_z() -> crate::Icon { super::ALL[87] }
+    pub const fn arrow_down_a_z() -> crate::Icon { super::ALL[171] }
     /// The `arrow-down-from-line` icon.
     #[inline]
-    pub const fn arrow_down_from_line() -> crate::Icon { super::ALL[88] }
+    pub const fn arrow_down_from_line() -> crate::Icon { super::ALL[172] }
     /// The `arrow-down-left` icon.
     #[inline]
-    pub const fn arrow_down_left() -> crate::Icon { super::ALL[89] }
+    pub const fn arrow_down_left() -> crate::Icon { super::ALL[173] }
     /// The `arrow-down-narrow-wide` icon.
     #[inline]
-    pub const fn arrow_down_narrow_wide() -> crate::Icon { super::ALL[90] }
+    pub const fn arrow_down_narrow_wide() -> crate::Icon { super::ALL[174] }
     /// The `arrow-down-right` icon.
     #[inline]
-    pub const fn arrow_down_right() -> crate::Icon { super::ALL[91] }
+    pub const fn arrow_down_right() -> crate::Icon { super::ALL[175] }
     /// The `arrow-down-to-dot` icon.
     #[inline]
-    pub const fn arrow_down_to_dot() -> crate::Icon { super::ALL[92] }
+    pub const fn arrow_down_to_dot() -> crate::Icon { super::ALL[176] }
     /// The `arrow-down-to-line` icon.
     #[inline]
-    pub const fn arrow_down_to_line() -> crate::Icon { super::ALL[93] }
+    pub const fn arrow_down_to_line() -> crate::Icon { super::ALL[177] }
     /// The `arrow-down-up` icon.
     #[inline]
-    pub const fn arrow_down_up() -> crate::Icon { super::ALL[94] }
+    pub const fn arrow_down_up() -> crate::Icon { super::ALL[178] }
     /// The `arrow-down-wide-narrow` icon.
     #[inline]
-    pub const fn arrow_down_wide_narrow() -> crate::Icon { super::ALL[95] }
+    pub const fn arrow_down_wide_narrow() -> crate::Icon { super::ALL[179] }
     /// The `arrow-down-z-a` icon.
     #[inline]
-    pub const fn arrow_down_z_a() -> crate::Icon { super::ALL[96] }
+    pub const fn arrow_down_z_a() -> crate::Icon { super::ALL[180] }
     /// The `arrow-left` icon.
     #[inline]
-    pub const fn arrow_left() -> crate::Icon { super::ALL[97] }
+    pub const fn arrow_left() -> crate::Icon { super::ALL[181] }
     /// The `arrow-left-from-line` icon.
     #[inline]
-    pub const fn arrow_left_from_line() -> crate::Icon { super::ALL[98] }
+    pub const fn arrow_left_from_line() -> crate::Icon { super::ALL[182] }
     /// The `arrow-left-right` icon.
     #[inline]
-    pub const fn arrow_left_right() -> crate::Icon { super::ALL[99] }
+    pub const fn arrow_left_right() -> crate::Icon { super::ALL[183] }
     /// The `arrow-left-to-line` icon.
     #[inline]
-    pub const fn arrow_left_to_line() -> crate::Icon { super::ALL[100] }
+    pub const fn arrow_left_to_line() -> crate::Icon { super::ALL[184] }
     /// The `arrow-right` icon.
     #[inline]
-    pub const fn arrow_right() -> crate::Icon { super::ALL[101] }
+    pub const fn arrow_right() -> crate::Icon { super::ALL[185] }
     /// The `arrow-right-from-line` icon.
     #[inline]
-    pub const fn arrow_right_from_line() -> crate::Icon { super::ALL[102] }
+    pub const fn arrow_right_from_line() -> crate::Icon { super::ALL[186] }
     /// The `arrow-right-left` icon.
     #[inline]
-    pub const fn arrow_right_left() -> crate::Icon { super::ALL[103] }
+    pub const fn arrow_right_left() -> crate::Icon { super::ALL[187] }
     /// The `arrow-right-to-line` icon.
     #[inline]
-    pub const fn arrow_right_to_line() -> crate::Icon { super::ALL[104] }
+    pub const fn arrow_right_to_line() -> crate::Icon { super::ALL[188] }
     /// The `arrow-up` icon.
     #[inline]
-    pub const fn arrow_up() -> crate::Icon { super::ALL[105] }
+    pub const fn arrow_up() -> crate::Icon { super::ALL[189] }
     /// The `arrow-up-0-1` icon.
     #[inline]
-    pub const fn arrow_up_0_1() -> crate::Icon { super::ALL[106] }
+    pub const fn arrow_up_0_1() -> crate::Icon { super::ALL[190] }
     /// The `arrow-up-1-0` icon.
     #[inline]
-    pub const fn arrow_up_1_0() -> crate::Icon { super::ALL[107] }
+    pub const fn arrow_up_1_0() -> crate::Icon { super::ALL[191] }
     /// The `arrow-up-a-z` icon.
     #[inline]
-    pub const fn arrow_up_a_z() -> crate::Icon { super::ALL[108] }
+    pub const fn arrow_up_a_z() -> crate::Icon { super::ALL[192] }
     /// The `arrow-up-down` icon.
     #[inline]
-    pub const fn arrow_up_down() -> crate::Icon { super::ALL[109] }
+    pub const fn arrow_up_down() -> crate::Icon { super::ALL[193] }
     /// The `arrow-up-from-dot` icon.
     #[inline]
-    pub const fn arrow_up_from_dot() -> crate::Icon { super::ALL[110] }
+    pub const fn arrow_up_from_dot() -> crate::Icon { super::ALL[194] }
     /// The `arrow-up-from-line` icon.
     #[inline]
-    pub const fn arrow_up_from_line() -> crate::Icon { super::ALL[111] }
+    pub const fn arrow_up_from_line() -> crate::Icon { super::ALL[195] }
     /// The `arrow-up-left` icon.
     #[inline]
-    pub const fn arrow_up_left() -> crate::Icon { super::ALL[112] }
+    pub const fn arrow_up_left() -> crate::Icon { super::ALL[196] }
     /// The `arrow-up-narrow-wide` icon.
     #[inline]
-    pub const fn arrow_up_narrow_wide() -> crate::Icon { super::ALL[113] }
+    pub const fn arrow_up_narrow_wide() -> crate::Icon { super::ALL[197] }
     /// The `arrow-up-right` icon.
     #[inline]
-    pub const fn arrow_up_right() -> crate::Icon { super::ALL[114] }
+    pub const fn arrow_up_right() -> crate::Icon { super::ALL[198] }
     /// The `arrow-up-to-line` icon.
     #[inline]
-    pub const fn arrow_up_to_line() -> crate::Icon { super::ALL[115] }
+    pub const fn arrow_up_to_line() -> crate::Icon { super::ALL[199] }
     /// The `arrow-up-wide-narrow` icon.
     #[inline]
-    pub const fn arrow_up_wide_narrow() -> crate::Icon { super::ALL[116] }
+    pub const fn arrow_up_wide_narrow() -> crate::Icon { super::ALL[200] }
     /// The `arrow-up-z-a` icon.
     #[inline]
-    pub const fn arrow_up_z_a() -> crate::Icon { super::ALL[117] }
+    pub const fn arrow_up_z_a() -> crate::Icon { super::ALL[201] }
     /// The `arrows-from-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn arrows_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[118] }
+    pub const fn arrows_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[202] }
     /// The `arrows-from-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn arrows_from_axis_dashed_vertical() -> crate::Icon { super::ALL[119] }
+    pub const fn arrows_from_axis_dashed_vertical() -> crate::Icon { super::ALL[203] }
     /// The `arrows-from-axis-horizontal` icon.
     #[inline]
-    pub const fn arrows_from_axis_horizontal() -> crate::Icon { super::ALL[120] }
+    pub const fn arrows_from_axis_horizontal() -> crate::Icon { super::ALL[204] }
     /// The `arrows-from-axis-vertical` icon.
     #[inline]
-    pub const fn arrows_from_axis_vertical() -> crate::Icon { super::ALL[121] }
+    pub const fn arrows_from_axis_vertical() -> crate::Icon { super::ALL[205] }
     /// The `arrows-to-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn arrows_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[122] }
+    pub const fn arrows_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[206] }
     /// The `arrows-to-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn arrows_to_axis_dashed_vertical() -> crate::Icon { super::ALL[123] }
+    pub const fn arrows_to_axis_dashed_vertical() -> crate::Icon { super::ALL[207] }
     /// The `arrows-to-axis-horizontal` icon.
     #[inline]
-    pub const fn arrows_to_axis_horizontal() -> crate::Icon { super::ALL[124] }
+    pub const fn arrows_to_axis_horizontal() -> crate::Icon { super::ALL[208] }
     /// The `arrows-to-axis-vertical` icon.
     #[inline]
-    pub const fn arrows_to_axis_vertical() -> crate::Icon { super::ALL[125] }
+    pub const fn arrows_to_axis_vertical() -> crate::Icon { super::ALL[209] }
     /// The `arrows-up-from-line` icon.
     #[inline]
-    pub const fn arrows_up_from_line() -> crate::Icon { super::ALL[126] }
+    pub const fn arrows_up_from_line() -> crate::Icon { super::ALL[210] }
+    /// The `artboard` icon.
+    #[inline]
+    pub const fn artboard() -> crate::Icon { super::ALL[211] }
+    /// The `article` icon.
+    #[inline]
+    pub const fn article() -> crate::Icon { super::ALL[212] }
+    /// The `aspect-ratio` icon.
+    #[inline]
+    pub const fn aspect_ratio() -> crate::Icon { super::ALL[213] }
     /// The `assembly` icon.
     #[inline]
-    pub const fn assembly() -> crate::Icon { super::ALL[127] }
+    pub const fn assembly() -> crate::Icon { super::ALL[214] }
     /// The `asset` icon.
     #[inline]
-    pub const fn asset() -> crate::Icon { super::ALL[128] }
+    pub const fn asset() -> crate::Icon { super::ALL[215] }
     /// The `asterisk` icon.
     #[inline]
-    pub const fn asterisk() -> crate::Icon { super::ALL[129] }
+    pub const fn asterisk() -> crate::Icon { super::ALL[216] }
     /// The `asterism` icon.
     #[inline]
-    pub const fn asterism() -> crate::Icon { super::ALL[130] }
+    pub const fn asterism() -> crate::Icon { super::ALL[217] }
     /// The `astroid` icon.
     #[inline]
-    pub const fn astroid() -> crate::Icon { super::ALL[131] }
+    pub const fn astroid() -> crate::Icon { super::ALL[218] }
     /// The `at-sign` icon.
     #[inline]
-    pub const fn at_sign() -> crate::Icon { super::ALL[132] }
+    pub const fn at_sign() -> crate::Icon { super::ALL[219] }
     /// The `atom` icon.
     #[inline]
-    pub const fn atom() -> crate::Icon { super::ALL[133] }
+    pub const fn atom() -> crate::Icon { super::ALL[220] }
     /// The `audio-lines` icon.
     #[inline]
-    pub const fn audio_lines() -> crate::Icon { super::ALL[134] }
+    pub const fn audio_lines() -> crate::Icon { super::ALL[221] }
     /// The `audio-lines-off` icon.
     #[inline]
-    pub const fn audio_lines_off() -> crate::Icon { super::ALL[135] }
+    pub const fn audio_lines_off() -> crate::Icon { super::ALL[222] }
     /// The `audio-lines-x` icon.
     #[inline]
-    pub const fn audio_lines_x() -> crate::Icon { super::ALL[136] }
+    pub const fn audio_lines_x() -> crate::Icon { super::ALL[223] }
     /// The `audio-waveform` icon.
     #[inline]
-    pub const fn audio_waveform() -> crate::Icon { super::ALL[137] }
+    pub const fn audio_waveform() -> crate::Icon { super::ALL[224] }
     /// The `automatic-gearbox` icon.
     #[inline]
-    pub const fn automatic_gearbox() -> crate::Icon { super::ALL[138] }
+    pub const fn automatic_gearbox() -> crate::Icon { super::ALL[225] }
     /// The `avocado` icon.
     #[inline]
-    pub const fn avocado() -> crate::Icon { super::ALL[139] }
+    pub const fn avocado() -> crate::Icon { super::ALL[226] }
     /// The `award` icon.
     #[inline]
-    pub const fn award() -> crate::Icon { super::ALL[140] }
+    pub const fn award() -> crate::Icon { super::ALL[227] }
     /// The `axe` icon.
     #[inline]
-    pub const fn axe() -> crate::Icon { super::ALL[141] }
+    pub const fn axe() -> crate::Icon { super::ALL[228] }
     /// The `axis-3d` icon.
     #[inline]
-    pub const fn axis_3d() -> crate::Icon { super::ALL[142] }
+    pub const fn axis_3d() -> crate::Icon { super::ALL[229] }
     /// The `azerbaijani-manat` icon.
     #[inline]
-    pub const fn azerbaijani_manat() -> crate::Icon { super::ALL[143] }
+    pub const fn azerbaijani_manat() -> crate::Icon { super::ALL[230] }
     /// The `baby` icon.
     #[inline]
-    pub const fn baby() -> crate::Icon { super::ALL[144] }
+    pub const fn baby() -> crate::Icon { super::ALL[231] }
     /// The `baby-bottle` icon.
     #[inline]
-    pub const fn baby_bottle() -> crate::Icon { super::ALL[145] }
+    pub const fn baby_bottle() -> crate::Icon { super::ALL[232] }
     /// The `baby-carriage` icon.
     #[inline]
-    pub const fn baby_carriage() -> crate::Icon { super::ALL[146] }
+    pub const fn baby_carriage() -> crate::Icon { super::ALL[233] }
+    /// The `background` icon.
+    #[inline]
+    pub const fn background() -> crate::Icon { super::ALL[234] }
     /// The `backhoe` icon.
     #[inline]
-    pub const fn backhoe() -> crate::Icon { super::ALL[147] }
+    pub const fn backhoe() -> crate::Icon { super::ALL[235] }
     /// The `backpack` icon.
     #[inline]
-    pub const fn backpack() -> crate::Icon { super::ALL[148] }
+    pub const fn backpack() -> crate::Icon { super::ALL[236] }
     /// The `bacon` icon.
     #[inline]
-    pub const fn bacon() -> crate::Icon { super::ALL[149] }
+    pub const fn bacon() -> crate::Icon { super::ALL[237] }
     /// The `badge` icon.
     #[inline]
-    pub const fn badge() -> crate::Icon { super::ALL[150] }
+    pub const fn badge() -> crate::Icon { super::ALL[238] }
     /// The `badge-cent` icon.
     #[inline]
-    pub const fn badge_cent() -> crate::Icon { super::ALL[151] }
+    pub const fn badge_cent() -> crate::Icon { super::ALL[239] }
     /// The `badge-check` icon.
     #[inline]
-    pub const fn badge_check() -> crate::Icon { super::ALL[152] }
+    pub const fn badge_check() -> crate::Icon { super::ALL[240] }
     /// The `badge-dollar-sign` icon.
     #[inline]
-    pub const fn badge_dollar_sign() -> crate::Icon { super::ALL[153] }
+    pub const fn badge_dollar_sign() -> crate::Icon { super::ALL[241] }
     /// The `badge-euro` icon.
     #[inline]
-    pub const fn badge_euro() -> crate::Icon { super::ALL[154] }
+    pub const fn badge_euro() -> crate::Icon { super::ALL[242] }
     /// The `badge-exclamation-point` icon.
     #[inline]
-    pub const fn badge_exclamation_point() -> crate::Icon { super::ALL[155] }
+    pub const fn badge_exclamation_point() -> crate::Icon { super::ALL[243] }
     /// The `badge-indian-rupee` icon.
     #[inline]
-    pub const fn badge_indian_rupee() -> crate::Icon { super::ALL[156] }
+    pub const fn badge_indian_rupee() -> crate::Icon { super::ALL[244] }
     /// The `badge-info` icon.
     #[inline]
-    pub const fn badge_info() -> crate::Icon { super::ALL[157] }
+    pub const fn badge_info() -> crate::Icon { super::ALL[245] }
     /// The `badge-japanese-yen` icon.
     #[inline]
-    pub const fn badge_japanese_yen() -> crate::Icon { super::ALL[158] }
+    pub const fn badge_japanese_yen() -> crate::Icon { super::ALL[246] }
     /// The `badge-minus` icon.
     #[inline]
-    pub const fn badge_minus() -> crate::Icon { super::ALL[159] }
+    pub const fn badge_minus() -> crate::Icon { super::ALL[247] }
     /// The `badge-percent` icon.
     #[inline]
-    pub const fn badge_percent() -> crate::Icon { super::ALL[160] }
+    pub const fn badge_percent() -> crate::Icon { super::ALL[248] }
     /// The `badge-plus` icon.
     #[inline]
-    pub const fn badge_plus() -> crate::Icon { super::ALL[161] }
+    pub const fn badge_plus() -> crate::Icon { super::ALL[249] }
     /// The `badge-pound-sterling` icon.
     #[inline]
-    pub const fn badge_pound_sterling() -> crate::Icon { super::ALL[162] }
+    pub const fn badge_pound_sterling() -> crate::Icon { super::ALL[250] }
     /// The `badge-question-mark` icon.
     #[inline]
-    pub const fn badge_question_mark() -> crate::Icon { super::ALL[163] }
+    pub const fn badge_question_mark() -> crate::Icon { super::ALL[251] }
     /// The `badge-russian-ruble` icon.
     #[inline]
-    pub const fn badge_russian_ruble() -> crate::Icon { super::ALL[164] }
+    pub const fn badge_russian_ruble() -> crate::Icon { super::ALL[252] }
     /// The `badge-swiss-franc` icon.
     #[inline]
-    pub const fn badge_swiss_franc() -> crate::Icon { super::ALL[165] }
+    pub const fn badge_swiss_franc() -> crate::Icon { super::ALL[253] }
     /// The `badge-turkish-lira` icon.
     #[inline]
-    pub const fn badge_turkish_lira() -> crate::Icon { super::ALL[166] }
+    pub const fn badge_turkish_lira() -> crate::Icon { super::ALL[254] }
     /// The `badge-x` icon.
     #[inline]
-    pub const fn badge_x() -> crate::Icon { super::ALL[167] }
+    pub const fn badge_x() -> crate::Icon { super::ALL[255] }
     /// The `baggage-claim` icon.
     #[inline]
-    pub const fn baggage_claim() -> crate::Icon { super::ALL[168] }
+    pub const fn baggage_claim() -> crate::Icon { super::ALL[256] }
     /// The `baguette` icon.
     #[inline]
-    pub const fn baguette() -> crate::Icon { super::ALL[169] }
+    pub const fn baguette() -> crate::Icon { super::ALL[257] }
     /// The `ball-american-football` icon.
     #[inline]
-    pub const fn ball_american_football() -> crate::Icon { super::ALL[170] }
+    pub const fn ball_american_football() -> crate::Icon { super::ALL[258] }
     /// The `ball-baseball` icon.
     #[inline]
-    pub const fn ball_baseball() -> crate::Icon { super::ALL[171] }
+    pub const fn ball_baseball() -> crate::Icon { super::ALL[259] }
     /// The `ball-basketball` icon.
     #[inline]
-    pub const fn ball_basketball() -> crate::Icon { super::ALL[172] }
+    pub const fn ball_basketball() -> crate::Icon { super::ALL[260] }
     /// The `ball-bowling` icon.
     #[inline]
-    pub const fn ball_bowling() -> crate::Icon { super::ALL[173] }
+    pub const fn ball_bowling() -> crate::Icon { super::ALL[261] }
     /// The `ball-football` icon.
     #[inline]
-    pub const fn ball_football() -> crate::Icon { super::ALL[174] }
+    pub const fn ball_football() -> crate::Icon { super::ALL[262] }
     /// The `ball-tennis` icon.
     #[inline]
-    pub const fn ball_tennis() -> crate::Icon { super::ALL[175] }
+    pub const fn ball_tennis() -> crate::Icon { super::ALL[263] }
     /// The `ball-volleyball` icon.
     #[inline]
-    pub const fn ball_volleyball() -> crate::Icon { super::ALL[176] }
+    pub const fn ball_volleyball() -> crate::Icon { super::ALL[264] }
     /// The `ball-wave` icon.
     #[inline]
-    pub const fn ball_wave() -> crate::Icon { super::ALL[177] }
+    pub const fn ball_wave() -> crate::Icon { super::ALL[265] }
     /// The `balloon` icon.
     #[inline]
-    pub const fn balloon() -> crate::Icon { super::ALL[178] }
+    pub const fn balloon() -> crate::Icon { super::ALL[266] }
     /// The `ban` icon.
     #[inline]
-    pub const fn ban() -> crate::Icon { super::ALL[179] }
+    pub const fn ban() -> crate::Icon { super::ALL[267] }
     /// The `banana` icon.
     #[inline]
-    pub const fn banana() -> crate::Icon { super::ALL[180] }
+    pub const fn banana() -> crate::Icon { super::ALL[268] }
     /// The `bandage` icon.
     #[inline]
-    pub const fn bandage() -> crate::Icon { super::ALL[181] }
+    pub const fn bandage() -> crate::Icon { super::ALL[269] }
     /// The `bangladeshi-taka` icon.
     #[inline]
-    pub const fn bangladeshi_taka() -> crate::Icon { super::ALL[182] }
+    pub const fn bangladeshi_taka() -> crate::Icon { super::ALL[270] }
     /// The `banknote` icon.
     #[inline]
-    pub const fn banknote() -> crate::Icon { super::ALL[183] }
+    pub const fn banknote() -> crate::Icon { super::ALL[271] }
     /// The `banknote-arrow-down` icon.
     #[inline]
-    pub const fn banknote_arrow_down() -> crate::Icon { super::ALL[184] }
+    pub const fn banknote_arrow_down() -> crate::Icon { super::ALL[272] }
     /// The `banknote-arrow-up` icon.
     #[inline]
-    pub const fn banknote_arrow_up() -> crate::Icon { super::ALL[185] }
+    pub const fn banknote_arrow_up() -> crate::Icon { super::ALL[273] }
     /// The `banknote-check` icon.
     #[inline]
-    pub const fn banknote_check() -> crate::Icon { super::ALL[186] }
+    pub const fn banknote_check() -> crate::Icon { super::ALL[274] }
     /// The `banknote-x` icon.
     #[inline]
-    pub const fn banknote_x() -> crate::Icon { super::ALL[187] }
+    pub const fn banknote_x() -> crate::Icon { super::ALL[275] }
     /// The `barbell` icon.
     #[inline]
-    pub const fn barbell() -> crate::Icon { super::ALL[188] }
+    pub const fn barbell() -> crate::Icon { super::ALL[276] }
     /// The `barcode` icon.
     #[inline]
-    pub const fn barcode() -> crate::Icon { super::ALL[189] }
+    pub const fn barcode() -> crate::Icon { super::ALL[277] }
     /// The `barrel` icon.
     #[inline]
-    pub const fn barrel() -> crate::Icon { super::ALL[190] }
+    pub const fn barrel() -> crate::Icon { super::ALL[278] }
+    /// The `barrier-block` icon.
+    #[inline]
+    pub const fn barrier_block() -> crate::Icon { super::ALL[279] }
     /// The `baseline` icon.
     #[inline]
-    pub const fn baseline() -> crate::Icon { super::ALL[191] }
+    pub const fn baseline() -> crate::Icon { super::ALL[280] }
     /// The `bat` icon.
     #[inline]
-    pub const fn bat() -> crate::Icon { super::ALL[192] }
+    pub const fn bat() -> crate::Icon { super::ALL[281] }
     /// The `bath` icon.
     #[inline]
-    pub const fn bath() -> crate::Icon { super::ALL[193] }
+    pub const fn bath() -> crate::Icon { super::ALL[282] }
     /// The `battery` icon.
     #[inline]
-    pub const fn battery() -> crate::Icon { super::ALL[194] }
+    pub const fn battery() -> crate::Icon { super::ALL[283] }
     /// The `battery-automotive` icon.
     #[inline]
-    pub const fn battery_automotive() -> crate::Icon { super::ALL[195] }
+    pub const fn battery_automotive() -> crate::Icon { super::ALL[284] }
     /// The `battery-charging` icon.
     #[inline]
-    pub const fn battery_charging() -> crate::Icon { super::ALL[196] }
+    pub const fn battery_charging() -> crate::Icon { super::ALL[285] }
+    /// The `battery-eco` icon.
+    #[inline]
+    pub const fn battery_eco() -> crate::Icon { super::ALL[286] }
+    /// The `battery-exclamation` icon.
+    #[inline]
+    pub const fn battery_exclamation() -> crate::Icon { super::ALL[287] }
     /// The `battery-exclamation-point` icon.
     #[inline]
-    pub const fn battery_exclamation_point() -> crate::Icon { super::ALL[197] }
+    pub const fn battery_exclamation_point() -> crate::Icon { super::ALL[288] }
     /// The `battery-full` icon.
     #[inline]
-    pub const fn battery_full() -> crate::Icon { super::ALL[198] }
+    pub const fn battery_full() -> crate::Icon { super::ALL[289] }
     /// The `battery-low` icon.
     #[inline]
-    pub const fn battery_low() -> crate::Icon { super::ALL[199] }
+    pub const fn battery_low() -> crate::Icon { super::ALL[290] }
     /// The `battery-medium` icon.
     #[inline]
-    pub const fn battery_medium() -> crate::Icon { super::ALL[200] }
+    pub const fn battery_medium() -> crate::Icon { super::ALL[291] }
     /// The `battery-plus` icon.
     #[inline]
-    pub const fn battery_plus() -> crate::Icon { super::ALL[201] }
+    pub const fn battery_plus() -> crate::Icon { super::ALL[292] }
+    /// The `battery-spark` icon.
+    #[inline]
+    pub const fn battery_spark() -> crate::Icon { super::ALL[293] }
+    /// The `battery-vertical` icon.
+    #[inline]
+    pub const fn battery_vertical() -> crate::Icon { super::ALL[294] }
+    /// The `battery-vertical-charging` icon.
+    #[inline]
+    pub const fn battery_vertical_charging() -> crate::Icon { super::ALL[295] }
+    /// The `battery-vertical-eco` icon.
+    #[inline]
+    pub const fn battery_vertical_eco() -> crate::Icon { super::ALL[296] }
+    /// The `battery-vertical-exclamation` icon.
+    #[inline]
+    pub const fn battery_vertical_exclamation() -> crate::Icon { super::ALL[297] }
+    /// The `beach` icon.
+    #[inline]
+    pub const fn beach() -> crate::Icon { super::ALL[298] }
+    /// The `beach-bag` icon.
+    #[inline]
+    pub const fn beach_bag() -> crate::Icon { super::ALL[299] }
     /// The `beaker` icon.
     #[inline]
-    pub const fn beaker() -> crate::Icon { super::ALL[202] }
+    pub const fn beaker() -> crate::Icon { super::ALL[300] }
     /// The `bean` icon.
     #[inline]
-    pub const fn bean() -> crate::Icon { super::ALL[203] }
+    pub const fn bean() -> crate::Icon { super::ALL[301] }
     /// The `bean-off` icon.
     #[inline]
-    pub const fn bean_off() -> crate::Icon { super::ALL[204] }
+    pub const fn bean_off() -> crate::Icon { super::ALL[302] }
     /// The `bed` icon.
     #[inline]
-    pub const fn bed() -> crate::Icon { super::ALL[205] }
+    pub const fn bed() -> crate::Icon { super::ALL[303] }
     /// The `bed-double` icon.
     #[inline]
-    pub const fn bed_double() -> crate::Icon { super::ALL[206] }
+    pub const fn bed_double() -> crate::Icon { super::ALL[304] }
     /// The `bed-flat` icon.
     #[inline]
-    pub const fn bed_flat() -> crate::Icon { super::ALL[207] }
+    pub const fn bed_flat() -> crate::Icon { super::ALL[305] }
+    /// The `bed-pin` icon.
+    #[inline]
+    pub const fn bed_pin() -> crate::Icon { super::ALL[306] }
     /// The `bed-single` icon.
     #[inline]
-    pub const fn bed_single() -> crate::Icon { super::ALL[208] }
+    pub const fn bed_single() -> crate::Icon { super::ALL[307] }
     /// The `beef` icon.
     #[inline]
-    pub const fn beef() -> crate::Icon { super::ALL[209] }
+    pub const fn beef() -> crate::Icon { super::ALL[308] }
     /// The `beef-off` icon.
     #[inline]
-    pub const fn beef_off() -> crate::Icon { super::ALL[210] }
+    pub const fn beef_off() -> crate::Icon { super::ALL[309] }
     /// The `beer` icon.
     #[inline]
-    pub const fn beer() -> crate::Icon { super::ALL[211] }
+    pub const fn beer() -> crate::Icon { super::ALL[310] }
     /// The `beer-off` icon.
     #[inline]
-    pub const fn beer_off() -> crate::Icon { super::ALL[212] }
+    pub const fn beer_off() -> crate::Icon { super::ALL[311] }
     /// The `belarusian-ruble` icon.
     #[inline]
-    pub const fn belarusian_ruble() -> crate::Icon { super::ALL[213] }
+    pub const fn belarusian_ruble() -> crate::Icon { super::ALL[312] }
     /// The `bell` icon.
     #[inline]
-    pub const fn bell() -> crate::Icon { super::ALL[214] }
+    pub const fn bell() -> crate::Icon { super::ALL[313] }
     /// The `bell-check` icon.
     #[inline]
-    pub const fn bell_check() -> crate::Icon { super::ALL[215] }
+    pub const fn bell_check() -> crate::Icon { super::ALL[314] }
     /// The `bell-dot` icon.
     #[inline]
-    pub const fn bell_dot() -> crate::Icon { super::ALL[216] }
+    pub const fn bell_dot() -> crate::Icon { super::ALL[315] }
     /// The `bell-electric` icon.
     #[inline]
-    pub const fn bell_electric() -> crate::Icon { super::ALL[217] }
+    pub const fn bell_electric() -> crate::Icon { super::ALL[316] }
     /// The `bell-minus` icon.
     #[inline]
-    pub const fn bell_minus() -> crate::Icon { super::ALL[218] }
+    pub const fn bell_minus() -> crate::Icon { super::ALL[317] }
     /// The `bell-off` icon.
     #[inline]
-    pub const fn bell_off() -> crate::Icon { super::ALL[219] }
+    pub const fn bell_off() -> crate::Icon { super::ALL[318] }
     /// The `bell-plus` icon.
     #[inline]
-    pub const fn bell_plus() -> crate::Icon { super::ALL[220] }
+    pub const fn bell_plus() -> crate::Icon { super::ALL[319] }
     /// The `bell-ring` icon.
     #[inline]
-    pub const fn bell_ring() -> crate::Icon { super::ALL[221] }
+    pub const fn bell_ring() -> crate::Icon { super::ALL[320] }
     /// The `bell-school` icon.
     #[inline]
-    pub const fn bell_school() -> crate::Icon { super::ALL[222] }
+    pub const fn bell_school() -> crate::Icon { super::ALL[321] }
     /// The `between-horizontal-end` icon.
     #[inline]
-    pub const fn between_horizontal_end() -> crate::Icon { super::ALL[223] }
+    pub const fn between_horizontal_end() -> crate::Icon { super::ALL[322] }
     /// The `between-horizontal-start` icon.
     #[inline]
-    pub const fn between_horizontal_start() -> crate::Icon { super::ALL[224] }
+    pub const fn between_horizontal_start() -> crate::Icon { super::ALL[323] }
     /// The `between-vertical-end` icon.
     #[inline]
-    pub const fn between_vertical_end() -> crate::Icon { super::ALL[225] }
+    pub const fn between_vertical_end() -> crate::Icon { super::ALL[324] }
     /// The `between-vertical-start` icon.
     #[inline]
-    pub const fn between_vertical_start() -> crate::Icon { super::ALL[226] }
+    pub const fn between_vertical_start() -> crate::Icon { super::ALL[325] }
     /// The `biceps-flexed` icon.
     #[inline]
-    pub const fn biceps_flexed() -> crate::Icon { super::ALL[227] }
+    pub const fn biceps_flexed() -> crate::Icon { super::ALL[326] }
     /// The `bike` icon.
     #[inline]
-    pub const fn bike() -> crate::Icon { super::ALL[228] }
+    pub const fn bike() -> crate::Icon { super::ALL[327] }
     /// The `binary` icon.
     #[inline]
-    pub const fn binary() -> crate::Icon { super::ALL[229] }
+    pub const fn binary() -> crate::Icon { super::ALL[328] }
     /// The `binary-tree` icon.
     #[inline]
-    pub const fn binary_tree() -> crate::Icon { super::ALL[230] }
+    pub const fn binary_tree() -> crate::Icon { super::ALL[329] }
     /// The `binoculars` icon.
     #[inline]
-    pub const fn binoculars() -> crate::Icon { super::ALL[231] }
+    pub const fn binoculars() -> crate::Icon { super::ALL[330] }
     /// The `biohazard` icon.
     #[inline]
-    pub const fn biohazard() -> crate::Icon { super::ALL[232] }
+    pub const fn biohazard() -> crate::Icon { super::ALL[331] }
     /// The `bird` icon.
     #[inline]
-    pub const fn bird() -> crate::Icon { super::ALL[233] }
+    pub const fn bird() -> crate::Icon { super::ALL[332] }
     /// The `birdhouse` icon.
     #[inline]
-    pub const fn birdhouse() -> crate::Icon { super::ALL[234] }
+    pub const fn birdhouse() -> crate::Icon { super::ALL[333] }
     /// The `bitcoin` icon.
     #[inline]
-    pub const fn bitcoin() -> crate::Icon { super::ALL[235] }
+    pub const fn bitcoin() -> crate::Icon { super::ALL[334] }
+    /// The `blade` icon.
+    #[inline]
+    pub const fn blade() -> crate::Icon { super::ALL[335] }
     /// The `blend` icon.
     #[inline]
-    pub const fn blend() -> crate::Icon { super::ALL[236] }
+    pub const fn blend() -> crate::Icon { super::ALL[336] }
+    /// The `blend-mode` icon.
+    #[inline]
+    pub const fn blend_mode() -> crate::Icon { super::ALL[337] }
     /// The `blender` icon.
     #[inline]
-    pub const fn blender() -> crate::Icon { super::ALL[237] }
+    pub const fn blender() -> crate::Icon { super::ALL[338] }
     /// The `blind` icon.
     #[inline]
-    pub const fn blind() -> crate::Icon { super::ALL[238] }
+    pub const fn blind() -> crate::Icon { super::ALL[339] }
     /// The `blinds` icon.
     #[inline]
-    pub const fn blinds() -> crate::Icon { super::ALL[239] }
+    pub const fn blinds() -> crate::Icon { super::ALL[340] }
     /// The `blocks` icon.
     #[inline]
-    pub const fn blocks() -> crate::Icon { super::ALL[240] }
+    pub const fn blocks() -> crate::Icon { super::ALL[341] }
     /// The `bluetooth` icon.
     #[inline]
-    pub const fn bluetooth() -> crate::Icon { super::ALL[241] }
+    pub const fn bluetooth() -> crate::Icon { super::ALL[342] }
     /// The `bluetooth-connected` icon.
     #[inline]
-    pub const fn bluetooth_connected() -> crate::Icon { super::ALL[242] }
+    pub const fn bluetooth_connected() -> crate::Icon { super::ALL[343] }
     /// The `bluetooth-off` icon.
     #[inline]
-    pub const fn bluetooth_off() -> crate::Icon { super::ALL[243] }
+    pub const fn bluetooth_off() -> crate::Icon { super::ALL[344] }
     /// The `bluetooth-searching` icon.
     #[inline]
-    pub const fn bluetooth_searching() -> crate::Icon { super::ALL[244] }
+    pub const fn bluetooth_searching() -> crate::Icon { super::ALL[345] }
+    /// The `bluetooth-x` icon.
+    #[inline]
+    pub const fn bluetooth_x() -> crate::Icon { super::ALL[346] }
+    /// The `blur` icon.
+    #[inline]
+    pub const fn blur() -> crate::Icon { super::ALL[347] }
     /// The `bolt` icon.
     #[inline]
-    pub const fn bolt() -> crate::Icon { super::ALL[245] }
+    pub const fn bolt() -> crate::Icon { super::ALL[348] }
     /// The `bomb` icon.
     #[inline]
-    pub const fn bomb() -> crate::Icon { super::ALL[246] }
+    pub const fn bomb() -> crate::Icon { super::ALL[349] }
     /// The `bone` icon.
     #[inline]
-    pub const fn bone() -> crate::Icon { super::ALL[247] }
+    pub const fn bone() -> crate::Icon { super::ALL[350] }
     /// The `bone-fracture` icon.
     #[inline]
-    pub const fn bone_fracture() -> crate::Icon { super::ALL[248] }
+    pub const fn bone_fracture() -> crate::Icon { super::ALL[351] }
+    /// The `bong` icon.
+    #[inline]
+    pub const fn bong() -> crate::Icon { super::ALL[352] }
     /// The `book` icon.
     #[inline]
-    pub const fn book() -> crate::Icon { super::ALL[249] }
+    pub const fn book() -> crate::Icon { super::ALL[353] }
     /// The `book-a` icon.
     #[inline]
-    pub const fn book_a() -> crate::Icon { super::ALL[250] }
+    pub const fn book_a() -> crate::Icon { super::ALL[354] }
     /// The `book-audio` icon.
     #[inline]
-    pub const fn book_audio() -> crate::Icon { super::ALL[251] }
+    pub const fn book_audio() -> crate::Icon { super::ALL[355] }
     /// The `book-bookmark` icon.
     #[inline]
-    pub const fn book_bookmark() -> crate::Icon { super::ALL[252] }
+    pub const fn book_bookmark() -> crate::Icon { super::ALL[356] }
     /// The `book-check` icon.
     #[inline]
-    pub const fn book_check() -> crate::Icon { super::ALL[253] }
+    pub const fn book_check() -> crate::Icon { super::ALL[357] }
+    /// The `book-clone` icon.
+    #[inline]
+    pub const fn book_clone() -> crate::Icon { super::ALL[358] }
     /// The `book-copy` icon.
     #[inline]
-    pub const fn book_copy() -> crate::Icon { super::ALL[254] }
+    pub const fn book_copy() -> crate::Icon { super::ALL[359] }
     /// The `book-dashed` icon.
     #[inline]
-    pub const fn book_dashed() -> crate::Icon { super::ALL[255] }
+    pub const fn book_dashed() -> crate::Icon { super::ALL[360] }
     /// The `book-down` icon.
     #[inline]
-    pub const fn book_down() -> crate::Icon { super::ALL[256] }
+    pub const fn book_down() -> crate::Icon { super::ALL[361] }
+    /// The `book-download` icon.
+    #[inline]
+    pub const fn book_download() -> crate::Icon { super::ALL[362] }
     /// The `book-exclamation-point` icon.
     #[inline]
-    pub const fn book_exclamation_point() -> crate::Icon { super::ALL[257] }
+    pub const fn book_exclamation_point() -> crate::Icon { super::ALL[363] }
     /// The `book-headphones` icon.
     #[inline]
-    pub const fn book_headphones() -> crate::Icon { super::ALL[258] }
+    pub const fn book_headphones() -> crate::Icon { super::ALL[364] }
     /// The `book-heart` icon.
     #[inline]
-    pub const fn book_heart() -> crate::Icon { super::ALL[259] }
+    pub const fn book_heart() -> crate::Icon { super::ALL[365] }
     /// The `book-image` icon.
     #[inline]
-    pub const fn book_image() -> crate::Icon { super::ALL[260] }
+    pub const fn book_image() -> crate::Icon { super::ALL[366] }
     /// The `book-key` icon.
     #[inline]
-    pub const fn book_key() -> crate::Icon { super::ALL[261] }
+    pub const fn book_key() -> crate::Icon { super::ALL[367] }
     /// The `book-lock` icon.
     #[inline]
-    pub const fn book_lock() -> crate::Icon { super::ALL[262] }
+    pub const fn book_lock() -> crate::Icon { super::ALL[368] }
     /// The `book-minus` icon.
     #[inline]
-    pub const fn book_minus() -> crate::Icon { super::ALL[263] }
+    pub const fn book_minus() -> crate::Icon { super::ALL[369] }
     /// The `book-open` icon.
     #[inline]
-    pub const fn book_open() -> crate::Icon { super::ALL[264] }
+    pub const fn book_open() -> crate::Icon { super::ALL[370] }
     /// The `book-open-check` icon.
     #[inline]
-    pub const fn book_open_check() -> crate::Icon { super::ALL[265] }
+    pub const fn book_open_check() -> crate::Icon { super::ALL[371] }
     /// The `book-open-text` icon.
     #[inline]
-    pub const fn book_open_text() -> crate::Icon { super::ALL[266] }
+    pub const fn book_open_text() -> crate::Icon { super::ALL[372] }
     /// The `book-plus` icon.
     #[inline]
-    pub const fn book_plus() -> crate::Icon { super::ALL[267] }
+    pub const fn book_plus() -> crate::Icon { super::ALL[373] }
     /// The `book-search` icon.
     #[inline]
-    pub const fn book_search() -> crate::Icon { super::ALL[268] }
+    pub const fn book_search() -> crate::Icon { super::ALL[374] }
     /// The `book-text` icon.
     #[inline]
-    pub const fn book_text() -> crate::Icon { super::ALL[269] }
+    pub const fn book_text() -> crate::Icon { super::ALL[375] }
     /// The `book-type` icon.
     #[inline]
-    pub const fn book_type() -> crate::Icon { super::ALL[270] }
+    pub const fn book_type() -> crate::Icon { super::ALL[376] }
     /// The `book-up` icon.
     #[inline]
-    pub const fn book_up() -> crate::Icon { super::ALL[271] }
+    pub const fn book_up() -> crate::Icon { super::ALL[377] }
     /// The `book-up-2` icon.
     #[inline]
-    pub const fn book_up_2() -> crate::Icon { super::ALL[272] }
+    pub const fn book_up_2() -> crate::Icon { super::ALL[378] }
+    /// The `book-upload` icon.
+    #[inline]
+    pub const fn book_upload() -> crate::Icon { super::ALL[379] }
     /// The `book-user` icon.
     #[inline]
-    pub const fn book_user() -> crate::Icon { super::ALL[273] }
+    pub const fn book_user() -> crate::Icon { super::ALL[380] }
     /// The `book-x` icon.
     #[inline]
-    pub const fn book_x() -> crate::Icon { super::ALL[274] }
+    pub const fn book_x() -> crate::Icon { super::ALL[381] }
     /// The `bookmark` icon.
     #[inline]
-    pub const fn bookmark() -> crate::Icon { super::ALL[275] }
+    pub const fn bookmark() -> crate::Icon { super::ALL[382] }
+    /// The `bookmark-ai` icon.
+    #[inline]
+    pub const fn bookmark_ai() -> crate::Icon { super::ALL[383] }
+    /// The `bookmark-bolt` icon.
+    #[inline]
+    pub const fn bookmark_bolt() -> crate::Icon { super::ALL[384] }
+    /// The `bookmark-cancel` icon.
+    #[inline]
+    pub const fn bookmark_cancel() -> crate::Icon { super::ALL[385] }
     /// The `bookmark-check` icon.
     #[inline]
-    pub const fn bookmark_check() -> crate::Icon { super::ALL[276] }
+    pub const fn bookmark_check() -> crate::Icon { super::ALL[386] }
+    /// The `bookmark-code` icon.
+    #[inline]
+    pub const fn bookmark_code() -> crate::Icon { super::ALL[387] }
+    /// The `bookmark-cog` icon.
+    #[inline]
+    pub const fn bookmark_cog() -> crate::Icon { super::ALL[388] }
+    /// The `bookmark-dollar` icon.
+    #[inline]
+    pub const fn bookmark_dollar() -> crate::Icon { super::ALL[389] }
+    /// The `bookmark-down` icon.
+    #[inline]
+    pub const fn bookmark_down() -> crate::Icon { super::ALL[390] }
+    /// The `bookmark-edit` icon.
+    #[inline]
+    pub const fn bookmark_edit() -> crate::Icon { super::ALL[391] }
+    /// The `bookmark-exclamation` icon.
+    #[inline]
+    pub const fn bookmark_exclamation() -> crate::Icon { super::ALL[392] }
     /// The `bookmark-filled` icon.
     #[inline]
-    pub const fn bookmark_filled() -> crate::Icon { super::ALL[277] }
+    pub const fn bookmark_filled() -> crate::Icon { super::ALL[393] }
+    /// The `bookmark-heart` icon.
+    #[inline]
+    pub const fn bookmark_heart() -> crate::Icon { super::ALL[394] }
     /// The `bookmark-minus` icon.
     #[inline]
-    pub const fn bookmark_minus() -> crate::Icon { super::ALL[278] }
+    pub const fn bookmark_minus() -> crate::Icon { super::ALL[395] }
     /// The `bookmark-off` icon.
     #[inline]
-    pub const fn bookmark_off() -> crate::Icon { super::ALL[279] }
+    pub const fn bookmark_off() -> crate::Icon { super::ALL[396] }
+    /// The `bookmark-pause` icon.
+    #[inline]
+    pub const fn bookmark_pause() -> crate::Icon { super::ALL[397] }
+    /// The `bookmark-pin` icon.
+    #[inline]
+    pub const fn bookmark_pin() -> crate::Icon { super::ALL[398] }
     /// The `bookmark-plus` icon.
     #[inline]
-    pub const fn bookmark_plus() -> crate::Icon { super::ALL[280] }
+    pub const fn bookmark_plus() -> crate::Icon { super::ALL[399] }
+    /// The `bookmark-question` icon.
+    #[inline]
+    pub const fn bookmark_question() -> crate::Icon { super::ALL[400] }
+    /// The `bookmark-search` icon.
+    #[inline]
+    pub const fn bookmark_search() -> crate::Icon { super::ALL[401] }
+    /// The `bookmark-share` icon.
+    #[inline]
+    pub const fn bookmark_share() -> crate::Icon { super::ALL[402] }
+    /// The `bookmark-star` icon.
+    #[inline]
+    pub const fn bookmark_star() -> crate::Icon { super::ALL[403] }
+    /// The `bookmark-up` icon.
+    #[inline]
+    pub const fn bookmark_up() -> crate::Icon { super::ALL[404] }
     /// The `bookmark-x` icon.
     #[inline]
-    pub const fn bookmark_x() -> crate::Icon { super::ALL[281] }
+    pub const fn bookmark_x() -> crate::Icon { super::ALL[405] }
+    /// The `bookmarks` icon.
+    #[inline]
+    pub const fn bookmarks() -> crate::Icon { super::ALL[406] }
+    /// The `books` icon.
+    #[inline]
+    pub const fn books() -> crate::Icon { super::ALL[407] }
+    /// The `boom` icon.
+    #[inline]
+    pub const fn boom() -> crate::Icon { super::ALL[408] }
     /// The `boom-box` icon.
     #[inline]
-    pub const fn boom_box() -> crate::Icon { super::ALL[282] }
+    pub const fn boom_box() -> crate::Icon { super::ALL[409] }
+    /// The `border-all` icon.
+    #[inline]
+    pub const fn border_all() -> crate::Icon { super::ALL[410] }
+    /// The `border-bottom` icon.
+    #[inline]
+    pub const fn border_bottom() -> crate::Icon { super::ALL[411] }
+    /// The `border-bottom-plus` icon.
+    #[inline]
+    pub const fn border_bottom_plus() -> crate::Icon { super::ALL[412] }
+    /// The `border-corner-ios` icon.
+    #[inline]
+    pub const fn border_corner_ios() -> crate::Icon { super::ALL[413] }
+    /// The `border-corner-pill` icon.
+    #[inline]
+    pub const fn border_corner_pill() -> crate::Icon { super::ALL[414] }
+    /// The `border-corner-rounded` icon.
+    #[inline]
+    pub const fn border_corner_rounded() -> crate::Icon { super::ALL[415] }
+    /// The `border-corner-square` icon.
+    #[inline]
+    pub const fn border_corner_square() -> crate::Icon { super::ALL[416] }
+    /// The `border-corners` icon.
+    #[inline]
+    pub const fn border_corners() -> crate::Icon { super::ALL[417] }
+    /// The `border-horizontal` icon.
+    #[inline]
+    pub const fn border_horizontal() -> crate::Icon { super::ALL[418] }
+    /// The `border-inner` icon.
+    #[inline]
+    pub const fn border_inner() -> crate::Icon { super::ALL[419] }
+    /// The `border-left` icon.
+    #[inline]
+    pub const fn border_left() -> crate::Icon { super::ALL[420] }
+    /// The `border-left-plus` icon.
+    #[inline]
+    pub const fn border_left_plus() -> crate::Icon { super::ALL[421] }
+    /// The `border-none` icon.
+    #[inline]
+    pub const fn border_none() -> crate::Icon { super::ALL[422] }
+    /// The `border-outer` icon.
+    #[inline]
+    pub const fn border_outer() -> crate::Icon { super::ALL[423] }
+    /// The `border-radius` icon.
+    #[inline]
+    pub const fn border_radius() -> crate::Icon { super::ALL[424] }
+    /// The `border-right` icon.
+    #[inline]
+    pub const fn border_right() -> crate::Icon { super::ALL[425] }
+    /// The `border-right-plus` icon.
+    #[inline]
+    pub const fn border_right_plus() -> crate::Icon { super::ALL[426] }
+    /// The `border-sides` icon.
+    #[inline]
+    pub const fn border_sides() -> crate::Icon { super::ALL[427] }
     /// The `bot` icon.
     #[inline]
-    pub const fn bot() -> crate::Icon { super::ALL[283] }
+    pub const fn bot() -> crate::Icon { super::ALL[428] }
     /// The `bot-check` icon.
     #[inline]
-    pub const fn bot_check() -> crate::Icon { super::ALL[284] }
+    pub const fn bot_check() -> crate::Icon { super::ALL[429] }
     /// The `bot-id` icon.
     #[inline]
-    pub const fn bot_id() -> crate::Icon { super::ALL[285] }
+    pub const fn bot_id() -> crate::Icon { super::ALL[430] }
     /// The `bot-message-square` icon.
     #[inline]
-    pub const fn bot_message_square() -> crate::Icon { super::ALL[286] }
+    pub const fn bot_message_square() -> crate::Icon { super::ALL[431] }
     /// The `bot-minus` icon.
     #[inline]
-    pub const fn bot_minus() -> crate::Icon { super::ALL[287] }
+    pub const fn bot_minus() -> crate::Icon { super::ALL[432] }
     /// The `bot-off` icon.
     #[inline]
-    pub const fn bot_off() -> crate::Icon { super::ALL[288] }
+    pub const fn bot_off() -> crate::Icon { super::ALL[433] }
     /// The `bot-plus` icon.
     #[inline]
-    pub const fn bot_plus() -> crate::Icon { super::ALL[289] }
+    pub const fn bot_plus() -> crate::Icon { super::ALL[434] }
     /// The `bot-x` icon.
     #[inline]
-    pub const fn bot_x() -> crate::Icon { super::ALL[290] }
+    pub const fn bot_x() -> crate::Icon { super::ALL[435] }
     /// The `bottle` icon.
     #[inline]
-    pub const fn bottle() -> crate::Icon { super::ALL[291] }
+    pub const fn bottle() -> crate::Icon { super::ALL[436] }
     /// The `bottle-wine` icon.
     #[inline]
-    pub const fn bottle_wine() -> crate::Icon { super::ALL[292] }
+    pub const fn bottle_wine() -> crate::Icon { super::ALL[437] }
     /// The `bow` icon.
     #[inline]
-    pub const fn bow() -> crate::Icon { super::ALL[293] }
+    pub const fn bow() -> crate::Icon { super::ALL[438] }
     /// The `bow-arrow` icon.
     #[inline]
-    pub const fn bow_arrow() -> crate::Icon { super::ALL[294] }
+    pub const fn bow_arrow() -> crate::Icon { super::ALL[439] }
     /// The `bowl` icon.
     #[inline]
-    pub const fn bowl() -> crate::Icon { super::ALL[295] }
+    pub const fn bowl() -> crate::Icon { super::ALL[440] }
     /// The `bowl-chopsticks` icon.
     #[inline]
-    pub const fn bowl_chopsticks() -> crate::Icon { super::ALL[296] }
+    pub const fn bowl_chopsticks() -> crate::Icon { super::ALL[441] }
     /// The `bowl-spoon` icon.
     #[inline]
-    pub const fn bowl_spoon() -> crate::Icon { super::ALL[297] }
+    pub const fn bowl_spoon() -> crate::Icon { super::ALL[442] }
     /// The `bowling` icon.
     #[inline]
-    pub const fn bowling() -> crate::Icon { super::ALL[298] }
+    pub const fn bowling() -> crate::Icon { super::ALL[443] }
     /// The `box` icon.
     #[inline]
-    pub const fn box_icon() -> crate::Icon { super::ALL[299] }
+    pub const fn box_icon() -> crate::Icon { super::ALL[444] }
     /// The `box-dashed` icon.
     #[inline]
-    pub const fn box_dashed() -> crate::Icon { super::ALL[300] }
+    pub const fn box_dashed() -> crate::Icon { super::ALL[445] }
     /// The `boxes` icon.
     #[inline]
-    pub const fn boxes() -> crate::Icon { super::ALL[301] }
+    pub const fn boxes() -> crate::Icon { super::ALL[446] }
     /// The `boxes-linked` icon.
     #[inline]
-    pub const fn boxes_linked() -> crate::Icon { super::ALL[302] }
+    pub const fn boxes_linked() -> crate::Icon { super::ALL[447] }
     /// The `braces` icon.
     #[inline]
-    pub const fn braces() -> crate::Icon { super::ALL[303] }
+    pub const fn braces() -> crate::Icon { super::ALL[448] }
     /// The `braces-sigma` icon.
     #[inline]
-    pub const fn braces_sigma() -> crate::Icon { super::ALL[304] }
+    pub const fn braces_sigma() -> crate::Icon { super::ALL[449] }
     /// The `brackets` icon.
     #[inline]
-    pub const fn brackets() -> crate::Icon { super::ALL[305] }
+    pub const fn brackets() -> crate::Icon { super::ALL[450] }
     /// The `braille` icon.
     #[inline]
-    pub const fn braille() -> crate::Icon { super::ALL[306] }
+    pub const fn braille() -> crate::Icon { super::ALL[451] }
     /// The `brain` icon.
     #[inline]
-    pub const fn brain() -> crate::Icon { super::ALL[307] }
+    pub const fn brain() -> crate::Icon { super::ALL[452] }
     /// The `brain-ai` icon.
     #[inline]
-    pub const fn brain_ai() -> crate::Icon { super::ALL[308] }
+    pub const fn brain_ai() -> crate::Icon { super::ALL[453] }
     /// The `brain-circuit` icon.
     #[inline]
-    pub const fn brain_circuit() -> crate::Icon { super::ALL[309] }
+    pub const fn brain_circuit() -> crate::Icon { super::ALL[454] }
     /// The `brain-cog` icon.
     #[inline]
-    pub const fn brain_cog() -> crate::Icon { super::ALL[310] }
+    pub const fn brain_cog() -> crate::Icon { super::ALL[455] }
     /// The `brain-off` icon.
     #[inline]
-    pub const fn brain_off() -> crate::Icon { super::ALL[311] }
+    pub const fn brain_off() -> crate::Icon { super::ALL[456] }
     /// The `bread` icon.
     #[inline]
-    pub const fn bread() -> crate::Icon { super::ALL[312] }
+    pub const fn bread() -> crate::Icon { super::ALL[457] }
     /// The `brick-wall` icon.
     #[inline]
-    pub const fn brick_wall() -> crate::Icon { super::ALL[313] }
+    pub const fn brick_wall() -> crate::Icon { super::ALL[458] }
     /// The `brick-wall-fire` icon.
     #[inline]
-    pub const fn brick_wall_fire() -> crate::Icon { super::ALL[314] }
+    pub const fn brick_wall_fire() -> crate::Icon { super::ALL[459] }
     /// The `brick-wall-shield` icon.
     #[inline]
-    pub const fn brick_wall_shield() -> crate::Icon { super::ALL[315] }
+    pub const fn brick_wall_shield() -> crate::Icon { super::ALL[460] }
     /// The `bridge` icon.
     #[inline]
-    pub const fn bridge() -> crate::Icon { super::ALL[316] }
+    pub const fn bridge() -> crate::Icon { super::ALL[461] }
     /// The `briefcase` icon.
     #[inline]
-    pub const fn briefcase() -> crate::Icon { super::ALL[317] }
+    pub const fn briefcase() -> crate::Icon { super::ALL[462] }
     /// The `briefcase-business` icon.
     #[inline]
-    pub const fn briefcase_business() -> crate::Icon { super::ALL[318] }
+    pub const fn briefcase_business() -> crate::Icon { super::ALL[463] }
     /// The `briefcase-conveyor-belt` icon.
     #[inline]
-    pub const fn briefcase_conveyor_belt() -> crate::Icon { super::ALL[319] }
+    pub const fn briefcase_conveyor_belt() -> crate::Icon { super::ALL[464] }
     /// The `briefcase-medical` icon.
     #[inline]
-    pub const fn briefcase_medical() -> crate::Icon { super::ALL[320] }
+    pub const fn briefcase_medical() -> crate::Icon { super::ALL[465] }
     /// The `briefcase-plus` icon.
     #[inline]
-    pub const fn briefcase_plus() -> crate::Icon { super::ALL[321] }
+    pub const fn briefcase_plus() -> crate::Icon { super::ALL[466] }
+    /// The `brightness` icon.
+    #[inline]
+    pub const fn brightness() -> crate::Icon { super::ALL[467] }
+    /// The `brightness-auto` icon.
+    #[inline]
+    pub const fn brightness_auto() -> crate::Icon { super::ALL[468] }
+    /// The `brightness-down` icon.
+    #[inline]
+    pub const fn brightness_down() -> crate::Icon { super::ALL[469] }
+    /// The `brightness-half` icon.
+    #[inline]
+    pub const fn brightness_half() -> crate::Icon { super::ALL[470] }
+    /// The `brightness-up` icon.
+    #[inline]
+    pub const fn brightness_up() -> crate::Icon { super::ALL[471] }
     /// The `bring-to-front` icon.
     #[inline]
-    pub const fn bring_to_front() -> crate::Icon { super::ALL[322] }
+    pub const fn bring_to_front() -> crate::Icon { super::ALL[472] }
+    /// The `broadcast` icon.
+    #[inline]
+    pub const fn broadcast() -> crate::Icon { super::ALL[473] }
     /// The `broccoli` icon.
     #[inline]
-    pub const fn broccoli() -> crate::Icon { super::ALL[323] }
+    pub const fn broccoli() -> crate::Icon { super::ALL[474] }
     /// The `broom` icon.
     #[inline]
-    pub const fn broom() -> crate::Icon { super::ALL[324] }
+    pub const fn broom() -> crate::Icon { super::ALL[475] }
     /// The `broom-sparkles` icon.
     #[inline]
-    pub const fn broom_sparkles() -> crate::Icon { super::ALL[325] }
+    pub const fn broom_sparkles() -> crate::Icon { super::ALL[476] }
+    /// The `browser` icon.
+    #[inline]
+    pub const fn browser() -> crate::Icon { super::ALL[477] }
+    /// The `browser-check` icon.
+    #[inline]
+    pub const fn browser_check() -> crate::Icon { super::ALL[478] }
+    /// The `browser-maximize` icon.
+    #[inline]
+    pub const fn browser_maximize() -> crate::Icon { super::ALL[479] }
+    /// The `browser-minus` icon.
+    #[inline]
+    pub const fn browser_minus() -> crate::Icon { super::ALL[480] }
+    /// The `browser-plus` icon.
+    #[inline]
+    pub const fn browser_plus() -> crate::Icon { super::ALL[481] }
+    /// The `browser-share` icon.
+    #[inline]
+    pub const fn browser_share() -> crate::Icon { super::ALL[482] }
+    /// The `browser-x` icon.
+    #[inline]
+    pub const fn browser_x() -> crate::Icon { super::ALL[483] }
     /// The `brush` icon.
     #[inline]
-    pub const fn brush() -> crate::Icon { super::ALL[326] }
+    pub const fn brush() -> crate::Icon { super::ALL[484] }
     /// The `brush-cleaning` icon.
     #[inline]
-    pub const fn brush_cleaning() -> crate::Icon { super::ALL[327] }
+    pub const fn brush_cleaning() -> crate::Icon { super::ALL[485] }
+    /// The `bubble` icon.
+    #[inline]
+    pub const fn bubble() -> crate::Icon { super::ALL[486] }
+    /// The `bubble-minus` icon.
+    #[inline]
+    pub const fn bubble_minus() -> crate::Icon { super::ALL[487] }
+    /// The `bubble-plus` icon.
+    #[inline]
+    pub const fn bubble_plus() -> crate::Icon { super::ALL[488] }
     /// The `bubble-tea` icon.
     #[inline]
-    pub const fn bubble_tea() -> crate::Icon { super::ALL[328] }
+    pub const fn bubble_tea() -> crate::Icon { super::ALL[489] }
+    /// The `bubble-text` icon.
+    #[inline]
+    pub const fn bubble_text() -> crate::Icon { super::ALL[490] }
+    /// The `bubble-x` icon.
+    #[inline]
+    pub const fn bubble_x() -> crate::Icon { super::ALL[491] }
     /// The `bubbles` icon.
     #[inline]
-    pub const fn bubbles() -> crate::Icon { super::ALL[329] }
+    pub const fn bubbles() -> crate::Icon { super::ALL[492] }
     /// The `bug` icon.
     #[inline]
-    pub const fn bug() -> crate::Icon { super::ALL[330] }
+    pub const fn bug() -> crate::Icon { super::ALL[493] }
     /// The `bug-off` icon.
     #[inline]
-    pub const fn bug_off() -> crate::Icon { super::ALL[331] }
+    pub const fn bug_off() -> crate::Icon { super::ALL[494] }
     /// The `bug-play` icon.
     #[inline]
-    pub const fn bug_play() -> crate::Icon { super::ALL[332] }
+    pub const fn bug_play() -> crate::Icon { super::ALL[495] }
     /// The `building` icon.
     #[inline]
-    pub const fn building() -> crate::Icon { super::ALL[333] }
+    pub const fn building() -> crate::Icon { super::ALL[496] }
     /// The `building-airport` icon.
     #[inline]
-    pub const fn building_airport() -> crate::Icon { super::ALL[334] }
+    pub const fn building_airport() -> crate::Icon { super::ALL[497] }
     /// The `building-arch` icon.
     #[inline]
-    pub const fn building_arch() -> crate::Icon { super::ALL[335] }
+    pub const fn building_arch() -> crate::Icon { super::ALL[498] }
     /// The `building-bank` icon.
     #[inline]
-    pub const fn building_bank() -> crate::Icon { super::ALL[336] }
+    pub const fn building_bank() -> crate::Icon { super::ALL[499] }
     /// The `building-bridge` icon.
     #[inline]
-    pub const fn building_bridge() -> crate::Icon { super::ALL[337] }
+    pub const fn building_bridge() -> crate::Icon { super::ALL[500] }
     /// The `building-broadcast-tower` icon.
     #[inline]
-    pub const fn building_broadcast_tower() -> crate::Icon { super::ALL[338] }
+    pub const fn building_broadcast_tower() -> crate::Icon { super::ALL[501] }
     /// The `building-burj-al-arab` icon.
     #[inline]
-    pub const fn building_burj_al_arab() -> crate::Icon { super::ALL[339] }
+    pub const fn building_burj_al_arab() -> crate::Icon { super::ALL[502] }
     /// The `building-carousel` icon.
     #[inline]
-    pub const fn building_carousel() -> crate::Icon { super::ALL[340] }
+    pub const fn building_carousel() -> crate::Icon { super::ALL[503] }
     /// The `building-castle` icon.
     #[inline]
-    pub const fn building_castle() -> crate::Icon { super::ALL[341] }
+    pub const fn building_castle() -> crate::Icon { super::ALL[504] }
     /// The `building-church` icon.
     #[inline]
-    pub const fn building_church() -> crate::Icon { super::ALL[342] }
+    pub const fn building_church() -> crate::Icon { super::ALL[505] }
     /// The `building-circus` icon.
     #[inline]
-    pub const fn building_circus() -> crate::Icon { super::ALL[343] }
+    pub const fn building_circus() -> crate::Icon { super::ALL[506] }
     /// The `building-community` icon.
     #[inline]
-    pub const fn building_community() -> crate::Icon { super::ALL[344] }
+    pub const fn building_community() -> crate::Icon { super::ALL[507] }
     /// The `building-complex` icon.
     #[inline]
-    pub const fn building_complex() -> crate::Icon { super::ALL[345] }
+    pub const fn building_complex() -> crate::Icon { super::ALL[508] }
     /// The `building-complex-plus` icon.
     #[inline]
-    pub const fn building_complex_plus() -> crate::Icon { super::ALL[346] }
+    pub const fn building_complex_plus() -> crate::Icon { super::ALL[509] }
     /// The `building-cottage` icon.
     #[inline]
-    pub const fn building_cottage() -> crate::Icon { super::ALL[347] }
+    pub const fn building_cottage() -> crate::Icon { super::ALL[510] }
     /// The `building-eiffel-tower` icon.
     #[inline]
-    pub const fn building_eiffel_tower() -> crate::Icon { super::ALL[348] }
+    pub const fn building_eiffel_tower() -> crate::Icon { super::ALL[511] }
     /// The `building-estate` icon.
     #[inline]
-    pub const fn building_estate() -> crate::Icon { super::ALL[349] }
+    pub const fn building_estate() -> crate::Icon { super::ALL[512] }
     /// The `building-factory` icon.
     #[inline]
-    pub const fn building_factory() -> crate::Icon { super::ALL[350] }
+    pub const fn building_factory() -> crate::Icon { super::ALL[513] }
     /// The `building-fortress` icon.
     #[inline]
-    pub const fn building_fortress() -> crate::Icon { super::ALL[351] }
+    pub const fn building_fortress() -> crate::Icon { super::ALL[514] }
     /// The `building-hospital` icon.
     #[inline]
-    pub const fn building_hospital() -> crate::Icon { super::ALL[352] }
+    pub const fn building_hospital() -> crate::Icon { super::ALL[515] }
     /// The `building-lighthouse` icon.
     #[inline]
-    pub const fn building_lighthouse() -> crate::Icon { super::ALL[353] }
+    pub const fn building_lighthouse() -> crate::Icon { super::ALL[516] }
     /// The `building-monument` icon.
     #[inline]
-    pub const fn building_monument() -> crate::Icon { super::ALL[354] }
+    pub const fn building_monument() -> crate::Icon { super::ALL[517] }
     /// The `building-mosque` icon.
     #[inline]
-    pub const fn building_mosque() -> crate::Icon { super::ALL[355] }
+    pub const fn building_mosque() -> crate::Icon { super::ALL[518] }
     /// The `building-pavilion` icon.
     #[inline]
-    pub const fn building_pavilion() -> crate::Icon { super::ALL[356] }
+    pub const fn building_pavilion() -> crate::Icon { super::ALL[519] }
     /// The `building-skyscraper` icon.
     #[inline]
-    pub const fn building_skyscraper() -> crate::Icon { super::ALL[357] }
+    pub const fn building_skyscraper() -> crate::Icon { super::ALL[520] }
     /// The `building-stadium` icon.
     #[inline]
-    pub const fn building_stadium() -> crate::Icon { super::ALL[358] }
+    pub const fn building_stadium() -> crate::Icon { super::ALL[521] }
     /// The `building-store` icon.
     #[inline]
-    pub const fn building_store() -> crate::Icon { super::ALL[359] }
+    pub const fn building_store() -> crate::Icon { super::ALL[522] }
     /// The `building-tunnel` icon.
     #[inline]
-    pub const fn building_tunnel() -> crate::Icon { super::ALL[360] }
+    pub const fn building_tunnel() -> crate::Icon { super::ALL[523] }
     /// The `building-warehouse` icon.
     #[inline]
-    pub const fn building_warehouse() -> crate::Icon { super::ALL[361] }
+    pub const fn building_warehouse() -> crate::Icon { super::ALL[524] }
     /// The `building-wind-turbine` icon.
     #[inline]
-    pub const fn building_wind_turbine() -> crate::Icon { super::ALL[362] }
+    pub const fn building_wind_turbine() -> crate::Icon { super::ALL[525] }
     /// The `bulldozer` icon.
     #[inline]
-    pub const fn bulldozer() -> crate::Icon { super::ALL[363] }
+    pub const fn bulldozer() -> crate::Icon { super::ALL[526] }
     /// The `burger` icon.
     #[inline]
-    pub const fn burger() -> crate::Icon { super::ALL[364] }
+    pub const fn burger() -> crate::Icon { super::ALL[527] }
     /// The `bus` icon.
     #[inline]
-    pub const fn bus() -> crate::Icon { super::ALL[365] }
+    pub const fn bus() -> crate::Icon { super::ALL[528] }
     /// The `bus-front` icon.
     #[inline]
-    pub const fn bus_front() -> crate::Icon { super::ALL[366] }
+    pub const fn bus_front() -> crate::Icon { super::ALL[529] }
     /// The `bus-stop` icon.
     #[inline]
-    pub const fn bus_stop() -> crate::Icon { super::ALL[367] }
+    pub const fn bus_stop() -> crate::Icon { super::ALL[530] }
     /// The `butterfly` icon.
     #[inline]
-    pub const fn butterfly() -> crate::Icon { super::ALL[368] }
+    pub const fn butterfly() -> crate::Icon { super::ALL[531] }
     /// The `cable` icon.
     #[inline]
-    pub const fn cable() -> crate::Icon { super::ALL[369] }
+    pub const fn cable() -> crate::Icon { super::ALL[532] }
     /// The `cable-car` icon.
     #[inline]
-    pub const fn cable_car() -> crate::Icon { super::ALL[370] }
+    pub const fn cable_car() -> crate::Icon { super::ALL[533] }
     /// The `cactus` icon.
     #[inline]
-    pub const fn cactus() -> crate::Icon { super::ALL[371] }
+    pub const fn cactus() -> crate::Icon { super::ALL[534] }
     /// The `cake` icon.
     #[inline]
-    pub const fn cake() -> crate::Icon { super::ALL[372] }
+    pub const fn cake() -> crate::Icon { super::ALL[535] }
     /// The `cake-roll` icon.
     #[inline]
-    pub const fn cake_roll() -> crate::Icon { super::ALL[373] }
+    pub const fn cake_roll() -> crate::Icon { super::ALL[536] }
     /// The `cake-slice` icon.
     #[inline]
-    pub const fn cake_slice() -> crate::Icon { super::ALL[374] }
+    pub const fn cake_slice() -> crate::Icon { super::ALL[537] }
     /// The `calculator` icon.
     #[inline]
-    pub const fn calculator() -> crate::Icon { super::ALL[375] }
+    pub const fn calculator() -> crate::Icon { super::ALL[538] }
     /// The `calendar` icon.
     #[inline]
-    pub const fn calendar() -> crate::Icon { super::ALL[376] }
+    pub const fn calendar() -> crate::Icon { super::ALL[539] }
     /// The `calendar-1` icon.
     #[inline]
-    pub const fn calendar_1() -> crate::Icon { super::ALL[377] }
+    pub const fn calendar_1() -> crate::Icon { super::ALL[540] }
     /// The `calendar-arrow-down` icon.
     #[inline]
-    pub const fn calendar_arrow_down() -> crate::Icon { super::ALL[378] }
+    pub const fn calendar_arrow_down() -> crate::Icon { super::ALL[541] }
     /// The `calendar-arrow-left` icon.
     #[inline]
-    pub const fn calendar_arrow_left() -> crate::Icon { super::ALL[379] }
+    pub const fn calendar_arrow_left() -> crate::Icon { super::ALL[542] }
     /// The `calendar-arrow-right` icon.
     #[inline]
-    pub const fn calendar_arrow_right() -> crate::Icon { super::ALL[380] }
+    pub const fn calendar_arrow_right() -> crate::Icon { super::ALL[543] }
     /// The `calendar-arrow-up` icon.
     #[inline]
-    pub const fn calendar_arrow_up() -> crate::Icon { super::ALL[381] }
+    pub const fn calendar_arrow_up() -> crate::Icon { super::ALL[544] }
     /// The `calendar-check` icon.
     #[inline]
-    pub const fn calendar_check() -> crate::Icon { super::ALL[382] }
+    pub const fn calendar_check() -> crate::Icon { super::ALL[545] }
     /// The `calendar-check-2` icon.
     #[inline]
-    pub const fn calendar_check_2() -> crate::Icon { super::ALL[383] }
+    pub const fn calendar_check_2() -> crate::Icon { super::ALL[546] }
     /// The `calendar-chevrons-left` icon.
     #[inline]
-    pub const fn calendar_chevrons_left() -> crate::Icon { super::ALL[384] }
+    pub const fn calendar_chevrons_left() -> crate::Icon { super::ALL[547] }
     /// The `calendar-chevrons-right` icon.
     #[inline]
-    pub const fn calendar_chevrons_right() -> crate::Icon { super::ALL[385] }
+    pub const fn calendar_chevrons_right() -> crate::Icon { super::ALL[548] }
     /// The `calendar-clock` icon.
     #[inline]
-    pub const fn calendar_clock() -> crate::Icon { super::ALL[386] }
+    pub const fn calendar_clock() -> crate::Icon { super::ALL[549] }
     /// The `calendar-cog` icon.
     #[inline]
-    pub const fn calendar_cog() -> crate::Icon { super::ALL[387] }
+    pub const fn calendar_cog() -> crate::Icon { super::ALL[550] }
     /// The `calendar-days` icon.
     #[inline]
-    pub const fn calendar_days() -> crate::Icon { super::ALL[388] }
+    pub const fn calendar_days() -> crate::Icon { super::ALL[551] }
     /// The `calendar-fold` icon.
     #[inline]
-    pub const fn calendar_fold() -> crate::Icon { super::ALL[389] }
+    pub const fn calendar_fold() -> crate::Icon { super::ALL[552] }
     /// The `calendar-heart` icon.
     #[inline]
-    pub const fn calendar_heart() -> crate::Icon { super::ALL[390] }
+    pub const fn calendar_heart() -> crate::Icon { super::ALL[553] }
     /// The `calendar-minus` icon.
     #[inline]
-    pub const fn calendar_minus() -> crate::Icon { super::ALL[391] }
+    pub const fn calendar_minus() -> crate::Icon { super::ALL[554] }
     /// The `calendar-minus-2` icon.
     #[inline]
-    pub const fn calendar_minus_2() -> crate::Icon { super::ALL[392] }
+    pub const fn calendar_minus_2() -> crate::Icon { super::ALL[555] }
     /// The `calendar-off` icon.
     #[inline]
-    pub const fn calendar_off() -> crate::Icon { super::ALL[393] }
+    pub const fn calendar_off() -> crate::Icon { super::ALL[556] }
     /// The `calendar-plus` icon.
     #[inline]
-    pub const fn calendar_plus() -> crate::Icon { super::ALL[394] }
+    pub const fn calendar_plus() -> crate::Icon { super::ALL[557] }
     /// The `calendar-plus-2` icon.
     #[inline]
-    pub const fn calendar_plus_2() -> crate::Icon { super::ALL[395] }
+    pub const fn calendar_plus_2() -> crate::Icon { super::ALL[558] }
     /// The `calendar-range` icon.
     #[inline]
-    pub const fn calendar_range() -> crate::Icon { super::ALL[396] }
+    pub const fn calendar_range() -> crate::Icon { super::ALL[559] }
     /// The `calendar-search` icon.
     #[inline]
-    pub const fn calendar_search() -> crate::Icon { super::ALL[397] }
+    pub const fn calendar_search() -> crate::Icon { super::ALL[560] }
     /// The `calendar-sync` icon.
     #[inline]
-    pub const fn calendar_sync() -> crate::Icon { super::ALL[398] }
+    pub const fn calendar_sync() -> crate::Icon { super::ALL[561] }
     /// The `calendar-x` icon.
     #[inline]
-    pub const fn calendar_x() -> crate::Icon { super::ALL[399] }
+    pub const fn calendar_x() -> crate::Icon { super::ALL[562] }
     /// The `calendar-x-2` icon.
     #[inline]
-    pub const fn calendar_x_2() -> crate::Icon { super::ALL[400] }
+    pub const fn calendar_x_2() -> crate::Icon { super::ALL[563] }
     /// The `calendars` icon.
     #[inline]
-    pub const fn calendars() -> crate::Icon { super::ALL[401] }
+    pub const fn calendars() -> crate::Icon { super::ALL[564] }
     /// The `camera` icon.
     #[inline]
-    pub const fn camera() -> crate::Icon { super::ALL[402] }
+    pub const fn camera() -> crate::Icon { super::ALL[565] }
+    /// The `camera-ai` icon.
+    #[inline]
+    pub const fn camera_ai() -> crate::Icon { super::ALL[566] }
+    /// The `camera-bitcoin` icon.
+    #[inline]
+    pub const fn camera_bitcoin() -> crate::Icon { super::ALL[567] }
+    /// The `camera-bolt` icon.
+    #[inline]
+    pub const fn camera_bolt() -> crate::Icon { super::ALL[568] }
+    /// The `camera-cancel` icon.
+    #[inline]
+    pub const fn camera_cancel() -> crate::Icon { super::ALL[569] }
+    /// The `camera-check` icon.
+    #[inline]
+    pub const fn camera_check() -> crate::Icon { super::ALL[570] }
+    /// The `camera-code` icon.
+    #[inline]
+    pub const fn camera_code() -> crate::Icon { super::ALL[571] }
+    /// The `camera-cog` icon.
+    #[inline]
+    pub const fn camera_cog() -> crate::Icon { super::ALL[572] }
+    /// The `camera-dollar` icon.
+    #[inline]
+    pub const fn camera_dollar() -> crate::Icon { super::ALL[573] }
+    /// The `camera-down` icon.
+    #[inline]
+    pub const fn camera_down() -> crate::Icon { super::ALL[574] }
+    /// The `camera-exclamation` icon.
+    #[inline]
+    pub const fn camera_exclamation() -> crate::Icon { super::ALL[575] }
+    /// The `camera-flame` icon.
+    #[inline]
+    pub const fn camera_flame() -> crate::Icon { super::ALL[576] }
+    /// The `camera-heart` icon.
+    #[inline]
+    pub const fn camera_heart() -> crate::Icon { super::ALL[577] }
+    /// The `camera-key` icon.
+    #[inline]
+    pub const fn camera_key() -> crate::Icon { super::ALL[578] }
+    /// The `camera-minus` icon.
+    #[inline]
+    pub const fn camera_minus() -> crate::Icon { super::ALL[579] }
+    /// The `camera-moon` icon.
+    #[inline]
+    pub const fn camera_moon() -> crate::Icon { super::ALL[580] }
     /// The `camera-off` icon.
     #[inline]
-    pub const fn camera_off() -> crate::Icon { super::ALL[403] }
+    pub const fn camera_off() -> crate::Icon { super::ALL[581] }
+    /// The `camera-pause` icon.
+    #[inline]
+    pub const fn camera_pause() -> crate::Icon { super::ALL[582] }
+    /// The `camera-pin` icon.
+    #[inline]
+    pub const fn camera_pin() -> crate::Icon { super::ALL[583] }
+    /// The `camera-plus` icon.
+    #[inline]
+    pub const fn camera_plus() -> crate::Icon { super::ALL[584] }
+    /// The `camera-question` icon.
+    #[inline]
+    pub const fn camera_question() -> crate::Icon { super::ALL[585] }
+    /// The `camera-rotate` icon.
+    #[inline]
+    pub const fn camera_rotate() -> crate::Icon { super::ALL[586] }
+    /// The `camera-search` icon.
+    #[inline]
+    pub const fn camera_search() -> crate::Icon { super::ALL[587] }
+    /// The `camera-selfie` icon.
+    #[inline]
+    pub const fn camera_selfie() -> crate::Icon { super::ALL[588] }
+    /// The `camera-share` icon.
+    #[inline]
+    pub const fn camera_share() -> crate::Icon { super::ALL[589] }
+    /// The `camera-spark` icon.
+    #[inline]
+    pub const fn camera_spark() -> crate::Icon { super::ALL[590] }
+    /// The `camera-star` icon.
+    #[inline]
+    pub const fn camera_star() -> crate::Icon { super::ALL[591] }
     /// The `camper` icon.
     #[inline]
-    pub const fn camper() -> crate::Icon { super::ALL[404] }
+    pub const fn camper() -> crate::Icon { super::ALL[592] }
+    /// The `campfire` icon.
+    #[inline]
+    pub const fn campfire() -> crate::Icon { super::ALL[593] }
     /// The `can` icon.
     #[inline]
-    pub const fn can() -> crate::Icon { super::ALL[405] }
+    pub const fn can() -> crate::Icon { super::ALL[594] }
     /// The `can-soda` icon.
     #[inline]
-    pub const fn can_soda() -> crate::Icon { super::ALL[406] }
+    pub const fn can_soda() -> crate::Icon { super::ALL[595] }
     /// The `canary` icon.
     #[inline]
-    pub const fn canary() -> crate::Icon { super::ALL[407] }
+    pub const fn canary() -> crate::Icon { super::ALL[596] }
+    /// The `cancel` icon.
+    #[inline]
+    pub const fn cancel() -> crate::Icon { super::ALL[597] }
     /// The `candy` icon.
     #[inline]
-    pub const fn candy() -> crate::Icon { super::ALL[408] }
+    pub const fn candy() -> crate::Icon { super::ALL[598] }
     /// The `candy-cane` icon.
     #[inline]
-    pub const fn candy_cane() -> crate::Icon { super::ALL[409] }
+    pub const fn candy_cane() -> crate::Icon { super::ALL[599] }
     /// The `candy-off` icon.
     #[inline]
-    pub const fn candy_off() -> crate::Icon { super::ALL[410] }
+    pub const fn candy_off() -> crate::Icon { super::ALL[600] }
     /// The `cane` icon.
     #[inline]
-    pub const fn cane() -> crate::Icon { super::ALL[411] }
+    pub const fn cane() -> crate::Icon { super::ALL[601] }
     /// The `cannabis` icon.
     #[inline]
-    pub const fn cannabis() -> crate::Icon { super::ALL[412] }
+    pub const fn cannabis() -> crate::Icon { super::ALL[602] }
     /// The `cannabis-off` icon.
     #[inline]
-    pub const fn cannabis_off() -> crate::Icon { super::ALL[413] }
+    pub const fn cannabis_off() -> crate::Icon { super::ALL[603] }
     /// The `cap` icon.
     #[inline]
-    pub const fn cap() -> crate::Icon { super::ALL[414] }
+    pub const fn cap() -> crate::Icon { super::ALL[604] }
+    /// The `capsule` icon.
+    #[inline]
+    pub const fn capsule() -> crate::Icon { super::ALL[605] }
+    /// The `capsule-horizontal` icon.
+    #[inline]
+    pub const fn capsule_horizontal() -> crate::Icon { super::ALL[606] }
     /// The `captions` icon.
     #[inline]
-    pub const fn captions() -> crate::Icon { super::ALL[415] }
+    pub const fn captions() -> crate::Icon { super::ALL[607] }
     /// The `captions-off` icon.
     #[inline]
-    pub const fn captions_off() -> crate::Icon { super::ALL[416] }
+    pub const fn captions_off() -> crate::Icon { super::ALL[608] }
     /// The `car` icon.
     #[inline]
-    pub const fn car() -> crate::Icon { super::ALL[417] }
+    pub const fn car() -> crate::Icon { super::ALL[609] }
     /// The `car-battery` icon.
     #[inline]
-    pub const fn car_battery() -> crate::Icon { super::ALL[418] }
+    pub const fn car_battery() -> crate::Icon { super::ALL[610] }
     /// The `car-crane` icon.
     #[inline]
-    pub const fn car_crane() -> crate::Icon { super::ALL[419] }
+    pub const fn car_crane() -> crate::Icon { super::ALL[611] }
     /// The `car-crash` icon.
     #[inline]
-    pub const fn car_crash() -> crate::Icon { super::ALL[420] }
+    pub const fn car_crash() -> crate::Icon { super::ALL[612] }
     /// The `car-door` icon.
     #[inline]
-    pub const fn car_door() -> crate::Icon { super::ALL[421] }
+    pub const fn car_door() -> crate::Icon { super::ALL[613] }
     /// The `car-front` icon.
     #[inline]
-    pub const fn car_front() -> crate::Icon { super::ALL[422] }
+    pub const fn car_front() -> crate::Icon { super::ALL[614] }
     /// The `car-garage` icon.
     #[inline]
-    pub const fn car_garage() -> crate::Icon { super::ALL[423] }
+    pub const fn car_garage() -> crate::Icon { super::ALL[615] }
     /// The `car-lifter` icon.
     #[inline]
-    pub const fn car_lifter() -> crate::Icon { super::ALL[424] }
+    pub const fn car_lifter() -> crate::Icon { super::ALL[616] }
     /// The `car-off-road` icon.
     #[inline]
-    pub const fn car_off_road() -> crate::Icon { super::ALL[425] }
+    pub const fn car_off_road() -> crate::Icon { super::ALL[617] }
     /// The `car-suspension` icon.
     #[inline]
-    pub const fn car_suspension() -> crate::Icon { super::ALL[426] }
+    pub const fn car_suspension() -> crate::Icon { super::ALL[618] }
     /// The `car-suv` icon.
     #[inline]
-    pub const fn car_suv() -> crate::Icon { super::ALL[427] }
+    pub const fn car_suv() -> crate::Icon { super::ALL[619] }
     /// The `car-taxi-front` icon.
     #[inline]
-    pub const fn car_taxi_front() -> crate::Icon { super::ALL[428] }
+    pub const fn car_taxi_front() -> crate::Icon { super::ALL[620] }
     /// The `car-turbine` icon.
     #[inline]
-    pub const fn car_turbine() -> crate::Icon { super::ALL[429] }
+    pub const fn car_turbine() -> crate::Icon { super::ALL[621] }
     /// The `carambola` icon.
     #[inline]
-    pub const fn carambola() -> crate::Icon { super::ALL[430] }
+    pub const fn carambola() -> crate::Icon { super::ALL[622] }
     /// The `caravan` icon.
     #[inline]
-    pub const fn caravan() -> crate::Icon { super::ALL[431] }
+    pub const fn caravan() -> crate::Icon { super::ALL[623] }
     /// The `card-sim` icon.
     #[inline]
-    pub const fn card_sim() -> crate::Icon { super::ALL[432] }
+    pub const fn card_sim() -> crate::Icon { super::ALL[624] }
+    /// The `cardboards` icon.
+    #[inline]
+    pub const fn cardboards() -> crate::Icon { super::ALL[625] }
+    /// The `caret-left-right` icon.
+    #[inline]
+    pub const fn caret_left_right() -> crate::Icon { super::ALL[626] }
     /// The `carets-from-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn carets_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[433] }
+    pub const fn carets_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[627] }
     /// The `carets-from-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn carets_from_axis_dashed_vertical() -> crate::Icon { super::ALL[434] }
+    pub const fn carets_from_axis_dashed_vertical() -> crate::Icon { super::ALL[628] }
     /// The `carets-from-axis-horizontal` icon.
     #[inline]
-    pub const fn carets_from_axis_horizontal() -> crate::Icon { super::ALL[435] }
+    pub const fn carets_from_axis_horizontal() -> crate::Icon { super::ALL[629] }
     /// The `carets-from-axis-vertical` icon.
     #[inline]
-    pub const fn carets_from_axis_vertical() -> crate::Icon { super::ALL[436] }
+    pub const fn carets_from_axis_vertical() -> crate::Icon { super::ALL[630] }
     /// The `carets-to-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn carets_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[437] }
+    pub const fn carets_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[631] }
     /// The `carets-to-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn carets_to_axis_dashed_vertical() -> crate::Icon { super::ALL[438] }
+    pub const fn carets_to_axis_dashed_vertical() -> crate::Icon { super::ALL[632] }
     /// The `carets-to-axis-horizontal` icon.
     #[inline]
-    pub const fn carets_to_axis_horizontal() -> crate::Icon { super::ALL[439] }
+    pub const fn carets_to_axis_horizontal() -> crate::Icon { super::ALL[633] }
     /// The `carets-to-axis-vertical` icon.
     #[inline]
-    pub const fn carets_to_axis_vertical() -> crate::Icon { super::ALL[440] }
+    pub const fn carets_to_axis_vertical() -> crate::Icon { super::ALL[634] }
     /// The `carrot` icon.
     #[inline]
-    pub const fn carrot() -> crate::Icon { super::ALL[441] }
+    pub const fn carrot() -> crate::Icon { super::ALL[635] }
     /// The `carton` icon.
     #[inline]
-    pub const fn carton() -> crate::Icon { super::ALL[442] }
+    pub const fn carton() -> crate::Icon { super::ALL[636] }
     /// The `carton-off` icon.
     #[inline]
-    pub const fn carton_off() -> crate::Icon { super::ALL[443] }
+    pub const fn carton_off() -> crate::Icon { super::ALL[637] }
     /// The `case-lower` icon.
     #[inline]
-    pub const fn case_lower() -> crate::Icon { super::ALL[444] }
+    pub const fn case_lower() -> crate::Icon { super::ALL[638] }
     /// The `case-sensitive` icon.
     #[inline]
-    pub const fn case_sensitive() -> crate::Icon { super::ALL[445] }
+    pub const fn case_sensitive() -> crate::Icon { super::ALL[639] }
     /// The `case-upper` icon.
     #[inline]
-    pub const fn case_upper() -> crate::Icon { super::ALL[446] }
+    pub const fn case_upper() -> crate::Icon { super::ALL[640] }
     /// The `cassette-tape` icon.
     #[inline]
-    pub const fn cassette_tape() -> crate::Icon { super::ALL[447] }
+    pub const fn cassette_tape() -> crate::Icon { super::ALL[641] }
     /// The `cast` icon.
     #[inline]
-    pub const fn cast() -> crate::Icon { super::ALL[448] }
+    pub const fn cast() -> crate::Icon { super::ALL[642] }
     /// The `castle` icon.
     #[inline]
-    pub const fn castle() -> crate::Icon { super::ALL[449] }
+    pub const fn castle() -> crate::Icon { super::ALL[643] }
     /// The `cat` icon.
     #[inline]
-    pub const fn cat() -> crate::Icon { super::ALL[450] }
+    pub const fn cat() -> crate::Icon { super::ALL[644] }
+    /// The `category` icon.
+    #[inline]
+    pub const fn category() -> crate::Icon { super::ALL[645] }
+    /// The `category-minus` icon.
+    #[inline]
+    pub const fn category_minus() -> crate::Icon { super::ALL[646] }
+    /// The `category-plus` icon.
+    #[inline]
+    pub const fn category_plus() -> crate::Icon { super::ALL[647] }
     /// The `cctv` icon.
     #[inline]
-    pub const fn cctv() -> crate::Icon { super::ALL[451] }
+    pub const fn cctv() -> crate::Icon { super::ALL[648] }
     /// The `cctv-off` icon.
     #[inline]
-    pub const fn cctv_off() -> crate::Icon { super::ALL[452] }
+    pub const fn cctv_off() -> crate::Icon { super::ALL[649] }
     /// The `certificate` icon.
     #[inline]
-    pub const fn certificate() -> crate::Icon { super::ALL[453] }
+    pub const fn certificate() -> crate::Icon { super::ALL[650] }
+    /// The `chalkboard` icon.
+    #[inline]
+    pub const fn chalkboard() -> crate::Icon { super::ALL[651] }
     /// The `chalkboard-teacher` icon.
     #[inline]
-    pub const fn chalkboard_teacher() -> crate::Icon { super::ALL[454] }
+    pub const fn chalkboard_teacher() -> crate::Icon { super::ALL[652] }
     /// The `charging-pile` icon.
     #[inline]
-    pub const fn charging_pile() -> crate::Icon { super::ALL[455] }
+    pub const fn charging_pile() -> crate::Icon { super::ALL[653] }
     /// The `chart-arcs` icon.
     #[inline]
-    pub const fn chart_arcs() -> crate::Icon { super::ALL[456] }
+    pub const fn chart_arcs() -> crate::Icon { super::ALL[654] }
     /// The `chart-area` icon.
     #[inline]
-    pub const fn chart_area() -> crate::Icon { super::ALL[457] }
+    pub const fn chart_area() -> crate::Icon { super::ALL[655] }
     /// The `chart-area-line` icon.
     #[inline]
-    pub const fn chart_area_line() -> crate::Icon { super::ALL[458] }
+    pub const fn chart_area_line() -> crate::Icon { super::ALL[656] }
     /// The `chart-arrows` icon.
     #[inline]
-    pub const fn chart_arrows() -> crate::Icon { super::ALL[459] }
+    pub const fn chart_arrows() -> crate::Icon { super::ALL[657] }
     /// The `chart-arrows-vertical` icon.
     #[inline]
-    pub const fn chart_arrows_vertical() -> crate::Icon { super::ALL[460] }
+    pub const fn chart_arrows_vertical() -> crate::Icon { super::ALL[658] }
     /// The `chart-bar` icon.
     #[inline]
-    pub const fn chart_bar() -> crate::Icon { super::ALL[461] }
+    pub const fn chart_bar() -> crate::Icon { super::ALL[659] }
     /// The `chart-bar-big` icon.
     #[inline]
-    pub const fn chart_bar_big() -> crate::Icon { super::ALL[462] }
+    pub const fn chart_bar_big() -> crate::Icon { super::ALL[660] }
     /// The `chart-bar-decreasing` icon.
     #[inline]
-    pub const fn chart_bar_decreasing() -> crate::Icon { super::ALL[463] }
+    pub const fn chart_bar_decreasing() -> crate::Icon { super::ALL[661] }
     /// The `chart-bar-increasing` icon.
     #[inline]
-    pub const fn chart_bar_increasing() -> crate::Icon { super::ALL[464] }
+    pub const fn chart_bar_increasing() -> crate::Icon { super::ALL[662] }
     /// The `chart-bar-popular` icon.
     #[inline]
-    pub const fn chart_bar_popular() -> crate::Icon { super::ALL[465] }
+    pub const fn chart_bar_popular() -> crate::Icon { super::ALL[663] }
     /// The `chart-bar-stacked` icon.
     #[inline]
-    pub const fn chart_bar_stacked() -> crate::Icon { super::ALL[466] }
+    pub const fn chart_bar_stacked() -> crate::Icon { super::ALL[664] }
     /// The `chart-bell-curve` icon.
     #[inline]
-    pub const fn chart_bell_curve() -> crate::Icon { super::ALL[467] }
+    pub const fn chart_bell_curve() -> crate::Icon { super::ALL[665] }
     /// The `chart-bubble` icon.
     #[inline]
-    pub const fn chart_bubble() -> crate::Icon { super::ALL[468] }
+    pub const fn chart_bubble() -> crate::Icon { super::ALL[666] }
     /// The `chart-candle` icon.
     #[inline]
-    pub const fn chart_candle() -> crate::Icon { super::ALL[469] }
+    pub const fn chart_candle() -> crate::Icon { super::ALL[667] }
     /// The `chart-candlestick` icon.
     #[inline]
-    pub const fn chart_candlestick() -> crate::Icon { super::ALL[470] }
+    pub const fn chart_candlestick() -> crate::Icon { super::ALL[668] }
     /// The `chart-circles` icon.
     #[inline]
-    pub const fn chart_circles() -> crate::Icon { super::ALL[471] }
+    pub const fn chart_circles() -> crate::Icon { super::ALL[669] }
     /// The `chart-cohort` icon.
     #[inline]
-    pub const fn chart_cohort() -> crate::Icon { super::ALL[472] }
+    pub const fn chart_cohort() -> crate::Icon { super::ALL[670] }
     /// The `chart-column` icon.
     #[inline]
-    pub const fn chart_column() -> crate::Icon { super::ALL[473] }
+    pub const fn chart_column() -> crate::Icon { super::ALL[671] }
     /// The `chart-column-big` icon.
     #[inline]
-    pub const fn chart_column_big() -> crate::Icon { super::ALL[474] }
+    pub const fn chart_column_big() -> crate::Icon { super::ALL[672] }
     /// The `chart-column-decreasing` icon.
     #[inline]
-    pub const fn chart_column_decreasing() -> crate::Icon { super::ALL[475] }
+    pub const fn chart_column_decreasing() -> crate::Icon { super::ALL[673] }
     /// The `chart-column-increasing` icon.
     #[inline]
-    pub const fn chart_column_increasing() -> crate::Icon { super::ALL[476] }
+    pub const fn chart_column_increasing() -> crate::Icon { super::ALL[674] }
     /// The `chart-column-stacked` icon.
     #[inline]
-    pub const fn chart_column_stacked() -> crate::Icon { super::ALL[477] }
+    pub const fn chart_column_stacked() -> crate::Icon { super::ALL[675] }
     /// The `chart-covariate` icon.
     #[inline]
-    pub const fn chart_covariate() -> crate::Icon { super::ALL[478] }
+    pub const fn chart_covariate() -> crate::Icon { super::ALL[676] }
     /// The `chart-donut` icon.
     #[inline]
-    pub const fn chart_donut() -> crate::Icon { super::ALL[479] }
+    pub const fn chart_donut() -> crate::Icon { super::ALL[677] }
     /// The `chart-dots` icon.
     #[inline]
-    pub const fn chart_dots() -> crate::Icon { super::ALL[480] }
+    pub const fn chart_dots() -> crate::Icon { super::ALL[678] }
     /// The `chart-funnel` icon.
     #[inline]
-    pub const fn chart_funnel() -> crate::Icon { super::ALL[481] }
+    pub const fn chart_funnel() -> crate::Icon { super::ALL[679] }
     /// The `chart-gantt` icon.
     #[inline]
-    pub const fn chart_gantt() -> crate::Icon { super::ALL[482] }
+    pub const fn chart_gantt() -> crate::Icon { super::ALL[680] }
     /// The `chart-grid-dots` icon.
     #[inline]
-    pub const fn chart_grid_dots() -> crate::Icon { super::ALL[483] }
+    pub const fn chart_grid_dots() -> crate::Icon { super::ALL[681] }
     /// The `chart-histogram` icon.
     #[inline]
-    pub const fn chart_histogram() -> crate::Icon { super::ALL[484] }
+    pub const fn chart_histogram() -> crate::Icon { super::ALL[682] }
     /// The `chart-infographic` icon.
     #[inline]
-    pub const fn chart_infographic() -> crate::Icon { super::ALL[485] }
+    pub const fn chart_infographic() -> crate::Icon { super::ALL[683] }
     /// The `chart-line` icon.
     #[inline]
-    pub const fn chart_line() -> crate::Icon { super::ALL[486] }
+    pub const fn chart_line() -> crate::Icon { super::ALL[684] }
     /// The `chart-network` icon.
     #[inline]
-    pub const fn chart_network() -> crate::Icon { super::ALL[487] }
+    pub const fn chart_network() -> crate::Icon { super::ALL[685] }
     /// The `chart-no-axes-column` icon.
     #[inline]
-    pub const fn chart_no_axes_column() -> crate::Icon { super::ALL[488] }
+    pub const fn chart_no_axes_column() -> crate::Icon { super::ALL[686] }
     /// The `chart-no-axes-column-decreasing` icon.
     #[inline]
-    pub const fn chart_no_axes_column_decreasing() -> crate::Icon { super::ALL[489] }
+    pub const fn chart_no_axes_column_decreasing() -> crate::Icon { super::ALL[687] }
     /// The `chart-no-axes-column-increasing` icon.
     #[inline]
-    pub const fn chart_no_axes_column_increasing() -> crate::Icon { super::ALL[490] }
+    pub const fn chart_no_axes_column_increasing() -> crate::Icon { super::ALL[688] }
     /// The `chart-no-axes-combined` icon.
     #[inline]
-    pub const fn chart_no_axes_combined() -> crate::Icon { super::ALL[491] }
+    pub const fn chart_no_axes_combined() -> crate::Icon { super::ALL[689] }
     /// The `chart-no-axes-gantt` icon.
     #[inline]
-    pub const fn chart_no_axes_gantt() -> crate::Icon { super::ALL[492] }
+    pub const fn chart_no_axes_gantt() -> crate::Icon { super::ALL[690] }
     /// The `chart-pie` icon.
     #[inline]
-    pub const fn chart_pie() -> crate::Icon { super::ALL[493] }
+    pub const fn chart_pie() -> crate::Icon { super::ALL[691] }
     /// The `chart-ppf` icon.
     #[inline]
-    pub const fn chart_ppf() -> crate::Icon { super::ALL[494] }
+    pub const fn chart_ppf() -> crate::Icon { super::ALL[692] }
     /// The `chart-quadrant` icon.
     #[inline]
-    pub const fn chart_quadrant() -> crate::Icon { super::ALL[495] }
+    pub const fn chart_quadrant() -> crate::Icon { super::ALL[693] }
     /// The `chart-radar` icon.
     #[inline]
-    pub const fn chart_radar() -> crate::Icon { super::ALL[496] }
+    pub const fn chart_radar() -> crate::Icon { super::ALL[694] }
     /// The `chart-sankey` icon.
     #[inline]
-    pub const fn chart_sankey() -> crate::Icon { super::ALL[497] }
+    pub const fn chart_sankey() -> crate::Icon { super::ALL[695] }
     /// The `chart-scatter` icon.
     #[inline]
-    pub const fn chart_scatter() -> crate::Icon { super::ALL[498] }
+    pub const fn chart_scatter() -> crate::Icon { super::ALL[696] }
     /// The `chart-spline` icon.
     #[inline]
-    pub const fn chart_spline() -> crate::Icon { super::ALL[499] }
+    pub const fn chart_spline() -> crate::Icon { super::ALL[697] }
     /// The `chart-treemap` icon.
     #[inline]
-    pub const fn chart_treemap() -> crate::Icon { super::ALL[500] }
+    pub const fn chart_treemap() -> crate::Icon { super::ALL[698] }
     /// The `check` icon.
     #[inline]
-    pub const fn check() -> crate::Icon { super::ALL[501] }
+    pub const fn check() -> crate::Icon { super::ALL[699] }
     /// The `check-check` icon.
     #[inline]
-    pub const fn check_check() -> crate::Icon { super::ALL[502] }
+    pub const fn check_check() -> crate::Icon { super::ALL[700] }
     /// The `check-line` icon.
     #[inline]
-    pub const fn check_line() -> crate::Icon { super::ALL[503] }
+    pub const fn check_line() -> crate::Icon { super::ALL[701] }
     /// The `checkup-list` icon.
     #[inline]
-    pub const fn checkup_list() -> crate::Icon { super::ALL[504] }
+    pub const fn checkup_list() -> crate::Icon { super::ALL[702] }
     /// The `cheese` icon.
     #[inline]
-    pub const fn cheese() -> crate::Icon { super::ALL[505] }
+    pub const fn cheese() -> crate::Icon { super::ALL[703] }
     /// The `chef-hat` icon.
     #[inline]
-    pub const fn chef_hat() -> crate::Icon { super::ALL[506] }
+    pub const fn chef_hat() -> crate::Icon { super::ALL[704] }
     /// The `cherry` icon.
     #[inline]
-    pub const fn cherry() -> crate::Icon { super::ALL[507] }
+    pub const fn cherry() -> crate::Icon { super::ALL[705] }
     /// The `chess` icon.
     #[inline]
-    pub const fn chess() -> crate::Icon { super::ALL[508] }
+    pub const fn chess() -> crate::Icon { super::ALL[706] }
     /// The `chess-bishop` icon.
     #[inline]
-    pub const fn chess_bishop() -> crate::Icon { super::ALL[509] }
+    pub const fn chess_bishop() -> crate::Icon { super::ALL[707] }
     /// The `chess-king` icon.
     #[inline]
-    pub const fn chess_king() -> crate::Icon { super::ALL[510] }
+    pub const fn chess_king() -> crate::Icon { super::ALL[708] }
     /// The `chess-knight` icon.
     #[inline]
-    pub const fn chess_knight() -> crate::Icon { super::ALL[511] }
+    pub const fn chess_knight() -> crate::Icon { super::ALL[709] }
     /// The `chess-pawn` icon.
     #[inline]
-    pub const fn chess_pawn() -> crate::Icon { super::ALL[512] }
+    pub const fn chess_pawn() -> crate::Icon { super::ALL[710] }
     /// The `chess-queen` icon.
     #[inline]
-    pub const fn chess_queen() -> crate::Icon { super::ALL[513] }
+    pub const fn chess_queen() -> crate::Icon { super::ALL[711] }
     /// The `chess-rook` icon.
     #[inline]
-    pub const fn chess_rook() -> crate::Icon { super::ALL[514] }
+    pub const fn chess_rook() -> crate::Icon { super::ALL[712] }
     /// The `chevron-down` icon.
     #[inline]
-    pub const fn chevron_down() -> crate::Icon { super::ALL[515] }
+    pub const fn chevron_down() -> crate::Icon { super::ALL[713] }
     /// The `chevron-first` icon.
     #[inline]
-    pub const fn chevron_first() -> crate::Icon { super::ALL[516] }
+    pub const fn chevron_first() -> crate::Icon { super::ALL[714] }
     /// The `chevron-last` icon.
     #[inline]
-    pub const fn chevron_last() -> crate::Icon { super::ALL[517] }
+    pub const fn chevron_last() -> crate::Icon { super::ALL[715] }
     /// The `chevron-left` icon.
     #[inline]
-    pub const fn chevron_left() -> crate::Icon { super::ALL[518] }
+    pub const fn chevron_left() -> crate::Icon { super::ALL[716] }
     /// The `chevron-right` icon.
     #[inline]
-    pub const fn chevron_right() -> crate::Icon { super::ALL[519] }
+    pub const fn chevron_right() -> crate::Icon { super::ALL[717] }
     /// The `chevron-up` icon.
     #[inline]
-    pub const fn chevron_up() -> crate::Icon { super::ALL[520] }
+    pub const fn chevron_up() -> crate::Icon { super::ALL[718] }
     /// The `chevrons-down` icon.
     #[inline]
-    pub const fn chevrons_down() -> crate::Icon { super::ALL[521] }
+    pub const fn chevrons_down() -> crate::Icon { super::ALL[719] }
     /// The `chevrons-down-up` icon.
     #[inline]
-    pub const fn chevrons_down_up() -> crate::Icon { super::ALL[522] }
+    pub const fn chevrons_down_up() -> crate::Icon { super::ALL[720] }
     /// The `chevrons-from-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn chevrons_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[523] }
+    pub const fn chevrons_from_axis_dashed_horizontal() -> crate::Icon { super::ALL[721] }
     /// The `chevrons-from-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn chevrons_from_axis_dashed_vertical() -> crate::Icon { super::ALL[524] }
+    pub const fn chevrons_from_axis_dashed_vertical() -> crate::Icon { super::ALL[722] }
     /// The `chevrons-from-axis-horizontal` icon.
     #[inline]
-    pub const fn chevrons_from_axis_horizontal() -> crate::Icon { super::ALL[525] }
+    pub const fn chevrons_from_axis_horizontal() -> crate::Icon { super::ALL[723] }
     /// The `chevrons-from-axis-vertical` icon.
     #[inline]
-    pub const fn chevrons_from_axis_vertical() -> crate::Icon { super::ALL[526] }
+    pub const fn chevrons_from_axis_vertical() -> crate::Icon { super::ALL[724] }
     /// The `chevrons-left` icon.
     #[inline]
-    pub const fn chevrons_left() -> crate::Icon { super::ALL[527] }
+    pub const fn chevrons_left() -> crate::Icon { super::ALL[725] }
     /// The `chevrons-left-right` icon.
     #[inline]
-    pub const fn chevrons_left_right() -> crate::Icon { super::ALL[528] }
+    pub const fn chevrons_left_right() -> crate::Icon { super::ALL[726] }
     /// The `chevrons-left-right-ellipsis` icon.
     #[inline]
-    pub const fn chevrons_left_right_ellipsis() -> crate::Icon { super::ALL[529] }
+    pub const fn chevrons_left_right_ellipsis() -> crate::Icon { super::ALL[727] }
     /// The `chevrons-right` icon.
     #[inline]
-    pub const fn chevrons_right() -> crate::Icon { super::ALL[530] }
+    pub const fn chevrons_right() -> crate::Icon { super::ALL[728] }
     /// The `chevrons-right-left` icon.
     #[inline]
-    pub const fn chevrons_right_left() -> crate::Icon { super::ALL[531] }
+    pub const fn chevrons_right_left() -> crate::Icon { super::ALL[729] }
     /// The `chevrons-to-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn chevrons_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[532] }
+    pub const fn chevrons_to_axis_dashed_horizontal() -> crate::Icon { super::ALL[730] }
     /// The `chevrons-to-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn chevrons_to_axis_dashed_vertical() -> crate::Icon { super::ALL[533] }
+    pub const fn chevrons_to_axis_dashed_vertical() -> crate::Icon { super::ALL[731] }
     /// The `chevrons-to-axis-horizontal` icon.
     #[inline]
-    pub const fn chevrons_to_axis_horizontal() -> crate::Icon { super::ALL[534] }
+    pub const fn chevrons_to_axis_horizontal() -> crate::Icon { super::ALL[732] }
     /// The `chevrons-to-axis-vertical` icon.
     #[inline]
-    pub const fn chevrons_to_axis_vertical() -> crate::Icon { super::ALL[535] }
+    pub const fn chevrons_to_axis_vertical() -> crate::Icon { super::ALL[733] }
     /// The `chevrons-up` icon.
     #[inline]
-    pub const fn chevrons_up() -> crate::Icon { super::ALL[536] }
+    pub const fn chevrons_up() -> crate::Icon { super::ALL[734] }
     /// The `chevrons-up-down` icon.
     #[inline]
-    pub const fn chevrons_up_down() -> crate::Icon { super::ALL[537] }
+    pub const fn chevrons_up_down() -> crate::Icon { super::ALL[735] }
     /// The `chocolate` icon.
     #[inline]
-    pub const fn chocolate() -> crate::Icon { super::ALL[538] }
+    pub const fn chocolate() -> crate::Icon { super::ALL[736] }
     /// The `chocolate-bar` icon.
     #[inline]
-    pub const fn chocolate_bar() -> crate::Icon { super::ALL[539] }
+    pub const fn chocolate_bar() -> crate::Icon { super::ALL[737] }
     /// The `christmas-tree` icon.
     #[inline]
-    pub const fn christmas_tree() -> crate::Icon { super::ALL[540] }
+    pub const fn christmas_tree() -> crate::Icon { super::ALL[738] }
     /// The `church` icon.
     #[inline]
-    pub const fn church() -> crate::Icon { super::ALL[541] }
+    pub const fn church() -> crate::Icon { super::ALL[739] }
     /// The `cigarette` icon.
     #[inline]
-    pub const fn cigarette() -> crate::Icon { super::ALL[542] }
+    pub const fn cigarette() -> crate::Icon { super::ALL[740] }
     /// The `cigarette-off` icon.
     #[inline]
-    pub const fn cigarette_off() -> crate::Icon { super::ALL[543] }
+    pub const fn cigarette_off() -> crate::Icon { super::ALL[741] }
     /// The `cinema` icon.
     #[inline]
-    pub const fn cinema() -> crate::Icon { super::ALL[544] }
+    pub const fn cinema() -> crate::Icon { super::ALL[742] }
     /// The `circle` icon.
     #[inline]
-    pub const fn circle() -> crate::Icon { super::ALL[545] }
+    pub const fn circle() -> crate::Icon { super::ALL[743] }
     /// The `circle-arrow-down` icon.
     #[inline]
-    pub const fn circle_arrow_down() -> crate::Icon { super::ALL[546] }
+    pub const fn circle_arrow_down() -> crate::Icon { super::ALL[744] }
     /// The `circle-arrow-down-left-exit` icon.
     #[inline]
-    pub const fn circle_arrow_down_left_exit() -> crate::Icon { super::ALL[547] }
+    pub const fn circle_arrow_down_left_exit() -> crate::Icon { super::ALL[745] }
     /// The `circle-arrow-down-right-exit` icon.
     #[inline]
-    pub const fn circle_arrow_down_right_exit() -> crate::Icon { super::ALL[548] }
+    pub const fn circle_arrow_down_right_exit() -> crate::Icon { super::ALL[746] }
     /// The `circle-arrow-left` icon.
     #[inline]
-    pub const fn circle_arrow_left() -> crate::Icon { super::ALL[549] }
+    pub const fn circle_arrow_left() -> crate::Icon { super::ALL[747] }
     /// The `circle-arrow-right` icon.
     #[inline]
-    pub const fn circle_arrow_right() -> crate::Icon { super::ALL[550] }
+    pub const fn circle_arrow_right() -> crate::Icon { super::ALL[748] }
     /// The `circle-arrow-up` icon.
     #[inline]
-    pub const fn circle_arrow_up() -> crate::Icon { super::ALL[551] }
+    pub const fn circle_arrow_up() -> crate::Icon { super::ALL[749] }
     /// The `circle-arrow-up-left-exit` icon.
     #[inline]
-    pub const fn circle_arrow_up_left_exit() -> crate::Icon { super::ALL[552] }
+    pub const fn circle_arrow_up_left_exit() -> crate::Icon { super::ALL[750] }
     /// The `circle-arrow-up-right-exit` icon.
     #[inline]
-    pub const fn circle_arrow_up_right_exit() -> crate::Icon { super::ALL[553] }
+    pub const fn circle_arrow_up_right_exit() -> crate::Icon { super::ALL[751] }
+    /// The `circle-asterisk` icon.
+    #[inline]
+    pub const fn circle_asterisk() -> crate::Icon { super::ALL[752] }
     /// The `circle-bounce` icon.
     #[inline]
-    pub const fn circle_bounce() -> crate::Icon { super::ALL[554] }
+    pub const fn circle_bounce() -> crate::Icon { super::ALL[753] }
     /// The `circle-check` icon.
     #[inline]
-    pub const fn circle_check() -> crate::Icon { super::ALL[555] }
+    pub const fn circle_check() -> crate::Icon { super::ALL[754] }
     /// The `circle-check-big` icon.
     #[inline]
-    pub const fn circle_check_big() -> crate::Icon { super::ALL[556] }
+    pub const fn circle_check_big() -> crate::Icon { super::ALL[755] }
     /// The `circle-chevron-down` icon.
     #[inline]
-    pub const fn circle_chevron_down() -> crate::Icon { super::ALL[557] }
+    pub const fn circle_chevron_down() -> crate::Icon { super::ALL[756] }
     /// The `circle-chevron-left` icon.
     #[inline]
-    pub const fn circle_chevron_left() -> crate::Icon { super::ALL[558] }
+    pub const fn circle_chevron_left() -> crate::Icon { super::ALL[757] }
     /// The `circle-chevron-right` icon.
     #[inline]
-    pub const fn circle_chevron_right() -> crate::Icon { super::ALL[559] }
+    pub const fn circle_chevron_right() -> crate::Icon { super::ALL[758] }
     /// The `circle-chevron-up` icon.
     #[inline]
-    pub const fn circle_chevron_up() -> crate::Icon { super::ALL[560] }
+    pub const fn circle_chevron_up() -> crate::Icon { super::ALL[759] }
     /// The `circle-chevrons-down` icon.
     #[inline]
-    pub const fn circle_chevrons_down() -> crate::Icon { super::ALL[561] }
+    pub const fn circle_chevrons_down() -> crate::Icon { super::ALL[760] }
     /// The `circle-chevrons-left` icon.
     #[inline]
-    pub const fn circle_chevrons_left() -> crate::Icon { super::ALL[562] }
+    pub const fn circle_chevrons_left() -> crate::Icon { super::ALL[761] }
     /// The `circle-chevrons-right` icon.
     #[inline]
-    pub const fn circle_chevrons_right() -> crate::Icon { super::ALL[563] }
+    pub const fn circle_chevrons_right() -> crate::Icon { super::ALL[762] }
     /// The `circle-chevrons-up` icon.
     #[inline]
-    pub const fn circle_chevrons_up() -> crate::Icon { super::ALL[564] }
+    pub const fn circle_chevrons_up() -> crate::Icon { super::ALL[763] }
     /// The `circle-dashed` icon.
     #[inline]
-    pub const fn circle_dashed() -> crate::Icon { super::ALL[565] }
+    pub const fn circle_dashed() -> crate::Icon { super::ALL[764] }
     /// The `circle-dashed-check` icon.
     #[inline]
-    pub const fn circle_dashed_check() -> crate::Icon { super::ALL[566] }
+    pub const fn circle_dashed_check() -> crate::Icon { super::ALL[765] }
+    /// The `circle-dashed-minus` icon.
+    #[inline]
+    pub const fn circle_dashed_minus() -> crate::Icon { super::ALL[766] }
+    /// The `circle-dashed-percentage` icon.
+    #[inline]
+    pub const fn circle_dashed_percentage() -> crate::Icon { super::ALL[767] }
+    /// The `circle-dashed-plus` icon.
+    #[inline]
+    pub const fn circle_dashed_plus() -> crate::Icon { super::ALL[768] }
+    /// The `circle-dashed-x` icon.
+    #[inline]
+    pub const fn circle_dashed_x() -> crate::Icon { super::ALL[769] }
     /// The `circle-divide` icon.
     #[inline]
-    pub const fn circle_divide() -> crate::Icon { super::ALL[567] }
+    pub const fn circle_divide() -> crate::Icon { super::ALL[770] }
     /// The `circle-dollar-sign` icon.
     #[inline]
-    pub const fn circle_dollar_sign() -> crate::Icon { super::ALL[568] }
+    pub const fn circle_dollar_sign() -> crate::Icon { super::ALL[771] }
     /// The `circle-dot` icon.
     #[inline]
-    pub const fn circle_dot() -> crate::Icon { super::ALL[569] }
+    pub const fn circle_dot() -> crate::Icon { super::ALL[772] }
     /// The `circle-dot-dashed` icon.
     #[inline]
-    pub const fn circle_dot_dashed() -> crate::Icon { super::ALL[570] }
+    pub const fn circle_dot_dashed() -> crate::Icon { super::ALL[773] }
+    /// The `circle-dotted` icon.
+    #[inline]
+    pub const fn circle_dotted() -> crate::Icon { super::ALL[774] }
     /// The `circle-ellipsis` icon.
     #[inline]
-    pub const fn circle_ellipsis() -> crate::Icon { super::ALL[571] }
+    pub const fn circle_ellipsis() -> crate::Icon { super::ALL[775] }
     /// The `circle-equal` icon.
     #[inline]
-    pub const fn circle_equal() -> crate::Icon { super::ALL[572] }
+    pub const fn circle_equal() -> crate::Icon { super::ALL[776] }
     /// The `circle-euro` icon.
     #[inline]
-    pub const fn circle_euro() -> crate::Icon { super::ALL[573] }
+    pub const fn circle_euro() -> crate::Icon { super::ALL[777] }
     /// The `circle-exclamation-point` icon.
     #[inline]
-    pub const fn circle_exclamation_point() -> crate::Icon { super::ALL[574] }
+    pub const fn circle_exclamation_point() -> crate::Icon { super::ALL[778] }
     /// The `circle-fading-arrow-up` icon.
     #[inline]
-    pub const fn circle_fading_arrow_up() -> crate::Icon { super::ALL[575] }
+    pub const fn circle_fading_arrow_up() -> crate::Icon { super::ALL[779] }
     /// The `circle-fading-check` icon.
     #[inline]
-    pub const fn circle_fading_check() -> crate::Icon { super::ALL[576] }
+    pub const fn circle_fading_check() -> crate::Icon { super::ALL[780] }
     /// The `circle-fading-play` icon.
     #[inline]
-    pub const fn circle_fading_play() -> crate::Icon { super::ALL[577] }
+    pub const fn circle_fading_play() -> crate::Icon { super::ALL[781] }
     /// The `circle-fading-plus` icon.
     #[inline]
-    pub const fn circle_fading_plus() -> crate::Icon { super::ALL[578] }
+    pub const fn circle_fading_plus() -> crate::Icon { super::ALL[782] }
     /// The `circle-filled` icon.
     #[inline]
-    pub const fn circle_filled() -> crate::Icon { super::ALL[579] }
+    pub const fn circle_filled() -> crate::Icon { super::ALL[783] }
     /// The `circle-gauge` icon.
     #[inline]
-    pub const fn circle_gauge() -> crate::Icon { super::ALL[580] }
+    pub const fn circle_gauge() -> crate::Icon { super::ALL[784] }
+    /// The `circle-half` icon.
+    #[inline]
+    pub const fn circle_half() -> crate::Icon { super::ALL[785] }
+    /// The `circle-half-vertical` icon.
+    #[inline]
+    pub const fn circle_half_vertical() -> crate::Icon { super::ALL[786] }
+    /// The `circle-heart` icon.
+    #[inline]
+    pub const fn circle_heart() -> crate::Icon { super::ALL[787] }
+    /// The `circle-key` icon.
+    #[inline]
+    pub const fn circle_key() -> crate::Icon { super::ALL[788] }
     /// The `circle-letter-a` icon.
     #[inline]
-    pub const fn circle_letter_a() -> crate::Icon { super::ALL[581] }
+    pub const fn circle_letter_a() -> crate::Icon { super::ALL[789] }
     /// The `circle-letter-b` icon.
     #[inline]
-    pub const fn circle_letter_b() -> crate::Icon { super::ALL[582] }
+    pub const fn circle_letter_b() -> crate::Icon { super::ALL[790] }
     /// The `circle-letter-c` icon.
     #[inline]
-    pub const fn circle_letter_c() -> crate::Icon { super::ALL[583] }
+    pub const fn circle_letter_c() -> crate::Icon { super::ALL[791] }
     /// The `circle-letter-d` icon.
     #[inline]
-    pub const fn circle_letter_d() -> crate::Icon { super::ALL[584] }
+    pub const fn circle_letter_d() -> crate::Icon { super::ALL[792] }
     /// The `circle-letter-e` icon.
     #[inline]
-    pub const fn circle_letter_e() -> crate::Icon { super::ALL[585] }
+    pub const fn circle_letter_e() -> crate::Icon { super::ALL[793] }
     /// The `circle-letter-f` icon.
     #[inline]
-    pub const fn circle_letter_f() -> crate::Icon { super::ALL[586] }
+    pub const fn circle_letter_f() -> crate::Icon { super::ALL[794] }
     /// The `circle-letter-g` icon.
     #[inline]
-    pub const fn circle_letter_g() -> crate::Icon { super::ALL[587] }
+    pub const fn circle_letter_g() -> crate::Icon { super::ALL[795] }
     /// The `circle-letter-h` icon.
     #[inline]
-    pub const fn circle_letter_h() -> crate::Icon { super::ALL[588] }
+    pub const fn circle_letter_h() -> crate::Icon { super::ALL[796] }
     /// The `circle-letter-i` icon.
     #[inline]
-    pub const fn circle_letter_i() -> crate::Icon { super::ALL[589] }
+    pub const fn circle_letter_i() -> crate::Icon { super::ALL[797] }
     /// The `circle-letter-j` icon.
     #[inline]
-    pub const fn circle_letter_j() -> crate::Icon { super::ALL[590] }
+    pub const fn circle_letter_j() -> crate::Icon { super::ALL[798] }
     /// The `circle-letter-k` icon.
     #[inline]
-    pub const fn circle_letter_k() -> crate::Icon { super::ALL[591] }
+    pub const fn circle_letter_k() -> crate::Icon { super::ALL[799] }
     /// The `circle-letter-l` icon.
     #[inline]
-    pub const fn circle_letter_l() -> crate::Icon { super::ALL[592] }
+    pub const fn circle_letter_l() -> crate::Icon { super::ALL[800] }
     /// The `circle-letter-m` icon.
     #[inline]
-    pub const fn circle_letter_m() -> crate::Icon { super::ALL[593] }
+    pub const fn circle_letter_m() -> crate::Icon { super::ALL[801] }
     /// The `circle-letter-n` icon.
     #[inline]
-    pub const fn circle_letter_n() -> crate::Icon { super::ALL[594] }
+    pub const fn circle_letter_n() -> crate::Icon { super::ALL[802] }
     /// The `circle-letter-o` icon.
     #[inline]
-    pub const fn circle_letter_o() -> crate::Icon { super::ALL[595] }
+    pub const fn circle_letter_o() -> crate::Icon { super::ALL[803] }
     /// The `circle-letter-p` icon.
     #[inline]
-    pub const fn circle_letter_p() -> crate::Icon { super::ALL[596] }
+    pub const fn circle_letter_p() -> crate::Icon { super::ALL[804] }
     /// The `circle-letter-p-off` icon.
     #[inline]
-    pub const fn circle_letter_p_off() -> crate::Icon { super::ALL[597] }
+    pub const fn circle_letter_p_off() -> crate::Icon { super::ALL[805] }
     /// The `circle-letter-q` icon.
     #[inline]
-    pub const fn circle_letter_q() -> crate::Icon { super::ALL[598] }
+    pub const fn circle_letter_q() -> crate::Icon { super::ALL[806] }
     /// The `circle-letter-r` icon.
     #[inline]
-    pub const fn circle_letter_r() -> crate::Icon { super::ALL[599] }
+    pub const fn circle_letter_r() -> crate::Icon { super::ALL[807] }
     /// The `circle-letter-s` icon.
     #[inline]
-    pub const fn circle_letter_s() -> crate::Icon { super::ALL[600] }
+    pub const fn circle_letter_s() -> crate::Icon { super::ALL[808] }
     /// The `circle-letter-t` icon.
     #[inline]
-    pub const fn circle_letter_t() -> crate::Icon { super::ALL[601] }
+    pub const fn circle_letter_t() -> crate::Icon { super::ALL[809] }
     /// The `circle-letter-u` icon.
     #[inline]
-    pub const fn circle_letter_u() -> crate::Icon { super::ALL[602] }
+    pub const fn circle_letter_u() -> crate::Icon { super::ALL[810] }
     /// The `circle-letter-v` icon.
     #[inline]
-    pub const fn circle_letter_v() -> crate::Icon { super::ALL[603] }
+    pub const fn circle_letter_v() -> crate::Icon { super::ALL[811] }
     /// The `circle-letter-w` icon.
     #[inline]
-    pub const fn circle_letter_w() -> crate::Icon { super::ALL[604] }
+    pub const fn circle_letter_w() -> crate::Icon { super::ALL[812] }
     /// The `circle-letter-x` icon.
     #[inline]
-    pub const fn circle_letter_x() -> crate::Icon { super::ALL[605] }
+    pub const fn circle_letter_x() -> crate::Icon { super::ALL[813] }
     /// The `circle-letter-y` icon.
     #[inline]
-    pub const fn circle_letter_y() -> crate::Icon { super::ALL[606] }
+    pub const fn circle_letter_y() -> crate::Icon { super::ALL[814] }
     /// The `circle-letter-z` icon.
     #[inline]
-    pub const fn circle_letter_z() -> crate::Icon { super::ALL[607] }
+    pub const fn circle_letter_z() -> crate::Icon { super::ALL[815] }
     /// The `circle-minus` icon.
     #[inline]
-    pub const fn circle_minus() -> crate::Icon { super::ALL[608] }
+    pub const fn circle_minus() -> crate::Icon { super::ALL[816] }
     /// The `circle-off` icon.
     #[inline]
-    pub const fn circle_off() -> crate::Icon { super::ALL[609] }
+    pub const fn circle_off() -> crate::Icon { super::ALL[817] }
     /// The `circle-pause` icon.
     #[inline]
-    pub const fn circle_pause() -> crate::Icon { super::ALL[610] }
+    pub const fn circle_pause() -> crate::Icon { super::ALL[818] }
     /// The `circle-percent` icon.
     #[inline]
-    pub const fn circle_percent() -> crate::Icon { super::ALL[611] }
+    pub const fn circle_percent() -> crate::Icon { super::ALL[819] }
+    /// The `circle-percentage` icon.
+    #[inline]
+    pub const fn circle_percentage() -> crate::Icon { super::ALL[820] }
     /// The `circle-person-arms-spread` icon.
     #[inline]
-    pub const fn circle_person_arms_spread() -> crate::Icon { super::ALL[612] }
+    pub const fn circle_person_arms_spread() -> crate::Icon { super::ALL[821] }
     /// The `circle-pile` icon.
     #[inline]
-    pub const fn circle_pile() -> crate::Icon { super::ALL[613] }
+    pub const fn circle_pile() -> crate::Icon { super::ALL[822] }
     /// The `circle-play` icon.
     #[inline]
-    pub const fn circle_play() -> crate::Icon { super::ALL[614] }
+    pub const fn circle_play() -> crate::Icon { super::ALL[823] }
     /// The `circle-plus` icon.
     #[inline]
-    pub const fn circle_plus() -> crate::Icon { super::ALL[615] }
+    pub const fn circle_plus() -> crate::Icon { super::ALL[824] }
+    /// The `circle-plus-minus` icon.
+    #[inline]
+    pub const fn circle_plus_minus() -> crate::Icon { super::ALL[825] }
     /// The `circle-pound-sterling` icon.
     #[inline]
-    pub const fn circle_pound_sterling() -> crate::Icon { super::ALL[616] }
+    pub const fn circle_pound_sterling() -> crate::Icon { super::ALL[826] }
     /// The `circle-power` icon.
     #[inline]
-    pub const fn circle_power() -> crate::Icon { super::ALL[617] }
+    pub const fn circle_power() -> crate::Icon { super::ALL[827] }
     /// The `circle-question-mark` icon.
     #[inline]
-    pub const fn circle_question_mark() -> crate::Icon { super::ALL[618] }
+    pub const fn circle_question_mark() -> crate::Icon { super::ALL[828] }
+    /// The `circle-rectangle` icon.
+    #[inline]
+    pub const fn circle_rectangle() -> crate::Icon { super::ALL[829] }
     /// The `circle-slash` icon.
     #[inline]
-    pub const fn circle_slash() -> crate::Icon { super::ALL[619] }
+    pub const fn circle_slash() -> crate::Icon { super::ALL[830] }
     /// The `circle-slash-2` icon.
     #[inline]
-    pub const fn circle_slash_2() -> crate::Icon { super::ALL[620] }
+    pub const fn circle_slash_2() -> crate::Icon { super::ALL[831] }
     /// The `circle-small` icon.
     #[inline]
-    pub const fn circle_small() -> crate::Icon { super::ALL[621] }
+    pub const fn circle_small() -> crate::Icon { super::ALL[832] }
     /// The `circle-speed-lines` icon.
     #[inline]
-    pub const fn circle_speed_lines() -> crate::Icon { super::ALL[622] }
+    pub const fn circle_speed_lines() -> crate::Icon { super::ALL[833] }
+    /// The `circle-square` icon.
+    #[inline]
+    pub const fn circle_square() -> crate::Icon { super::ALL[834] }
     /// The `circle-star` icon.
     #[inline]
-    pub const fn circle_star() -> crate::Icon { super::ALL[623] }
+    pub const fn circle_star() -> crate::Icon { super::ALL[835] }
     /// The `circle-stop` icon.
     #[inline]
-    pub const fn circle_stop() -> crate::Icon { super::ALL[624] }
+    pub const fn circle_stop() -> crate::Icon { super::ALL[836] }
+    /// The `circle-triangle` icon.
+    #[inline]
+    pub const fn circle_triangle() -> crate::Icon { super::ALL[837] }
     /// The `circle-user` icon.
     #[inline]
-    pub const fn circle_user() -> crate::Icon { super::ALL[625] }
+    pub const fn circle_user() -> crate::Icon { super::ALL[838] }
     /// The `circle-user-round` icon.
     #[inline]
-    pub const fn circle_user_round() -> crate::Icon { super::ALL[626] }
+    pub const fn circle_user_round() -> crate::Icon { super::ALL[839] }
     /// The `circle-x` icon.
     #[inline]
-    pub const fn circle_x() -> crate::Icon { super::ALL[627] }
+    pub const fn circle_x() -> crate::Icon { super::ALL[840] }
+    /// The `circles` icon.
+    #[inline]
+    pub const fn circles() -> crate::Icon { super::ALL[841] }
+    /// The `circles-relation` icon.
+    #[inline]
+    pub const fn circles_relation() -> crate::Icon { super::ALL[842] }
     /// The `circuit-ammeter` icon.
     #[inline]
-    pub const fn circuit_ammeter() -> crate::Icon { super::ALL[628] }
+    pub const fn circuit_ammeter() -> crate::Icon { super::ALL[843] }
     /// The `circuit-battery` icon.
     #[inline]
-    pub const fn circuit_battery() -> crate::Icon { super::ALL[629] }
+    pub const fn circuit_battery() -> crate::Icon { super::ALL[844] }
     /// The `circuit-board` icon.
     #[inline]
-    pub const fn circuit_board() -> crate::Icon { super::ALL[630] }
+    pub const fn circuit_board() -> crate::Icon { super::ALL[845] }
     /// The `circuit-bulb` icon.
     #[inline]
-    pub const fn circuit_bulb() -> crate::Icon { super::ALL[631] }
+    pub const fn circuit_bulb() -> crate::Icon { super::ALL[846] }
     /// The `circuit-capacitor` icon.
     #[inline]
-    pub const fn circuit_capacitor() -> crate::Icon { super::ALL[632] }
+    pub const fn circuit_capacitor() -> crate::Icon { super::ALL[847] }
     /// The `circuit-capacitor-polarized` icon.
     #[inline]
-    pub const fn circuit_capacitor_polarized() -> crate::Icon { super::ALL[633] }
+    pub const fn circuit_capacitor_polarized() -> crate::Icon { super::ALL[848] }
     /// The `circuit-cell` icon.
     #[inline]
-    pub const fn circuit_cell() -> crate::Icon { super::ALL[634] }
+    pub const fn circuit_cell() -> crate::Icon { super::ALL[849] }
     /// The `circuit-changeover` icon.
     #[inline]
-    pub const fn circuit_changeover() -> crate::Icon { super::ALL[635] }
+    pub const fn circuit_changeover() -> crate::Icon { super::ALL[850] }
     /// The `circuit-diode` icon.
     #[inline]
-    pub const fn circuit_diode() -> crate::Icon { super::ALL[636] }
+    pub const fn circuit_diode() -> crate::Icon { super::ALL[851] }
     /// The `circuit-diode-zener` icon.
     #[inline]
-    pub const fn circuit_diode_zener() -> crate::Icon { super::ALL[637] }
+    pub const fn circuit_diode_zener() -> crate::Icon { super::ALL[852] }
     /// The `circuit-ground` icon.
     #[inline]
-    pub const fn circuit_ground() -> crate::Icon { super::ALL[638] }
+    pub const fn circuit_ground() -> crate::Icon { super::ALL[853] }
     /// The `circuit-ground-digital` icon.
     #[inline]
-    pub const fn circuit_ground_digital() -> crate::Icon { super::ALL[639] }
+    pub const fn circuit_ground_digital() -> crate::Icon { super::ALL[854] }
     /// The `circuit-inductor` icon.
     #[inline]
-    pub const fn circuit_inductor() -> crate::Icon { super::ALL[640] }
+    pub const fn circuit_inductor() -> crate::Icon { super::ALL[855] }
     /// The `circuit-motor` icon.
     #[inline]
-    pub const fn circuit_motor() -> crate::Icon { super::ALL[641] }
+    pub const fn circuit_motor() -> crate::Icon { super::ALL[856] }
     /// The `circuit-pushbutton` icon.
     #[inline]
-    pub const fn circuit_pushbutton() -> crate::Icon { super::ALL[642] }
+    pub const fn circuit_pushbutton() -> crate::Icon { super::ALL[857] }
     /// The `circuit-resistor` icon.
     #[inline]
-    pub const fn circuit_resistor() -> crate::Icon { super::ALL[643] }
+    pub const fn circuit_resistor() -> crate::Icon { super::ALL[858] }
     /// The `circuit-switch-closed` icon.
     #[inline]
-    pub const fn circuit_switch_closed() -> crate::Icon { super::ALL[644] }
+    pub const fn circuit_switch_closed() -> crate::Icon { super::ALL[859] }
     /// The `circuit-switch-open` icon.
     #[inline]
-    pub const fn circuit_switch_open() -> crate::Icon { super::ALL[645] }
+    pub const fn circuit_switch_open() -> crate::Icon { super::ALL[860] }
     /// The `circuit-voltmeter` icon.
     #[inline]
-    pub const fn circuit_voltmeter() -> crate::Icon { super::ALL[646] }
+    pub const fn circuit_voltmeter() -> crate::Icon { super::ALL[861] }
     /// The `citrus` icon.
     #[inline]
-    pub const fn citrus() -> crate::Icon { super::ALL[647] }
+    pub const fn citrus() -> crate::Icon { super::ALL[862] }
     /// The `clapperboard` icon.
     #[inline]
-    pub const fn clapperboard() -> crate::Icon { super::ALL[648] }
+    pub const fn clapperboard() -> crate::Icon { super::ALL[863] }
     /// The `clef-alto` icon.
     #[inline]
-    pub const fn clef_alto() -> crate::Icon { super::ALL[649] }
+    pub const fn clef_alto() -> crate::Icon { super::ALL[864] }
     /// The `clef-bass` icon.
     #[inline]
-    pub const fn clef_bass() -> crate::Icon { super::ALL[650] }
+    pub const fn clef_bass() -> crate::Icon { super::ALL[865] }
     /// The `clef-treble` icon.
     #[inline]
-    pub const fn clef_treble() -> crate::Icon { super::ALL[651] }
+    pub const fn clef_treble() -> crate::Icon { super::ALL[866] }
     /// The `cliff-jumping` icon.
     #[inline]
-    pub const fn cliff_jumping() -> crate::Icon { super::ALL[652] }
+    pub const fn cliff_jumping() -> crate::Icon { super::ALL[867] }
     /// The `clipboard` icon.
     #[inline]
-    pub const fn clipboard() -> crate::Icon { super::ALL[653] }
+    pub const fn clipboard() -> crate::Icon { super::ALL[868] }
     /// The `clipboard-check` icon.
     #[inline]
-    pub const fn clipboard_check() -> crate::Icon { super::ALL[654] }
+    pub const fn clipboard_check() -> crate::Icon { super::ALL[869] }
     /// The `clipboard-clock` icon.
     #[inline]
-    pub const fn clipboard_clock() -> crate::Icon { super::ALL[655] }
+    pub const fn clipboard_clock() -> crate::Icon { super::ALL[870] }
     /// The `clipboard-copy` icon.
     #[inline]
-    pub const fn clipboard_copy() -> crate::Icon { super::ALL[656] }
+    pub const fn clipboard_copy() -> crate::Icon { super::ALL[871] }
     /// The `clipboard-list` icon.
     #[inline]
-    pub const fn clipboard_list() -> crate::Icon { super::ALL[657] }
+    pub const fn clipboard_list() -> crate::Icon { super::ALL[872] }
     /// The `clipboard-minus` icon.
     #[inline]
-    pub const fn clipboard_minus() -> crate::Icon { super::ALL[658] }
+    pub const fn clipboard_minus() -> crate::Icon { super::ALL[873] }
     /// The `clipboard-paste` icon.
     #[inline]
-    pub const fn clipboard_paste() -> crate::Icon { super::ALL[659] }
+    pub const fn clipboard_paste() -> crate::Icon { super::ALL[874] }
     /// The `clipboard-pen` icon.
     #[inline]
-    pub const fn clipboard_pen() -> crate::Icon { super::ALL[660] }
+    pub const fn clipboard_pen() -> crate::Icon { super::ALL[875] }
     /// The `clipboard-pen-line` icon.
     #[inline]
-    pub const fn clipboard_pen_line() -> crate::Icon { super::ALL[661] }
+    pub const fn clipboard_pen_line() -> crate::Icon { super::ALL[876] }
     /// The `clipboard-plus` icon.
     #[inline]
-    pub const fn clipboard_plus() -> crate::Icon { super::ALL[662] }
+    pub const fn clipboard_plus() -> crate::Icon { super::ALL[877] }
     /// The `clipboard-type` icon.
     #[inline]
-    pub const fn clipboard_type() -> crate::Icon { super::ALL[663] }
+    pub const fn clipboard_type() -> crate::Icon { super::ALL[878] }
     /// The `clipboard-x` icon.
     #[inline]
-    pub const fn clipboard_x() -> crate::Icon { super::ALL[664] }
+    pub const fn clipboard_x() -> crate::Icon { super::ALL[879] }
     /// The `clock` icon.
     #[inline]
-    pub const fn clock() -> crate::Icon { super::ALL[665] }
+    pub const fn clock() -> crate::Icon { super::ALL[880] }
     /// The `clock-1` icon.
     #[inline]
-    pub const fn clock_1() -> crate::Icon { super::ALL[666] }
+    pub const fn clock_1() -> crate::Icon { super::ALL[881] }
     /// The `clock-10` icon.
     #[inline]
-    pub const fn clock_10() -> crate::Icon { super::ALL[667] }
+    pub const fn clock_10() -> crate::Icon { super::ALL[882] }
     /// The `clock-11` icon.
     #[inline]
-    pub const fn clock_11() -> crate::Icon { super::ALL[668] }
+    pub const fn clock_11() -> crate::Icon { super::ALL[883] }
     /// The `clock-12` icon.
     #[inline]
-    pub const fn clock_12() -> crate::Icon { super::ALL[669] }
+    pub const fn clock_12() -> crate::Icon { super::ALL[884] }
     /// The `clock-2` icon.
     #[inline]
-    pub const fn clock_2() -> crate::Icon { super::ALL[670] }
+    pub const fn clock_2() -> crate::Icon { super::ALL[885] }
     /// The `clock-3` icon.
     #[inline]
-    pub const fn clock_3() -> crate::Icon { super::ALL[671] }
+    pub const fn clock_3() -> crate::Icon { super::ALL[886] }
     /// The `clock-5` icon.
     #[inline]
-    pub const fn clock_5() -> crate::Icon { super::ALL[672] }
+    pub const fn clock_5() -> crate::Icon { super::ALL[887] }
     /// The `clock-6` icon.
     #[inline]
-    pub const fn clock_6() -> crate::Icon { super::ALL[673] }
+    pub const fn clock_6() -> crate::Icon { super::ALL[888] }
     /// The `clock-7` icon.
     #[inline]
-    pub const fn clock_7() -> crate::Icon { super::ALL[674] }
+    pub const fn clock_7() -> crate::Icon { super::ALL[889] }
     /// The `clock-8` icon.
     #[inline]
-    pub const fn clock_8() -> crate::Icon { super::ALL[675] }
+    pub const fn clock_8() -> crate::Icon { super::ALL[890] }
     /// The `clock-9` icon.
     #[inline]
-    pub const fn clock_9() -> crate::Icon { super::ALL[676] }
+    pub const fn clock_9() -> crate::Icon { super::ALL[891] }
     /// The `clock-arrow-down` icon.
     #[inline]
-    pub const fn clock_arrow_down() -> crate::Icon { super::ALL[677] }
+    pub const fn clock_arrow_down() -> crate::Icon { super::ALL[892] }
     /// The `clock-arrow-left` icon.
     #[inline]
-    pub const fn clock_arrow_left() -> crate::Icon { super::ALL[678] }
+    pub const fn clock_arrow_left() -> crate::Icon { super::ALL[893] }
     /// The `clock-arrow-right` icon.
     #[inline]
-    pub const fn clock_arrow_right() -> crate::Icon { super::ALL[679] }
+    pub const fn clock_arrow_right() -> crate::Icon { super::ALL[894] }
     /// The `clock-arrow-up` icon.
     #[inline]
-    pub const fn clock_arrow_up() -> crate::Icon { super::ALL[680] }
+    pub const fn clock_arrow_up() -> crate::Icon { super::ALL[895] }
     /// The `clock-check` icon.
     #[inline]
-    pub const fn clock_check() -> crate::Icon { super::ALL[681] }
+    pub const fn clock_check() -> crate::Icon { super::ALL[896] }
     /// The `clock-exclamation-point` icon.
     #[inline]
-    pub const fn clock_exclamation_point() -> crate::Icon { super::ALL[682] }
+    pub const fn clock_exclamation_point() -> crate::Icon { super::ALL[897] }
     /// The `clock-fading` icon.
     #[inline]
-    pub const fn clock_fading() -> crate::Icon { super::ALL[683] }
+    pub const fn clock_fading() -> crate::Icon { super::ALL[898] }
     /// The `clock-plus` icon.
     #[inline]
-    pub const fn clock_plus() -> crate::Icon { super::ALL[684] }
+    pub const fn clock_plus() -> crate::Icon { super::ALL[899] }
     /// The `closed-caption` icon.
     #[inline]
-    pub const fn closed_caption() -> crate::Icon { super::ALL[685] }
+    pub const fn closed_caption() -> crate::Icon { super::ALL[900] }
     /// The `cloud` icon.
     #[inline]
-    pub const fn cloud() -> crate::Icon { super::ALL[686] }
+    pub const fn cloud() -> crate::Icon { super::ALL[901] }
     /// The `cloud-backup` icon.
     #[inline]
-    pub const fn cloud_backup() -> crate::Icon { super::ALL[687] }
+    pub const fn cloud_backup() -> crate::Icon { super::ALL[902] }
     /// The `cloud-check` icon.
     #[inline]
-    pub const fn cloud_check() -> crate::Icon { super::ALL[688] }
+    pub const fn cloud_check() -> crate::Icon { super::ALL[903] }
     /// The `cloud-cog` icon.
     #[inline]
-    pub const fn cloud_cog() -> crate::Icon { super::ALL[689] }
+    pub const fn cloud_cog() -> crate::Icon { super::ALL[904] }
     /// The `cloud-computing` icon.
     #[inline]
-    pub const fn cloud_computing() -> crate::Icon { super::ALL[690] }
+    pub const fn cloud_computing() -> crate::Icon { super::ALL[905] }
     /// The `cloud-data-connection` icon.
     #[inline]
-    pub const fn cloud_data_connection() -> crate::Icon { super::ALL[691] }
+    pub const fn cloud_data_connection() -> crate::Icon { super::ALL[906] }
     /// The `cloud-download` icon.
     #[inline]
-    pub const fn cloud_download() -> crate::Icon { super::ALL[692] }
+    pub const fn cloud_download() -> crate::Icon { super::ALL[907] }
     /// The `cloud-drizzle` icon.
     #[inline]
-    pub const fn cloud_drizzle() -> crate::Icon { super::ALL[693] }
+    pub const fn cloud_drizzle() -> crate::Icon { super::ALL[908] }
     /// The `cloud-exclamation-point` icon.
     #[inline]
-    pub const fn cloud_exclamation_point() -> crate::Icon { super::ALL[694] }
+    pub const fn cloud_exclamation_point() -> crate::Icon { super::ALL[909] }
     /// The `cloud-fog` icon.
     #[inline]
-    pub const fn cloud_fog() -> crate::Icon { super::ALL[695] }
+    pub const fn cloud_fog() -> crate::Icon { super::ALL[910] }
     /// The `cloud-hail` icon.
     #[inline]
-    pub const fn cloud_hail() -> crate::Icon { super::ALL[696] }
+    pub const fn cloud_hail() -> crate::Icon { super::ALL[911] }
     /// The `cloud-lightning` icon.
     #[inline]
-    pub const fn cloud_lightning() -> crate::Icon { super::ALL[697] }
+    pub const fn cloud_lightning() -> crate::Icon { super::ALL[912] }
     /// The `cloud-moon` icon.
     #[inline]
-    pub const fn cloud_moon() -> crate::Icon { super::ALL[698] }
+    pub const fn cloud_moon() -> crate::Icon { super::ALL[913] }
     /// The `cloud-moon-rain` icon.
     #[inline]
-    pub const fn cloud_moon_rain() -> crate::Icon { super::ALL[699] }
+    pub const fn cloud_moon_rain() -> crate::Icon { super::ALL[914] }
     /// The `cloud-off` icon.
     #[inline]
-    pub const fn cloud_off() -> crate::Icon { super::ALL[700] }
+    pub const fn cloud_off() -> crate::Icon { super::ALL[915] }
     /// The `cloud-rain` icon.
     #[inline]
-    pub const fn cloud_rain() -> crate::Icon { super::ALL[701] }
+    pub const fn cloud_rain() -> crate::Icon { super::ALL[916] }
     /// The `cloud-rain-wind` icon.
     #[inline]
-    pub const fn cloud_rain_wind() -> crate::Icon { super::ALL[702] }
+    pub const fn cloud_rain_wind() -> crate::Icon { super::ALL[917] }
     /// The `cloud-snow` icon.
     #[inline]
-    pub const fn cloud_snow() -> crate::Icon { super::ALL[703] }
+    pub const fn cloud_snow() -> crate::Icon { super::ALL[918] }
     /// The `cloud-sun` icon.
     #[inline]
-    pub const fn cloud_sun() -> crate::Icon { super::ALL[704] }
+    pub const fn cloud_sun() -> crate::Icon { super::ALL[919] }
     /// The `cloud-sun-rain` icon.
     #[inline]
-    pub const fn cloud_sun_rain() -> crate::Icon { super::ALL[705] }
+    pub const fn cloud_sun_rain() -> crate::Icon { super::ALL[920] }
     /// The `cloud-sync` icon.
     #[inline]
-    pub const fn cloud_sync() -> crate::Icon { super::ALL[706] }
+    pub const fn cloud_sync() -> crate::Icon { super::ALL[921] }
     /// The `cloud-upload` icon.
     #[inline]
-    pub const fn cloud_upload() -> crate::Icon { super::ALL[707] }
+    pub const fn cloud_upload() -> crate::Icon { super::ALL[922] }
     /// The `cloudy` icon.
     #[inline]
-    pub const fn cloudy() -> crate::Icon { super::ALL[708] }
+    pub const fn cloudy() -> crate::Icon { super::ALL[923] }
     /// The `clover` icon.
     #[inline]
-    pub const fn clover() -> crate::Icon { super::ALL[709] }
+    pub const fn clover() -> crate::Icon { super::ALL[924] }
     /// The `club` icon.
     #[inline]
-    pub const fn club() -> crate::Icon { super::ALL[710] }
+    pub const fn club() -> crate::Icon { super::ALL[925] }
     /// The `code` icon.
     #[inline]
-    pub const fn code() -> crate::Icon { super::ALL[711] }
+    pub const fn code() -> crate::Icon { super::ALL[926] }
     /// The `code-ai` icon.
     #[inline]
-    pub const fn code_ai() -> crate::Icon { super::ALL[712] }
+    pub const fn code_ai() -> crate::Icon { super::ALL[927] }
     /// The `code-variable` icon.
     #[inline]
-    pub const fn code_variable() -> crate::Icon { super::ALL[713] }
+    pub const fn code_variable() -> crate::Icon { super::ALL[928] }
     /// The `code-xml` icon.
     #[inline]
-    pub const fn code_xml() -> crate::Icon { super::ALL[714] }
+    pub const fn code_xml() -> crate::Icon { super::ALL[929] }
     /// The `codeblock` icon.
     #[inline]
-    pub const fn codeblock() -> crate::Icon { super::ALL[715] }
+    pub const fn codeblock() -> crate::Icon { super::ALL[930] }
     /// The `codepen` icon.
     #[inline]
-    pub const fn codepen() -> crate::Icon { super::ALL[716] }
+    pub const fn codepen() -> crate::Icon { super::ALL[931] }
     /// The `codesandbox` icon.
     #[inline]
-    pub const fn codesandbox() -> crate::Icon { super::ALL[717] }
+    pub const fn codesandbox() -> crate::Icon { super::ALL[932] }
     /// The `coffee` icon.
     #[inline]
-    pub const fn coffee() -> crate::Icon { super::ALL[718] }
+    pub const fn coffee() -> crate::Icon { super::ALL[933] }
     /// The `cog` icon.
     #[inline]
-    pub const fn cog() -> crate::Icon { super::ALL[719] }
+    pub const fn cog() -> crate::Icon { super::ALL[934] }
     /// The `coins` icon.
     #[inline]
-    pub const fn coins() -> crate::Icon { super::ALL[720] }
+    pub const fn coins() -> crate::Icon { super::ALL[935] }
+    /// The `column-insert-left` icon.
+    #[inline]
+    pub const fn column_insert_left() -> crate::Icon { super::ALL[936] }
+    /// The `column-insert-right` icon.
+    #[inline]
+    pub const fn column_insert_right() -> crate::Icon { super::ALL[937] }
+    /// The `column-remove` icon.
+    #[inline]
+    pub const fn column_remove() -> crate::Icon { super::ALL[938] }
     /// The `columns-2` icon.
     #[inline]
-    pub const fn columns_2() -> crate::Icon { super::ALL[721] }
+    pub const fn columns_2() -> crate::Icon { super::ALL[939] }
     /// The `columns-2-plus-left` icon.
     #[inline]
-    pub const fn columns_2_plus_left() -> crate::Icon { super::ALL[722] }
+    pub const fn columns_2_plus_left() -> crate::Icon { super::ALL[940] }
     /// The `columns-2-plus-right` icon.
     #[inline]
-    pub const fn columns_2_plus_right() -> crate::Icon { super::ALL[723] }
+    pub const fn columns_2_plus_right() -> crate::Icon { super::ALL[941] }
     /// The `columns-3` icon.
     #[inline]
-    pub const fn columns_3() -> crate::Icon { super::ALL[724] }
+    pub const fn columns_3() -> crate::Icon { super::ALL[942] }
     /// The `columns-3-cog` icon.
     #[inline]
-    pub const fn columns_3_cog() -> crate::Icon { super::ALL[725] }
+    pub const fn columns_3_cog() -> crate::Icon { super::ALL[943] }
     /// The `columns-4` icon.
     #[inline]
-    pub const fn columns_4() -> crate::Icon { super::ALL[726] }
+    pub const fn columns_4() -> crate::Icon { super::ALL[944] }
     /// The `combine` icon.
     #[inline]
-    pub const fn combine() -> crate::Icon { super::ALL[727] }
+    pub const fn combine() -> crate::Icon { super::ALL[945] }
     /// The `comet` icon.
     #[inline]
-    pub const fn comet() -> crate::Icon { super::ALL[728] }
+    pub const fn comet() -> crate::Icon { super::ALL[946] }
     /// The `command` icon.
     #[inline]
-    pub const fn command() -> crate::Icon { super::ALL[729] }
+    pub const fn command() -> crate::Icon { super::ALL[947] }
     /// The `compass` icon.
     #[inline]
-    pub const fn compass() -> crate::Icon { super::ALL[730] }
+    pub const fn compass() -> crate::Icon { super::ALL[948] }
     /// The `component` icon.
     #[inline]
-    pub const fn component() -> crate::Icon { super::ALL[731] }
+    pub const fn component() -> crate::Icon { super::ALL[949] }
     /// The `computer` icon.
     #[inline]
-    pub const fn computer() -> crate::Icon { super::ALL[732] }
+    pub const fn computer() -> crate::Icon { super::ALL[950] }
     /// The `concierge-bell` icon.
     #[inline]
-    pub const fn concierge_bell() -> crate::Icon { super::ALL[733] }
+    pub const fn concierge_bell() -> crate::Icon { super::ALL[951] }
     /// The `cone` icon.
     #[inline]
-    pub const fn cone() -> crate::Icon { super::ALL[734] }
+    pub const fn cone() -> crate::Icon { super::ALL[952] }
     /// The `congruent-to` icon.
     #[inline]
-    pub const fn congruent_to() -> crate::Icon { super::ALL[735] }
+    pub const fn congruent_to() -> crate::Icon { super::ALL[953] }
     /// The `connection` icon.
     #[inline]
-    pub const fn connection() -> crate::Icon { super::ALL[736] }
+    pub const fn connection() -> crate::Icon { super::ALL[954] }
     /// The `construction` icon.
     #[inline]
-    pub const fn construction() -> crate::Icon { super::ALL[737] }
+    pub const fn construction() -> crate::Icon { super::ALL[955] }
     /// The `contact` icon.
     #[inline]
-    pub const fn contact() -> crate::Icon { super::ALL[738] }
+    pub const fn contact() -> crate::Icon { super::ALL[956] }
     /// The `contact-round` icon.
     #[inline]
-    pub const fn contact_round() -> crate::Icon { super::ALL[739] }
+    pub const fn contact_round() -> crate::Icon { super::ALL[957] }
     /// The `container` icon.
     #[inline]
-    pub const fn container() -> crate::Icon { super::ALL[740] }
+    pub const fn container() -> crate::Icon { super::ALL[958] }
     /// The `contrast` icon.
     #[inline]
-    pub const fn contrast() -> crate::Icon { super::ALL[741] }
+    pub const fn contrast() -> crate::Icon { super::ALL[959] }
     /// The `cooker` icon.
     #[inline]
-    pub const fn cooker() -> crate::Icon { super::ALL[742] }
+    pub const fn cooker() -> crate::Icon { super::ALL[960] }
     /// The `cookie` icon.
     #[inline]
-    pub const fn cookie() -> crate::Icon { super::ALL[743] }
+    pub const fn cookie() -> crate::Icon { super::ALL[961] }
     /// The `cooking-pot` icon.
     #[inline]
-    pub const fn cooking_pot() -> crate::Icon { super::ALL[744] }
+    pub const fn cooking_pot() -> crate::Icon { super::ALL[962] }
     /// The `copy` icon.
     #[inline]
-    pub const fn copy() -> crate::Icon { super::ALL[745] }
+    pub const fn copy() -> crate::Icon { super::ALL[963] }
     /// The `copy-check` icon.
     #[inline]
-    pub const fn copy_check() -> crate::Icon { super::ALL[746] }
+    pub const fn copy_check() -> crate::Icon { super::ALL[964] }
     /// The `copy-minus` icon.
     #[inline]
-    pub const fn copy_minus() -> crate::Icon { super::ALL[747] }
+    pub const fn copy_minus() -> crate::Icon { super::ALL[965] }
     /// The `copy-plus` icon.
     #[inline]
-    pub const fn copy_plus() -> crate::Icon { super::ALL[748] }
+    pub const fn copy_plus() -> crate::Icon { super::ALL[966] }
     /// The `copy-slash` icon.
     #[inline]
-    pub const fn copy_slash() -> crate::Icon { super::ALL[749] }
+    pub const fn copy_slash() -> crate::Icon { super::ALL[967] }
     /// The `copy-x` icon.
     #[inline]
-    pub const fn copy_x() -> crate::Icon { super::ALL[750] }
+    pub const fn copy_x() -> crate::Icon { super::ALL[968] }
     /// The `copyleft` icon.
     #[inline]
-    pub const fn copyleft() -> crate::Icon { super::ALL[751] }
+    pub const fn copyleft() -> crate::Icon { super::ALL[969] }
     /// The `corner-down-left` icon.
     #[inline]
-    pub const fn corner_down_left() -> crate::Icon { super::ALL[752] }
+    pub const fn corner_down_left() -> crate::Icon { super::ALL[970] }
     /// The `corner-down-right` icon.
     #[inline]
-    pub const fn corner_down_right() -> crate::Icon { super::ALL[753] }
+    pub const fn corner_down_right() -> crate::Icon { super::ALL[971] }
     /// The `corner-left-down` icon.
     #[inline]
-    pub const fn corner_left_down() -> crate::Icon { super::ALL[754] }
+    pub const fn corner_left_down() -> crate::Icon { super::ALL[972] }
     /// The `corner-left-up` icon.
     #[inline]
-    pub const fn corner_left_up() -> crate::Icon { super::ALL[755] }
+    pub const fn corner_left_up() -> crate::Icon { super::ALL[973] }
     /// The `corner-right-down` icon.
     #[inline]
-    pub const fn corner_right_down() -> crate::Icon { super::ALL[756] }
+    pub const fn corner_right_down() -> crate::Icon { super::ALL[974] }
     /// The `corner-right-up` icon.
     #[inline]
-    pub const fn corner_right_up() -> crate::Icon { super::ALL[757] }
+    pub const fn corner_right_up() -> crate::Icon { super::ALL[975] }
     /// The `corner-up-left` icon.
     #[inline]
-    pub const fn corner_up_left() -> crate::Icon { super::ALL[758] }
+    pub const fn corner_up_left() -> crate::Icon { super::ALL[976] }
     /// The `corner-up-right` icon.
     #[inline]
-    pub const fn corner_up_right() -> crate::Icon { super::ALL[759] }
+    pub const fn corner_up_right() -> crate::Icon { super::ALL[977] }
     /// The `cpu` icon.
     #[inline]
-    pub const fn cpu() -> crate::Icon { super::ALL[760] }
+    pub const fn cpu() -> crate::Icon { super::ALL[978] }
     /// The `cpu-ai` icon.
     #[inline]
-    pub const fn cpu_ai() -> crate::Icon { super::ALL[761] }
+    pub const fn cpu_ai() -> crate::Icon { super::ALL[979] }
     /// The `crane` icon.
     #[inline]
-    pub const fn crane() -> crate::Icon { super::ALL[762] }
+    pub const fn crane() -> crate::Icon { super::ALL[980] }
     /// The `creative-commons` icon.
     #[inline]
-    pub const fn creative_commons() -> crate::Icon { super::ALL[763] }
+    pub const fn creative_commons() -> crate::Icon { super::ALL[981] }
     /// The `credit-card` icon.
     #[inline]
-    pub const fn credit_card() -> crate::Icon { super::ALL[764] }
+    pub const fn credit_card() -> crate::Icon { super::ALL[982] }
     /// The `credit-card-check` icon.
     #[inline]
-    pub const fn credit_card_check() -> crate::Icon { super::ALL[765] }
+    pub const fn credit_card_check() -> crate::Icon { super::ALL[983] }
     /// The `credit-card-minus` icon.
     #[inline]
-    pub const fn credit_card_minus() -> crate::Icon { super::ALL[766] }
+    pub const fn credit_card_minus() -> crate::Icon { super::ALL[984] }
     /// The `credit-card-plus` icon.
     #[inline]
-    pub const fn credit_card_plus() -> crate::Icon { super::ALL[767] }
+    pub const fn credit_card_plus() -> crate::Icon { super::ALL[985] }
     /// The `credit-card-reader` icon.
     #[inline]
-    pub const fn credit_card_reader() -> crate::Icon { super::ALL[768] }
+    pub const fn credit_card_reader() -> crate::Icon { super::ALL[986] }
     /// The `credit-card-x` icon.
     #[inline]
-    pub const fn credit_card_x() -> crate::Icon { super::ALL[769] }
+    pub const fn credit_card_x() -> crate::Icon { super::ALL[987] }
     /// The `cricket` icon.
     #[inline]
-    pub const fn cricket() -> crate::Icon { super::ALL[770] }
+    pub const fn cricket() -> crate::Icon { super::ALL[988] }
     /// The `croissant` icon.
     #[inline]
-    pub const fn croissant() -> crate::Icon { super::ALL[771] }
+    pub const fn croissant() -> crate::Icon { super::ALL[989] }
     /// The `crop` icon.
     #[inline]
-    pub const fn crop() -> crate::Icon { super::ALL[772] }
+    pub const fn crop() -> crate::Icon { super::ALL[990] }
     /// The `cross` icon.
     #[inline]
-    pub const fn cross() -> crate::Icon { super::ALL[773] }
+    pub const fn cross() -> crate::Icon { super::ALL[991] }
     /// The `crosshair` icon.
     #[inline]
-    pub const fn crosshair() -> crate::Icon { super::ALL[774] }
+    pub const fn crosshair() -> crate::Icon { super::ALL[992] }
     /// The `crown` icon.
     #[inline]
-    pub const fn crown() -> crate::Icon { super::ALL[775] }
+    pub const fn crown() -> crate::Icon { super::ALL[993] }
     /// The `crutches` icon.
     #[inline]
-    pub const fn crutches() -> crate::Icon { super::ALL[776] }
+    pub const fn crutches() -> crate::Icon { super::ALL[994] }
     /// The `crystal-ball` icon.
     #[inline]
-    pub const fn crystal_ball() -> crate::Icon { super::ALL[777] }
+    pub const fn crystal_ball() -> crate::Icon { super::ALL[995] }
     /// The `cuboid` icon.
     #[inline]
-    pub const fn cuboid() -> crate::Icon { super::ALL[778] }
+    pub const fn cuboid() -> crate::Icon { super::ALL[996] }
     /// The `cup` icon.
     #[inline]
-    pub const fn cup() -> crate::Icon { super::ALL[779] }
+    pub const fn cup() -> crate::Icon { super::ALL[997] }
     /// The `cup-soda` icon.
     #[inline]
-    pub const fn cup_soda() -> crate::Icon { super::ALL[780] }
+    pub const fn cup_soda() -> crate::Icon { super::ALL[998] }
     /// The `cupcake` icon.
     #[inline]
-    pub const fn cupcake() -> crate::Icon { super::ALL[781] }
+    pub const fn cupcake() -> crate::Icon { super::ALL[999] }
     /// The `curling` icon.
     #[inline]
-    pub const fn curling() -> crate::Icon { super::ALL[782] }
+    pub const fn curling() -> crate::Icon { super::ALL[1000] }
     /// The `currency` icon.
     #[inline]
-    pub const fn currency() -> crate::Icon { super::ALL[783] }
+    pub const fn currency() -> crate::Icon { super::ALL[1001] }
+    /// The `currency-afghani` icon.
+    #[inline]
+    pub const fn currency_afghani() -> crate::Icon { super::ALL[1002] }
+    /// The `currency-bahraini` icon.
+    #[inline]
+    pub const fn currency_bahraini() -> crate::Icon { super::ALL[1003] }
+    /// The `currency-baht` icon.
+    #[inline]
+    pub const fn currency_baht() -> crate::Icon { super::ALL[1004] }
+    /// The `currency-bitcoin` icon.
+    #[inline]
+    pub const fn currency_bitcoin() -> crate::Icon { super::ALL[1005] }
+    /// The `currency-cent` icon.
+    #[inline]
+    pub const fn currency_cent() -> crate::Icon { super::ALL[1006] }
+    /// The `currency-dinar` icon.
+    #[inline]
+    pub const fn currency_dinar() -> crate::Icon { super::ALL[1007] }
+    /// The `currency-dirham` icon.
+    #[inline]
+    pub const fn currency_dirham() -> crate::Icon { super::ALL[1008] }
+    /// The `currency-dogecoin` icon.
+    #[inline]
+    pub const fn currency_dogecoin() -> crate::Icon { super::ALL[1009] }
+    /// The `currency-dollar` icon.
+    #[inline]
+    pub const fn currency_dollar() -> crate::Icon { super::ALL[1010] }
+    /// The `currency-dollar-australian` icon.
+    #[inline]
+    pub const fn currency_dollar_australian() -> crate::Icon { super::ALL[1011] }
+    /// The `currency-dollar-brunei` icon.
+    #[inline]
+    pub const fn currency_dollar_brunei() -> crate::Icon { super::ALL[1012] }
+    /// The `currency-dollar-canadian` icon.
+    #[inline]
+    pub const fn currency_dollar_canadian() -> crate::Icon { super::ALL[1013] }
+    /// The `currency-dollar-guyanese` icon.
+    #[inline]
+    pub const fn currency_dollar_guyanese() -> crate::Icon { super::ALL[1014] }
+    /// The `currency-dollar-singapore` icon.
+    #[inline]
+    pub const fn currency_dollar_singapore() -> crate::Icon { super::ALL[1015] }
+    /// The `currency-dollar-zimbabwean` icon.
+    #[inline]
+    pub const fn currency_dollar_zimbabwean() -> crate::Icon { super::ALL[1016] }
+    /// The `currency-dong` icon.
+    #[inline]
+    pub const fn currency_dong() -> crate::Icon { super::ALL[1017] }
+    /// The `currency-dram` icon.
+    #[inline]
+    pub const fn currency_dram() -> crate::Icon { super::ALL[1018] }
+    /// The `currency-ethereum` icon.
+    #[inline]
+    pub const fn currency_ethereum() -> crate::Icon { super::ALL[1019] }
+    /// The `currency-euro` icon.
+    #[inline]
+    pub const fn currency_euro() -> crate::Icon { super::ALL[1020] }
+    /// The `currency-florin` icon.
+    #[inline]
+    pub const fn currency_florin() -> crate::Icon { super::ALL[1021] }
+    /// The `currency-forint` icon.
+    #[inline]
+    pub const fn currency_forint() -> crate::Icon { super::ALL[1022] }
+    /// The `currency-frank` icon.
+    #[inline]
+    pub const fn currency_frank() -> crate::Icon { super::ALL[1023] }
+    /// The `currency-guarani` icon.
+    #[inline]
+    pub const fn currency_guarani() -> crate::Icon { super::ALL[1024] }
+    /// The `currency-hryvnia` icon.
+    #[inline]
+    pub const fn currency_hryvnia() -> crate::Icon { super::ALL[1025] }
+    /// The `currency-husd` icon.
+    #[inline]
+    pub const fn currency_husd() -> crate::Icon { super::ALL[1026] }
+    /// The `current-location` icon.
+    #[inline]
+    pub const fn current_location() -> crate::Icon { super::ALL[1027] }
     /// The `cylinder` icon.
     #[inline]
-    pub const fn cylinder() -> crate::Icon { super::ALL[784] }
+    pub const fn cylinder() -> crate::Icon { super::ALL[1028] }
     /// The `dam` icon.
     #[inline]
-    pub const fn dam() -> crate::Icon { super::ALL[785] }
+    pub const fn dam() -> crate::Icon { super::ALL[1029] }
     /// The `database` icon.
     #[inline]
-    pub const fn database() -> crate::Icon { super::ALL[786] }
+    pub const fn database() -> crate::Icon { super::ALL[1030] }
     /// The `database-arrow-down` icon.
     #[inline]
-    pub const fn database_arrow_down() -> crate::Icon { super::ALL[787] }
+    pub const fn database_arrow_down() -> crate::Icon { super::ALL[1031] }
     /// The `database-arrow-up` icon.
     #[inline]
-    pub const fn database_arrow_up() -> crate::Icon { super::ALL[788] }
+    pub const fn database_arrow_up() -> crate::Icon { super::ALL[1032] }
     /// The `database-backup` icon.
     #[inline]
-    pub const fn database_backup() -> crate::Icon { super::ALL[789] }
+    pub const fn database_backup() -> crate::Icon { super::ALL[1033] }
+    /// The `database-bolt` icon.
+    #[inline]
+    pub const fn database_bolt() -> crate::Icon { super::ALL[1034] }
+    /// The `database-cancel` icon.
+    #[inline]
+    pub const fn database_cancel() -> crate::Icon { super::ALL[1035] }
     /// The `database-check` icon.
     #[inline]
-    pub const fn database_check() -> crate::Icon { super::ALL[790] }
+    pub const fn database_check() -> crate::Icon { super::ALL[1036] }
+    /// The `database-code` icon.
+    #[inline]
+    pub const fn database_code() -> crate::Icon { super::ALL[1037] }
     /// The `database-cog` icon.
     #[inline]
-    pub const fn database_cog() -> crate::Icon { super::ALL[791] }
+    pub const fn database_cog() -> crate::Icon { super::ALL[1038] }
+    /// The `database-dollar` icon.
+    #[inline]
+    pub const fn database_dollar() -> crate::Icon { super::ALL[1039] }
+    /// The `database-down` icon.
+    #[inline]
+    pub const fn database_down() -> crate::Icon { super::ALL[1040] }
+    /// The `database-edit` icon.
+    #[inline]
+    pub const fn database_edit() -> crate::Icon { super::ALL[1041] }
+    /// The `database-exclamation` icon.
+    #[inline]
+    pub const fn database_exclamation() -> crate::Icon { super::ALL[1042] }
     /// The `database-export` icon.
     #[inline]
-    pub const fn database_export() -> crate::Icon { super::ALL[792] }
+    pub const fn database_export() -> crate::Icon { super::ALL[1043] }
+    /// The `database-heart` icon.
+    #[inline]
+    pub const fn database_heart() -> crate::Icon { super::ALL[1044] }
     /// The `database-import` icon.
     #[inline]
-    pub const fn database_import() -> crate::Icon { super::ALL[793] }
+    pub const fn database_import() -> crate::Icon { super::ALL[1045] }
     /// The `database-leak` icon.
     #[inline]
-    pub const fn database_leak() -> crate::Icon { super::ALL[794] }
+    pub const fn database_leak() -> crate::Icon { super::ALL[1046] }
     /// The `database-minus` icon.
     #[inline]
-    pub const fn database_minus() -> crate::Icon { super::ALL[795] }
+    pub const fn database_minus() -> crate::Icon { super::ALL[1047] }
+    /// The `database-pause` icon.
+    #[inline]
+    pub const fn database_pause() -> crate::Icon { super::ALL[1048] }
+    /// The `database-pin` icon.
+    #[inline]
+    pub const fn database_pin() -> crate::Icon { super::ALL[1049] }
     /// The `database-plus` icon.
     #[inline]
-    pub const fn database_plus() -> crate::Icon { super::ALL[796] }
+    pub const fn database_plus() -> crate::Icon { super::ALL[1050] }
+    /// The `database-question` icon.
+    #[inline]
+    pub const fn database_question() -> crate::Icon { super::ALL[1051] }
     /// The `database-search` icon.
     #[inline]
-    pub const fn database_search() -> crate::Icon { super::ALL[797] }
+    pub const fn database_search() -> crate::Icon { super::ALL[1052] }
+    /// The `database-share` icon.
+    #[inline]
+    pub const fn database_share() -> crate::Icon { super::ALL[1053] }
+    /// The `database-star` icon.
+    #[inline]
+    pub const fn database_star() -> crate::Icon { super::ALL[1054] }
+    /// The `database-up` icon.
+    #[inline]
+    pub const fn database_up() -> crate::Icon { super::ALL[1055] }
     /// The `database-x` icon.
     #[inline]
-    pub const fn database_x() -> crate::Icon { super::ALL[798] }
+    pub const fn database_x() -> crate::Icon { super::ALL[1056] }
     /// The `database-zap` icon.
     #[inline]
-    pub const fn database_zap() -> crate::Icon { super::ALL[799] }
+    pub const fn database_zap() -> crate::Icon { super::ALL[1057] }
     /// The `deaf` icon.
     #[inline]
-    pub const fn deaf() -> crate::Icon { super::ALL[800] }
+    pub const fn deaf() -> crate::Icon { super::ALL[1058] }
     /// The `decimal` icon.
     #[inline]
-    pub const fn decimal() -> crate::Icon { super::ALL[801] }
+    pub const fn decimal() -> crate::Icon { super::ALL[1059] }
     /// The `decimals-arrow-left` icon.
     #[inline]
-    pub const fn decimals_arrow_left() -> crate::Icon { super::ALL[802] }
+    pub const fn decimals_arrow_left() -> crate::Icon { super::ALL[1060] }
     /// The `decimals-arrow-right` icon.
     #[inline]
-    pub const fn decimals_arrow_right() -> crate::Icon { super::ALL[803] }
+    pub const fn decimals_arrow_right() -> crate::Icon { super::ALL[1061] }
     /// The `deer` icon.
     #[inline]
-    pub const fn deer() -> crate::Icon { super::ALL[804] }
+    pub const fn deer() -> crate::Icon { super::ALL[1062] }
     /// The `delete` icon.
     #[inline]
-    pub const fn delete() -> crate::Icon { super::ALL[805] }
+    pub const fn delete() -> crate::Icon { super::ALL[1063] }
     /// The `dental` icon.
     #[inline]
-    pub const fn dental() -> crate::Icon { super::ALL[806] }
+    pub const fn dental() -> crate::Icon { super::ALL[1064] }
     /// The `dental-broken` icon.
     #[inline]
-    pub const fn dental_broken() -> crate::Icon { super::ALL[807] }
+    pub const fn dental_broken() -> crate::Icon { super::ALL[1065] }
     /// The `desk` icon.
     #[inline]
-    pub const fn desk() -> crate::Icon { super::ALL[808] }
+    pub const fn desk() -> crate::Icon { super::ALL[1066] }
     /// The `dessert` icon.
     #[inline]
-    pub const fn dessert() -> crate::Icon { super::ALL[809] }
+    pub const fn dessert() -> crate::Icon { super::ALL[1067] }
+    /// The `device-airpods` icon.
+    #[inline]
+    pub const fn device_airpods() -> crate::Icon { super::ALL[1068] }
+    /// The `device-airpods-case` icon.
+    #[inline]
+    pub const fn device_airpods_case() -> crate::Icon { super::ALL[1069] }
+    /// The `device-airtag` icon.
+    #[inline]
+    pub const fn device_airtag() -> crate::Icon { super::ALL[1070] }
     /// The `diagram-flow-horizontal` icon.
     #[inline]
-    pub const fn diagram_flow_horizontal() -> crate::Icon { super::ALL[810] }
+    pub const fn diagram_flow_horizontal() -> crate::Icon { super::ALL[1071] }
     /// The `diagram-flow-vertical` icon.
     #[inline]
-    pub const fn diagram_flow_vertical() -> crate::Icon { super::ALL[811] }
+    pub const fn diagram_flow_vertical() -> crate::Icon { super::ALL[1072] }
     /// The `diagram-sankey` icon.
     #[inline]
-    pub const fn diagram_sankey() -> crate::Icon { super::ALL[812] }
+    pub const fn diagram_sankey() -> crate::Icon { super::ALL[1073] }
     /// The `diameter` icon.
     #[inline]
-    pub const fn diameter() -> crate::Icon { super::ALL[813] }
+    pub const fn diameter() -> crate::Icon { super::ALL[1074] }
     /// The `diamond` icon.
     #[inline]
-    pub const fn diamond() -> crate::Icon { super::ALL[814] }
+    pub const fn diamond() -> crate::Icon { super::ALL[1075] }
     /// The `diamond-filled` icon.
     #[inline]
-    pub const fn diamond_filled() -> crate::Icon { super::ALL[815] }
+    pub const fn diamond_filled() -> crate::Icon { super::ALL[1076] }
     /// The `diamond-minus` icon.
     #[inline]
-    pub const fn diamond_minus() -> crate::Icon { super::ALL[816] }
+    pub const fn diamond_minus() -> crate::Icon { super::ALL[1077] }
     /// The `diamond-percent` icon.
     #[inline]
-    pub const fn diamond_percent() -> crate::Icon { super::ALL[817] }
+    pub const fn diamond_percent() -> crate::Icon { super::ALL[1078] }
     /// The `diamond-plus` icon.
     #[inline]
-    pub const fn diamond_plus() -> crate::Icon { super::ALL[818] }
+    pub const fn diamond_plus() -> crate::Icon { super::ALL[1079] }
     /// The `dice-1` icon.
     #[inline]
-    pub const fn dice_1() -> crate::Icon { super::ALL[819] }
+    pub const fn dice_1() -> crate::Icon { super::ALL[1080] }
     /// The `dice-2` icon.
     #[inline]
-    pub const fn dice_2() -> crate::Icon { super::ALL[820] }
+    pub const fn dice_2() -> crate::Icon { super::ALL[1081] }
     /// The `dice-3` icon.
     #[inline]
-    pub const fn dice_3() -> crate::Icon { super::ALL[821] }
+    pub const fn dice_3() -> crate::Icon { super::ALL[1082] }
     /// The `dice-4` icon.
     #[inline]
-    pub const fn dice_4() -> crate::Icon { super::ALL[822] }
+    pub const fn dice_4() -> crate::Icon { super::ALL[1083] }
     /// The `dice-5` icon.
     #[inline]
-    pub const fn dice_5() -> crate::Icon { super::ALL[823] }
+    pub const fn dice_5() -> crate::Icon { super::ALL[1084] }
     /// The `dice-6` icon.
     #[inline]
-    pub const fn dice_6() -> crate::Icon { super::ALL[824] }
+    pub const fn dice_6() -> crate::Icon { super::ALL[1085] }
     /// The `dices` icon.
     #[inline]
-    pub const fn dices() -> crate::Icon { super::ALL[825] }
+    pub const fn dices() -> crate::Icon { super::ALL[1086] }
     /// The `diff` icon.
     #[inline]
-    pub const fn diff() -> crate::Icon { super::ALL[826] }
+    pub const fn diff() -> crate::Icon { super::ALL[1087] }
+    /// The `direction` icon.
+    #[inline]
+    pub const fn direction() -> crate::Icon { super::ALL[1088] }
+    /// The `direction-arrows` icon.
+    #[inline]
+    pub const fn direction_arrows() -> crate::Icon { super::ALL[1089] }
+    /// The `direction-horizontal` icon.
+    #[inline]
+    pub const fn direction_horizontal() -> crate::Icon { super::ALL[1090] }
+    /// The `direction-sign` icon.
+    #[inline]
+    pub const fn direction_sign() -> crate::Icon { super::ALL[1091] }
+    /// The `directions` icon.
+    #[inline]
+    pub const fn directions() -> crate::Icon { super::ALL[1092] }
     /// The `disabled` icon.
     #[inline]
-    pub const fn disabled() -> crate::Icon { super::ALL[827] }
+    pub const fn disabled() -> crate::Icon { super::ALL[1093] }
     /// The `disc` icon.
     #[inline]
-    pub const fn disc() -> crate::Icon { super::ALL[828] }
+    pub const fn disc() -> crate::Icon { super::ALL[1094] }
     /// The `disc-2` icon.
     #[inline]
-    pub const fn disc_2() -> crate::Icon { super::ALL[829] }
+    pub const fn disc_2() -> crate::Icon { super::ALL[1095] }
     /// The `disc-3` icon.
     #[inline]
-    pub const fn disc_3() -> crate::Icon { super::ALL[830] }
+    pub const fn disc_3() -> crate::Icon { super::ALL[1096] }
     /// The `disc-album` icon.
     #[inline]
-    pub const fn disc_album() -> crate::Icon { super::ALL[831] }
+    pub const fn disc_album() -> crate::Icon { super::ALL[1097] }
     /// The `disc-golf` icon.
     #[inline]
-    pub const fn disc_golf() -> crate::Icon { super::ALL[832] }
+    pub const fn disc_golf() -> crate::Icon { super::ALL[1098] }
     /// The `divide` icon.
     #[inline]
-    pub const fn divide() -> crate::Icon { super::ALL[833] }
+    pub const fn divide() -> crate::Icon { super::ALL[1099] }
     /// The `dna` icon.
     #[inline]
-    pub const fn dna() -> crate::Icon { super::ALL[834] }
+    pub const fn dna() -> crate::Icon { super::ALL[1100] }
     /// The `dna-off` icon.
     #[inline]
-    pub const fn dna_off() -> crate::Icon { super::ALL[835] }
+    pub const fn dna_off() -> crate::Icon { super::ALL[1101] }
     /// The `dock` icon.
     #[inline]
-    pub const fn dock() -> crate::Icon { super::ALL[836] }
+    pub const fn dock() -> crate::Icon { super::ALL[1102] }
     /// The `dog` icon.
     #[inline]
-    pub const fn dog() -> crate::Icon { super::ALL[837] }
+    pub const fn dog() -> crate::Icon { super::ALL[1103] }
     /// The `dog-bowl` icon.
     #[inline]
-    pub const fn dog_bowl() -> crate::Icon { super::ALL[838] }
+    pub const fn dog_bowl() -> crate::Icon { super::ALL[1104] }
     /// The `doghouse` icon.
     #[inline]
-    pub const fn doghouse() -> crate::Icon { super::ALL[839] }
+    pub const fn doghouse() -> crate::Icon { super::ALL[1105] }
     /// The `dollar-sign` icon.
     #[inline]
-    pub const fn dollar_sign() -> crate::Icon { super::ALL[840] }
+    pub const fn dollar_sign() -> crate::Icon { super::ALL[1106] }
     /// The `dome` icon.
     #[inline]
-    pub const fn dome() -> crate::Icon { super::ALL[841] }
+    pub const fn dome() -> crate::Icon { super::ALL[1107] }
     /// The `donut` icon.
     #[inline]
-    pub const fn donut() -> crate::Icon { super::ALL[842] }
+    pub const fn donut() -> crate::Icon { super::ALL[1108] }
     /// The `door-closed` icon.
     #[inline]
-    pub const fn door_closed() -> crate::Icon { super::ALL[843] }
+    pub const fn door_closed() -> crate::Icon { super::ALL[1109] }
     /// The `door-closed-cog` icon.
     #[inline]
-    pub const fn door_closed_cog() -> crate::Icon { super::ALL[844] }
+    pub const fn door_closed_cog() -> crate::Icon { super::ALL[1110] }
     /// The `door-closed-locked` icon.
     #[inline]
-    pub const fn door_closed_locked() -> crate::Icon { super::ALL[845] }
+    pub const fn door_closed_locked() -> crate::Icon { super::ALL[1111] }
     /// The `door-closed-package` icon.
     #[inline]
-    pub const fn door_closed_package() -> crate::Icon { super::ALL[846] }
+    pub const fn door_closed_package() -> crate::Icon { super::ALL[1112] }
     /// The `door-enter` icon.
     #[inline]
-    pub const fn door_enter() -> crate::Icon { super::ALL[847] }
+    pub const fn door_enter() -> crate::Icon { super::ALL[1113] }
     /// The `door-exit` icon.
     #[inline]
-    pub const fn door_exit() -> crate::Icon { super::ALL[848] }
+    pub const fn door_exit() -> crate::Icon { super::ALL[1114] }
     /// The `door-hanger` icon.
     #[inline]
-    pub const fn door_hanger() -> crate::Icon { super::ALL[849] }
+    pub const fn door_hanger() -> crate::Icon { super::ALL[1115] }
     /// The `door-open` icon.
     #[inline]
-    pub const fn door_open() -> crate::Icon { super::ALL[850] }
+    pub const fn door_open() -> crate::Icon { super::ALL[1116] }
     /// The `door-stairwell` icon.
     #[inline]
-    pub const fn door_stairwell() -> crate::Icon { super::ALL[851] }
+    pub const fn door_stairwell() -> crate::Icon { super::ALL[1117] }
     /// The `dot` icon.
     #[inline]
-    pub const fn dot() -> crate::Icon { super::ALL[852] }
+    pub const fn dot() -> crate::Icon { super::ALL[1118] }
     /// The `download` icon.
     #[inline]
-    pub const fn download() -> crate::Icon { super::ALL[853] }
+    pub const fn download() -> crate::Icon { super::ALL[1119] }
     /// The `drafting-compass` icon.
     #[inline]
-    pub const fn drafting_compass() -> crate::Icon { super::ALL[854] }
+    pub const fn drafting_compass() -> crate::Icon { super::ALL[1120] }
     /// The `dragon` icon.
     #[inline]
-    pub const fn dragon() -> crate::Icon { super::ALL[855] }
+    pub const fn dragon() -> crate::Icon { super::ALL[1121] }
     /// The `drama` icon.
     #[inline]
-    pub const fn drama() -> crate::Icon { super::ALL[856] }
+    pub const fn drama() -> crate::Icon { super::ALL[1122] }
     /// The `drawbar-trailer` icon.
     #[inline]
-    pub const fn drawbar_trailer() -> crate::Icon { super::ALL[857] }
+    pub const fn drawbar_trailer() -> crate::Icon { super::ALL[1123] }
     /// The `dribbble` icon.
     #[inline]
-    pub const fn dribbble() -> crate::Icon { super::ALL[858] }
+    pub const fn dribbble() -> crate::Icon { super::ALL[1124] }
     /// The `drill` icon.
     #[inline]
-    pub const fn drill() -> crate::Icon { super::ALL[859] }
+    pub const fn drill() -> crate::Icon { super::ALL[1125] }
     /// The `drone` icon.
     #[inline]
-    pub const fn drone() -> crate::Icon { super::ALL[860] }
+    pub const fn drone() -> crate::Icon { super::ALL[1126] }
     /// The `droplet` icon.
     #[inline]
-    pub const fn droplet() -> crate::Icon { super::ALL[861] }
+    pub const fn droplet() -> crate::Icon { super::ALL[1127] }
     /// The `droplet-off` icon.
     #[inline]
-    pub const fn droplet_off() -> crate::Icon { super::ALL[862] }
+    pub const fn droplet_off() -> crate::Icon { super::ALL[1128] }
     /// The `droplets` icon.
     #[inline]
-    pub const fn droplets() -> crate::Icon { super::ALL[863] }
+    pub const fn droplets() -> crate::Icon { super::ALL[1129] }
     /// The `drum` icon.
     #[inline]
-    pub const fn drum() -> crate::Icon { super::ALL[864] }
+    pub const fn drum() -> crate::Icon { super::ALL[1130] }
     /// The `drumstick` icon.
     #[inline]
-    pub const fn drumstick() -> crate::Icon { super::ALL[865] }
+    pub const fn drumstick() -> crate::Icon { super::ALL[1131] }
     /// The `dumbbell` icon.
     #[inline]
-    pub const fn dumbbell() -> crate::Icon { super::ALL[866] }
+    pub const fn dumbbell() -> crate::Icon { super::ALL[1132] }
     /// The `dumpling` icon.
     #[inline]
-    pub const fn dumpling() -> crate::Icon { super::ALL[867] }
+    pub const fn dumpling() -> crate::Icon { super::ALL[1133] }
     /// The `ear` icon.
     #[inline]
-    pub const fn ear() -> crate::Icon { super::ALL[868] }
+    pub const fn ear() -> crate::Icon { super::ALL[1134] }
     /// The `ear-off` icon.
     #[inline]
-    pub const fn ear_off() -> crate::Icon { super::ALL[869] }
+    pub const fn ear_off() -> crate::Icon { super::ALL[1135] }
     /// The `earbuds` icon.
     #[inline]
-    pub const fn earbuds() -> crate::Icon { super::ALL[870] }
+    pub const fn earbuds() -> crate::Icon { super::ALL[1136] }
     /// The `earbuds-off` icon.
     #[inline]
-    pub const fn earbuds_off() -> crate::Icon { super::ALL[871] }
+    pub const fn earbuds_off() -> crate::Icon { super::ALL[1137] }
     /// The `earth` icon.
     #[inline]
-    pub const fn earth() -> crate::Icon { super::ALL[872] }
+    pub const fn earth() -> crate::Icon { super::ALL[1138] }
     /// The `earth-lock` icon.
     #[inline]
-    pub const fn earth_lock() -> crate::Icon { super::ALL[873] }
+    pub const fn earth_lock() -> crate::Icon { super::ALL[1139] }
     /// The `eclipse` icon.
     #[inline]
-    pub const fn eclipse() -> crate::Icon { super::ALL[874] }
+    pub const fn eclipse() -> crate::Icon { super::ALL[1140] }
     /// The `egg` icon.
     #[inline]
-    pub const fn egg() -> crate::Icon { super::ALL[875] }
+    pub const fn egg() -> crate::Icon { super::ALL[1141] }
     /// The `egg-cracked` icon.
     #[inline]
-    pub const fn egg_cracked() -> crate::Icon { super::ALL[876] }
+    pub const fn egg_cracked() -> crate::Icon { super::ALL[1142] }
     /// The `egg-fried` icon.
     #[inline]
-    pub const fn egg_fried() -> crate::Icon { super::ALL[877] }
+    pub const fn egg_fried() -> crate::Icon { super::ALL[1143] }
     /// The `egg-off` icon.
     #[inline]
-    pub const fn egg_off() -> crate::Icon { super::ALL[878] }
+    pub const fn egg_off() -> crate::Icon { super::ALL[1144] }
     /// The `eggs` icon.
     #[inline]
-    pub const fn eggs() -> crate::Icon { super::ALL[879] }
+    pub const fn eggs() -> crate::Icon { super::ALL[1145] }
     /// The `eighth-note` icon.
     #[inline]
-    pub const fn eighth_note() -> crate::Icon { super::ALL[880] }
+    pub const fn eighth_note() -> crate::Icon { super::ALL[1146] }
     /// The `eighth-notes` icon.
     #[inline]
-    pub const fn eighth_notes() -> crate::Icon { super::ALL[881] }
+    pub const fn eighth_notes() -> crate::Icon { super::ALL[1147] }
     /// The `eject` icon.
     #[inline]
-    pub const fn eject() -> crate::Icon { super::ALL[882] }
+    pub const fn eject() -> crate::Icon { super::ALL[1148] }
     /// The `elevator` icon.
     #[inline]
-    pub const fn elevator() -> crate::Icon { super::ALL[883] }
+    pub const fn elevator() -> crate::Icon { super::ALL[1149] }
     /// The `ellipse` icon.
     #[inline]
-    pub const fn ellipse() -> crate::Icon { super::ALL[884] }
+    pub const fn ellipse() -> crate::Icon { super::ALL[1150] }
     /// The `ellipsis` icon.
     #[inline]
-    pub const fn ellipsis() -> crate::Icon { super::ALL[885] }
+    pub const fn ellipsis() -> crate::Icon { super::ALL[1151] }
     /// The `ellipsis-vertical` icon.
     #[inline]
-    pub const fn ellipsis_vertical() -> crate::Icon { super::ALL[886] }
+    pub const fn ellipsis_vertical() -> crate::Icon { super::ALL[1152] }
+    /// The `email-stamp` icon.
+    #[inline]
+    pub const fn email_stamp() -> crate::Icon { super::ALL[1153] }
     /// The `emergency-bed` icon.
     #[inline]
-    pub const fn emergency_bed() -> crate::Icon { super::ALL[887] }
+    pub const fn emergency_bed() -> crate::Icon { super::ALL[1154] }
     /// The `emirati-dirham` icon.
     #[inline]
-    pub const fn emirati_dirham() -> crate::Icon { super::ALL[888] }
+    pub const fn emirati_dirham() -> crate::Icon { super::ALL[1155] }
     /// The `empathize` icon.
     #[inline]
-    pub const fn empathize() -> crate::Icon { super::ALL[889] }
+    pub const fn empathize() -> crate::Icon { super::ALL[1156] }
     /// The `engine` icon.
     #[inline]
-    pub const fn engine() -> crate::Icon { super::ALL[890] }
+    pub const fn engine() -> crate::Icon { super::ALL[1157] }
     /// The `equal` icon.
     #[inline]
-    pub const fn equal() -> crate::Icon { super::ALL[891] }
+    pub const fn equal() -> crate::Icon { super::ALL[1158] }
     /// The `equal-approximately` icon.
     #[inline]
-    pub const fn equal_approximately() -> crate::Icon { super::ALL[892] }
+    pub const fn equal_approximately() -> crate::Icon { super::ALL[1159] }
     /// The `equal-approximately-not` icon.
     #[inline]
-    pub const fn equal_approximately_not() -> crate::Icon { super::ALL[893] }
+    pub const fn equal_approximately_not() -> crate::Icon { super::ALL[1160] }
     /// The `equal-double` icon.
     #[inline]
-    pub const fn equal_double() -> crate::Icon { super::ALL[894] }
+    pub const fn equal_double() -> crate::Icon { super::ALL[1161] }
     /// The `equal-not` icon.
     #[inline]
-    pub const fn equal_not() -> crate::Icon { super::ALL[895] }
+    pub const fn equal_not() -> crate::Icon { super::ALL[1162] }
     /// The `eraser` icon.
     #[inline]
-    pub const fn eraser() -> crate::Icon { super::ALL[896] }
+    pub const fn eraser() -> crate::Icon { super::ALL[1163] }
+    /// The `escalator` icon.
+    #[inline]
+    pub const fn escalator() -> crate::Icon { super::ALL[1164] }
+    /// The `escalator-down` icon.
+    #[inline]
+    pub const fn escalator_down() -> crate::Icon { super::ALL[1165] }
+    /// The `escalator-up` icon.
+    #[inline]
+    pub const fn escalator_up() -> crate::Icon { super::ALL[1166] }
     /// The `ethernet-port` icon.
     #[inline]
-    pub const fn ethernet_port() -> crate::Icon { super::ALL[897] }
+    pub const fn ethernet_port() -> crate::Icon { super::ALL[1167] }
     /// The `euro` icon.
     #[inline]
-    pub const fn euro() -> crate::Icon { super::ALL[898] }
+    pub const fn euro() -> crate::Icon { super::ALL[1168] }
     /// The `ev-charger` icon.
     #[inline]
-    pub const fn ev_charger() -> crate::Icon { super::ALL[899] }
+    pub const fn ev_charger() -> crate::Icon { super::ALL[1169] }
     /// The `exclamation-mark` icon.
     #[inline]
-    pub const fn exclamation_mark() -> crate::Icon { super::ALL[900] }
+    pub const fn exclamation_mark() -> crate::Icon { super::ALL[1170] }
     /// The `exercise-ball` icon.
     #[inline]
-    pub const fn exercise_ball() -> crate::Icon { super::ALL[901] }
+    pub const fn exercise_ball() -> crate::Icon { super::ALL[1171] }
     /// The `expand` icon.
     #[inline]
-    pub const fn expand() -> crate::Icon { super::ALL[902] }
+    pub const fn expand() -> crate::Icon { super::ALL[1172] }
+    /// The `exposure` icon.
+    #[inline]
+    pub const fn exposure() -> crate::Icon { super::ALL[1173] }
     /// The `external-link` icon.
     #[inline]
-    pub const fn external_link() -> crate::Icon { super::ALL[903] }
+    pub const fn external_link() -> crate::Icon { super::ALL[1174] }
     /// The `eye` icon.
     #[inline]
-    pub const fn eye() -> crate::Icon { super::ALL[904] }
+    pub const fn eye() -> crate::Icon { super::ALL[1175] }
     /// The `eye-closed` icon.
     #[inline]
-    pub const fn eye_closed() -> crate::Icon { super::ALL[905] }
+    pub const fn eye_closed() -> crate::Icon { super::ALL[1176] }
     /// The `eye-dashed` icon.
     #[inline]
-    pub const fn eye_dashed() -> crate::Icon { super::ALL[906] }
+    pub const fn eye_dashed() -> crate::Icon { super::ALL[1177] }
     /// The `eye-off` icon.
     #[inline]
-    pub const fn eye_off() -> crate::Icon { super::ALL[907] }
+    pub const fn eye_off() -> crate::Icon { super::ALL[1178] }
     /// The `eyeglass` icon.
     #[inline]
-    pub const fn eyeglass() -> crate::Icon { super::ALL[908] }
+    pub const fn eyeglass() -> crate::Icon { super::ALL[1179] }
     /// The `face-angry` icon.
     #[inline]
-    pub const fn face_angry() -> crate::Icon { super::ALL[909] }
+    pub const fn face_angry() -> crate::Icon { super::ALL[1180] }
     /// The `face-expressionless` icon.
     #[inline]
-    pub const fn face_expressionless() -> crate::Icon { super::ALL[910] }
+    pub const fn face_expressionless() -> crate::Icon { super::ALL[1181] }
     /// The `face-grinning` icon.
     #[inline]
-    pub const fn face_grinning() -> crate::Icon { super::ALL[911] }
+    pub const fn face_grinning() -> crate::Icon { super::ALL[1182] }
     /// The `face-mask` icon.
     #[inline]
-    pub const fn face_mask() -> crate::Icon { super::ALL[912] }
+    pub const fn face_mask() -> crate::Icon { super::ALL[1183] }
     /// The `face-neutral` icon.
     #[inline]
-    pub const fn face_neutral() -> crate::Icon { super::ALL[913] }
+    pub const fn face_neutral() -> crate::Icon { super::ALL[1184] }
     /// The `face-slightly-frowning` icon.
     #[inline]
-    pub const fn face_slightly_frowning() -> crate::Icon { super::ALL[914] }
+    pub const fn face_slightly_frowning() -> crate::Icon { super::ALL[1185] }
     /// The `face-slightly-smiling` icon.
     #[inline]
-    pub const fn face_slightly_smiling() -> crate::Icon { super::ALL[915] }
+    pub const fn face_slightly_smiling() -> crate::Icon { super::ALL[1186] }
     /// The `face-slightly-smiling-plus` icon.
     #[inline]
-    pub const fn face_slightly_smiling_plus() -> crate::Icon { super::ALL[916] }
+    pub const fn face_slightly_smiling_plus() -> crate::Icon { super::ALL[1187] }
     /// The `facebook` icon.
     #[inline]
-    pub const fn facebook() -> crate::Icon { super::ALL[917] }
+    pub const fn facebook() -> crate::Icon { super::ALL[1188] }
     /// The `factory` icon.
     #[inline]
-    pub const fn factory() -> crate::Icon { super::ALL[918] }
+    pub const fn factory() -> crate::Icon { super::ALL[1189] }
     /// The `fall` icon.
     #[inline]
-    pub const fn fall() -> crate::Icon { super::ALL[919] }
+    pub const fn fall() -> crate::Icon { super::ALL[1190] }
     /// The `fan` icon.
     #[inline]
-    pub const fn fan() -> crate::Icon { super::ALL[920] }
+    pub const fn fan() -> crate::Icon { super::ALL[1191] }
     /// The `fast-forward` icon.
     #[inline]
-    pub const fn fast_forward() -> crate::Icon { super::ALL[921] }
+    pub const fn fast_forward() -> crate::Icon { super::ALL[1192] }
     /// The `faucet` icon.
     #[inline]
-    pub const fn faucet() -> crate::Icon { super::ALL[922] }
+    pub const fn faucet() -> crate::Icon { super::ALL[1193] }
     /// The `feather` icon.
     #[inline]
-    pub const fn feather() -> crate::Icon { super::ALL[923] }
+    pub const fn feather() -> crate::Icon { super::ALL[1194] }
     /// The `fence` icon.
     #[inline]
-    pub const fn fence() -> crate::Icon { super::ALL[924] }
+    pub const fn fence() -> crate::Icon { super::ALL[1195] }
     /// The `ferris-wheel` icon.
     #[inline]
-    pub const fn ferris_wheel() -> crate::Icon { super::ALL[925] }
+    pub const fn ferris_wheel() -> crate::Icon { super::ALL[1196] }
     /// The `ferry` icon.
     #[inline]
-    pub const fn ferry() -> crate::Icon { super::ALL[926] }
+    pub const fn ferry() -> crate::Icon { super::ALL[1197] }
     /// The `figma` icon.
     #[inline]
-    pub const fn figma() -> crate::Icon { super::ALL[927] }
+    pub const fn figma() -> crate::Icon { super::ALL[1198] }
     /// The `file` icon.
     #[inline]
-    pub const fn file() -> crate::Icon { super::ALL[928] }
+    pub const fn file() -> crate::Icon { super::ALL[1199] }
     /// The `file-archive` icon.
     #[inline]
-    pub const fn file_archive() -> crate::Icon { super::ALL[929] }
+    pub const fn file_archive() -> crate::Icon { super::ALL[1200] }
     /// The `file-axis-3d` icon.
     #[inline]
-    pub const fn file_axis_3d() -> crate::Icon { super::ALL[930] }
+    pub const fn file_axis_3d() -> crate::Icon { super::ALL[1201] }
     /// The `file-badge` icon.
     #[inline]
-    pub const fn file_badge() -> crate::Icon { super::ALL[931] }
+    pub const fn file_badge() -> crate::Icon { super::ALL[1202] }
     /// The `file-box` icon.
     #[inline]
-    pub const fn file_box() -> crate::Icon { super::ALL[932] }
+    pub const fn file_box() -> crate::Icon { super::ALL[1203] }
     /// The `file-braces` icon.
     #[inline]
-    pub const fn file_braces() -> crate::Icon { super::ALL[933] }
+    pub const fn file_braces() -> crate::Icon { super::ALL[1204] }
     /// The `file-braces-corner` icon.
     #[inline]
-    pub const fn file_braces_corner() -> crate::Icon { super::ALL[934] }
+    pub const fn file_braces_corner() -> crate::Icon { super::ALL[1205] }
     /// The `file-chart-column` icon.
     #[inline]
-    pub const fn file_chart_column() -> crate::Icon { super::ALL[935] }
+    pub const fn file_chart_column() -> crate::Icon { super::ALL[1206] }
     /// The `file-chart-column-increasing` icon.
     #[inline]
-    pub const fn file_chart_column_increasing() -> crate::Icon { super::ALL[936] }
+    pub const fn file_chart_column_increasing() -> crate::Icon { super::ALL[1207] }
     /// The `file-chart-line` icon.
     #[inline]
-    pub const fn file_chart_line() -> crate::Icon { super::ALL[937] }
+    pub const fn file_chart_line() -> crate::Icon { super::ALL[1208] }
     /// The `file-chart-pie` icon.
     #[inline]
-    pub const fn file_chart_pie() -> crate::Icon { super::ALL[938] }
+    pub const fn file_chart_pie() -> crate::Icon { super::ALL[1209] }
     /// The `file-check` icon.
     #[inline]
-    pub const fn file_check() -> crate::Icon { super::ALL[939] }
+    pub const fn file_check() -> crate::Icon { super::ALL[1210] }
     /// The `file-check-corner` icon.
     #[inline]
-    pub const fn file_check_corner() -> crate::Icon { super::ALL[940] }
+    pub const fn file_check_corner() -> crate::Icon { super::ALL[1211] }
     /// The `file-clock` icon.
     #[inline]
-    pub const fn file_clock() -> crate::Icon { super::ALL[941] }
+    pub const fn file_clock() -> crate::Icon { super::ALL[1212] }
     /// The `file-code` icon.
     #[inline]
-    pub const fn file_code() -> crate::Icon { super::ALL[942] }
+    pub const fn file_code() -> crate::Icon { super::ALL[1213] }
     /// The `file-code-corner` icon.
     #[inline]
-    pub const fn file_code_corner() -> crate::Icon { super::ALL[943] }
+    pub const fn file_code_corner() -> crate::Icon { super::ALL[1214] }
     /// The `file-cog` icon.
     #[inline]
-    pub const fn file_cog() -> crate::Icon { super::ALL[944] }
+    pub const fn file_cog() -> crate::Icon { super::ALL[1215] }
     /// The `file-database` icon.
     #[inline]
-    pub const fn file_database() -> crate::Icon { super::ALL[945] }
+    pub const fn file_database() -> crate::Icon { super::ALL[1216] }
     /// The `file-diff` icon.
     #[inline]
-    pub const fn file_diff() -> crate::Icon { super::ALL[946] }
+    pub const fn file_diff() -> crate::Icon { super::ALL[1217] }
     /// The `file-digit` icon.
     #[inline]
-    pub const fn file_digit() -> crate::Icon { super::ALL[947] }
+    pub const fn file_digit() -> crate::Icon { super::ALL[1218] }
     /// The `file-down` icon.
     #[inline]
-    pub const fn file_down() -> crate::Icon { super::ALL[948] }
+    pub const fn file_down() -> crate::Icon { super::ALL[1219] }
     /// The `file-exclamation-point` icon.
     #[inline]
-    pub const fn file_exclamation_point() -> crate::Icon { super::ALL[949] }
+    pub const fn file_exclamation_point() -> crate::Icon { super::ALL[1220] }
     /// The `file-headphone` icon.
     #[inline]
-    pub const fn file_headphone() -> crate::Icon { super::ALL[950] }
+    pub const fn file_headphone() -> crate::Icon { super::ALL[1221] }
     /// The `file-heart` icon.
     #[inline]
-    pub const fn file_heart() -> crate::Icon { super::ALL[951] }
+    pub const fn file_heart() -> crate::Icon { super::ALL[1222] }
     /// The `file-image` icon.
     #[inline]
-    pub const fn file_image() -> crate::Icon { super::ALL[952] }
+    pub const fn file_image() -> crate::Icon { super::ALL[1223] }
     /// The `file-input` icon.
     #[inline]
-    pub const fn file_input() -> crate::Icon { super::ALL[953] }
+    pub const fn file_input() -> crate::Icon { super::ALL[1224] }
     /// The `file-key` icon.
     #[inline]
-    pub const fn file_key() -> crate::Icon { super::ALL[954] }
+    pub const fn file_key() -> crate::Icon { super::ALL[1225] }
     /// The `file-lock` icon.
     #[inline]
-    pub const fn file_lock() -> crate::Icon { super::ALL[955] }
+    pub const fn file_lock() -> crate::Icon { super::ALL[1226] }
     /// The `file-minus` icon.
     #[inline]
-    pub const fn file_minus() -> crate::Icon { super::ALL[956] }
+    pub const fn file_minus() -> crate::Icon { super::ALL[1227] }
     /// The `file-minus-corner` icon.
     #[inline]
-    pub const fn file_minus_corner() -> crate::Icon { super::ALL[957] }
+    pub const fn file_minus_corner() -> crate::Icon { super::ALL[1228] }
     /// The `file-music` icon.
     #[inline]
-    pub const fn file_music() -> crate::Icon { super::ALL[958] }
+    pub const fn file_music() -> crate::Icon { super::ALL[1229] }
     /// The `file-output` icon.
     #[inline]
-    pub const fn file_output() -> crate::Icon { super::ALL[959] }
+    pub const fn file_output() -> crate::Icon { super::ALL[1230] }
     /// The `file-pen` icon.
     #[inline]
-    pub const fn file_pen() -> crate::Icon { super::ALL[960] }
+    pub const fn file_pen() -> crate::Icon { super::ALL[1231] }
     /// The `file-pen-line` icon.
     #[inline]
-    pub const fn file_pen_line() -> crate::Icon { super::ALL[961] }
+    pub const fn file_pen_line() -> crate::Icon { super::ALL[1232] }
     /// The `file-play` icon.
     #[inline]
-    pub const fn file_play() -> crate::Icon { super::ALL[962] }
+    pub const fn file_play() -> crate::Icon { super::ALL[1233] }
     /// The `file-plus` icon.
     #[inline]
-    pub const fn file_plus() -> crate::Icon { super::ALL[963] }
+    pub const fn file_plus() -> crate::Icon { super::ALL[1234] }
     /// The `file-plus-corner` icon.
     #[inline]
-    pub const fn file_plus_corner() -> crate::Icon { super::ALL[964] }
+    pub const fn file_plus_corner() -> crate::Icon { super::ALL[1235] }
     /// The `file-question-mark` icon.
     #[inline]
-    pub const fn file_question_mark() -> crate::Icon { super::ALL[965] }
+    pub const fn file_question_mark() -> crate::Icon { super::ALL[1236] }
     /// The `file-scan` icon.
     #[inline]
-    pub const fn file_scan() -> crate::Icon { super::ALL[966] }
+    pub const fn file_scan() -> crate::Icon { super::ALL[1237] }
     /// The `file-search` icon.
     #[inline]
-    pub const fn file_search() -> crate::Icon { super::ALL[967] }
+    pub const fn file_search() -> crate::Icon { super::ALL[1238] }
     /// The `file-search-corner` icon.
     #[inline]
-    pub const fn file_search_corner() -> crate::Icon { super::ALL[968] }
+    pub const fn file_search_corner() -> crate::Icon { super::ALL[1239] }
     /// The `file-signal` icon.
     #[inline]
-    pub const fn file_signal() -> crate::Icon { super::ALL[969] }
+    pub const fn file_signal() -> crate::Icon { super::ALL[1240] }
     /// The `file-sliders` icon.
     #[inline]
-    pub const fn file_sliders() -> crate::Icon { super::ALL[970] }
+    pub const fn file_sliders() -> crate::Icon { super::ALL[1241] }
     /// The `file-spreadsheet` icon.
     #[inline]
-    pub const fn file_spreadsheet() -> crate::Icon { super::ALL[971] }
+    pub const fn file_spreadsheet() -> crate::Icon { super::ALL[1242] }
     /// The `file-stack` icon.
     #[inline]
-    pub const fn file_stack() -> crate::Icon { super::ALL[972] }
+    pub const fn file_stack() -> crate::Icon { super::ALL[1243] }
     /// The `file-symlink` icon.
     #[inline]
-    pub const fn file_symlink() -> crate::Icon { super::ALL[973] }
+    pub const fn file_symlink() -> crate::Icon { super::ALL[1244] }
     /// The `file-terminal` icon.
     #[inline]
-    pub const fn file_terminal() -> crate::Icon { super::ALL[974] }
+    pub const fn file_terminal() -> crate::Icon { super::ALL[1245] }
     /// The `file-text` icon.
     #[inline]
-    pub const fn file_text() -> crate::Icon { super::ALL[975] }
+    pub const fn file_text() -> crate::Icon { super::ALL[1246] }
     /// The `file-text-sparkles` icon.
     #[inline]
-    pub const fn file_text_sparkles() -> crate::Icon { super::ALL[976] }
+    pub const fn file_text_sparkles() -> crate::Icon { super::ALL[1247] }
     /// The `file-type` icon.
     #[inline]
-    pub const fn file_type() -> crate::Icon { super::ALL[977] }
+    pub const fn file_type() -> crate::Icon { super::ALL[1248] }
     /// The `file-type-corner` icon.
     #[inline]
-    pub const fn file_type_corner() -> crate::Icon { super::ALL[978] }
+    pub const fn file_type_corner() -> crate::Icon { super::ALL[1249] }
     /// The `file-up` icon.
     #[inline]
-    pub const fn file_up() -> crate::Icon { super::ALL[979] }
+    pub const fn file_up() -> crate::Icon { super::ALL[1250] }
     /// The `file-user` icon.
     #[inline]
-    pub const fn file_user() -> crate::Icon { super::ALL[980] }
+    pub const fn file_user() -> crate::Icon { super::ALL[1251] }
     /// The `file-video-camera` icon.
     #[inline]
-    pub const fn file_video_camera() -> crate::Icon { super::ALL[981] }
+    pub const fn file_video_camera() -> crate::Icon { super::ALL[1252] }
     /// The `file-volume` icon.
     #[inline]
-    pub const fn file_volume() -> crate::Icon { super::ALL[982] }
+    pub const fn file_volume() -> crate::Icon { super::ALL[1253] }
     /// The `file-x` icon.
     #[inline]
-    pub const fn file_x() -> crate::Icon { super::ALL[983] }
+    pub const fn file_x() -> crate::Icon { super::ALL[1254] }
     /// The `file-x-corner` icon.
     #[inline]
-    pub const fn file_x_corner() -> crate::Icon { super::ALL[984] }
+    pub const fn file_x_corner() -> crate::Icon { super::ALL[1255] }
     /// The `files` icon.
     #[inline]
-    pub const fn files() -> crate::Icon { super::ALL[985] }
+    pub const fn files() -> crate::Icon { super::ALL[1256] }
     /// The `film` icon.
     #[inline]
-    pub const fn film() -> crate::Icon { super::ALL[986] }
+    pub const fn film() -> crate::Icon { super::ALL[1257] }
     /// The `fingerprint-pattern` icon.
     #[inline]
-    pub const fn fingerprint_pattern() -> crate::Icon { super::ALL[987] }
+    pub const fn fingerprint_pattern() -> crate::Icon { super::ALL[1258] }
     /// The `fire-extinguisher` icon.
     #[inline]
-    pub const fn fire_extinguisher() -> crate::Icon { super::ALL[988] }
+    pub const fn fire_extinguisher() -> crate::Icon { super::ALL[1259] }
+    /// The `fire-hydrant` icon.
+    #[inline]
+    pub const fn fire_hydrant() -> crate::Icon { super::ALL[1260] }
     /// The `firetruck` icon.
     #[inline]
-    pub const fn firetruck() -> crate::Icon { super::ALL[989] }
+    pub const fn firetruck() -> crate::Icon { super::ALL[1261] }
     /// The `firewall-check` icon.
     #[inline]
-    pub const fn firewall_check() -> crate::Icon { super::ALL[990] }
+    pub const fn firewall_check() -> crate::Icon { super::ALL[1262] }
     /// The `firewall-flame` icon.
     #[inline]
-    pub const fn firewall_flame() -> crate::Icon { super::ALL[991] }
+    pub const fn firewall_flame() -> crate::Icon { super::ALL[1263] }
     /// The `first-aid-kit` icon.
     #[inline]
-    pub const fn first_aid_kit() -> crate::Icon { super::ALL[992] }
+    pub const fn first_aid_kit() -> crate::Icon { super::ALL[1264] }
     /// The `fish` icon.
     #[inline]
-    pub const fn fish() -> crate::Icon { super::ALL[993] }
+    pub const fn fish() -> crate::Icon { super::ALL[1265] }
     /// The `fish-bone` icon.
     #[inline]
-    pub const fn fish_bone() -> crate::Icon { super::ALL[994] }
+    pub const fn fish_bone() -> crate::Icon { super::ALL[1266] }
     /// The `fish-hook` icon.
     #[inline]
-    pub const fn fish_hook() -> crate::Icon { super::ALL[995] }
+    pub const fn fish_hook() -> crate::Icon { super::ALL[1267] }
     /// The `fish-off` icon.
     #[inline]
-    pub const fn fish_off() -> crate::Icon { super::ALL[996] }
+    pub const fn fish_off() -> crate::Icon { super::ALL[1268] }
     /// The `fish-symbol` icon.
     #[inline]
-    pub const fn fish_symbol() -> crate::Icon { super::ALL[997] }
+    pub const fn fish_symbol() -> crate::Icon { super::ALL[1269] }
     /// The `fishing-hook` icon.
     #[inline]
-    pub const fn fishing_hook() -> crate::Icon { super::ALL[998] }
+    pub const fn fishing_hook() -> crate::Icon { super::ALL[1270] }
     /// The `fishing-rod` icon.
     #[inline]
-    pub const fn fishing_rod() -> crate::Icon { super::ALL[999] }
+    pub const fn fishing_rod() -> crate::Icon { super::ALL[1271] }
     /// The `flag` icon.
     #[inline]
-    pub const fn flag() -> crate::Icon { super::ALL[1000] }
+    pub const fn flag() -> crate::Icon { super::ALL[1272] }
+    /// The `flag-bolt` icon.
+    #[inline]
+    pub const fn flag_bolt() -> crate::Icon { super::ALL[1273] }
+    /// The `flag-cancel` icon.
+    #[inline]
+    pub const fn flag_cancel() -> crate::Icon { super::ALL[1274] }
+    /// The `flag-check` icon.
+    #[inline]
+    pub const fn flag_check() -> crate::Icon { super::ALL[1275] }
+    /// The `flag-code` icon.
+    #[inline]
+    pub const fn flag_code() -> crate::Icon { super::ALL[1276] }
+    /// The `flag-cog` icon.
+    #[inline]
+    pub const fn flag_cog() -> crate::Icon { super::ALL[1277] }
+    /// The `flag-dollar` icon.
+    #[inline]
+    pub const fn flag_dollar() -> crate::Icon { super::ALL[1278] }
+    /// The `flag-down` icon.
+    #[inline]
+    pub const fn flag_down() -> crate::Icon { super::ALL[1279] }
+    /// The `flag-exclamation` icon.
+    #[inline]
+    pub const fn flag_exclamation() -> crate::Icon { super::ALL[1280] }
+    /// The `flag-flame` icon.
+    #[inline]
+    pub const fn flag_flame() -> crate::Icon { super::ALL[1281] }
+    /// The `flag-heart` icon.
+    #[inline]
+    pub const fn flag_heart() -> crate::Icon { super::ALL[1282] }
     /// The `flag-off` icon.
     #[inline]
-    pub const fn flag_off() -> crate::Icon { super::ALL[1001] }
+    pub const fn flag_off() -> crate::Icon { super::ALL[1283] }
     /// The `flag-triangle-left` icon.
     #[inline]
-    pub const fn flag_triangle_left() -> crate::Icon { super::ALL[1002] }
+    pub const fn flag_triangle_left() -> crate::Icon { super::ALL[1284] }
     /// The `flag-triangle-right` icon.
     #[inline]
-    pub const fn flag_triangle_right() -> crate::Icon { super::ALL[1003] }
+    pub const fn flag_triangle_right() -> crate::Icon { super::ALL[1285] }
     /// The `flame` icon.
     #[inline]
-    pub const fn flame() -> crate::Icon { super::ALL[1004] }
+    pub const fn flame() -> crate::Icon { super::ALL[1286] }
     /// The `flame-kindling` icon.
     #[inline]
-    pub const fn flame_kindling() -> crate::Icon { super::ALL[1005] }
+    pub const fn flame_kindling() -> crate::Icon { super::ALL[1287] }
     /// The `flare` icon.
     #[inline]
-    pub const fn flare() -> crate::Icon { super::ALL[1006] }
+    pub const fn flare() -> crate::Icon { super::ALL[1288] }
     /// The `flashlight` icon.
     #[inline]
-    pub const fn flashlight() -> crate::Icon { super::ALL[1007] }
+    pub const fn flashlight() -> crate::Icon { super::ALL[1289] }
     /// The `flashlight-off` icon.
     #[inline]
-    pub const fn flashlight_off() -> crate::Icon { super::ALL[1008] }
+    pub const fn flashlight_off() -> crate::Icon { super::ALL[1290] }
     /// The `flask-conical` icon.
     #[inline]
-    pub const fn flask_conical() -> crate::Icon { super::ALL[1009] }
+    pub const fn flask_conical() -> crate::Icon { super::ALL[1291] }
     /// The `flask-conical-off` icon.
     #[inline]
-    pub const fn flask_conical_off() -> crate::Icon { super::ALL[1010] }
+    pub const fn flask_conical_off() -> crate::Icon { super::ALL[1292] }
     /// The `flask-round` icon.
     #[inline]
-    pub const fn flask_round() -> crate::Icon { super::ALL[1011] }
+    pub const fn flask_round() -> crate::Icon { super::ALL[1293] }
     /// The `flood` icon.
     #[inline]
-    pub const fn flood() -> crate::Icon { super::ALL[1012] }
+    pub const fn flood() -> crate::Icon { super::ALL[1294] }
     /// The `flower` icon.
     #[inline]
-    pub const fn flower() -> crate::Icon { super::ALL[1013] }
+    pub const fn flower() -> crate::Icon { super::ALL[1295] }
     /// The `flower-2` icon.
     #[inline]
-    pub const fn flower_2() -> crate::Icon { super::ALL[1014] }
+    pub const fn flower_2() -> crate::Icon { super::ALL[1296] }
     /// The `focus` icon.
     #[inline]
-    pub const fn focus() -> crate::Icon { super::ALL[1015] }
+    pub const fn focus() -> crate::Icon { super::ALL[1297] }
+    /// The `focus-auto` icon.
+    #[inline]
+    pub const fn focus_auto() -> crate::Icon { super::ALL[1298] }
     /// The `folder` icon.
     #[inline]
-    pub const fn folder() -> crate::Icon { super::ALL[1016] }
+    pub const fn folder() -> crate::Icon { super::ALL[1299] }
     /// The `folder-archive` icon.
     #[inline]
-    pub const fn folder_archive() -> crate::Icon { super::ALL[1017] }
+    pub const fn folder_archive() -> crate::Icon { super::ALL[1300] }
     /// The `folder-bookmark` icon.
     #[inline]
-    pub const fn folder_bookmark() -> crate::Icon { super::ALL[1018] }
+    pub const fn folder_bookmark() -> crate::Icon { super::ALL[1301] }
     /// The `folder-check` icon.
     #[inline]
-    pub const fn folder_check() -> crate::Icon { super::ALL[1019] }
+    pub const fn folder_check() -> crate::Icon { super::ALL[1302] }
     /// The `folder-clock` icon.
     #[inline]
-    pub const fn folder_clock() -> crate::Icon { super::ALL[1020] }
+    pub const fn folder_clock() -> crate::Icon { super::ALL[1303] }
     /// The `folder-closed` icon.
     #[inline]
-    pub const fn folder_closed() -> crate::Icon { super::ALL[1021] }
+    pub const fn folder_closed() -> crate::Icon { super::ALL[1304] }
     /// The `folder-code` icon.
     #[inline]
-    pub const fn folder_code() -> crate::Icon { super::ALL[1022] }
+    pub const fn folder_code() -> crate::Icon { super::ALL[1305] }
     /// The `folder-cog` icon.
     #[inline]
-    pub const fn folder_cog() -> crate::Icon { super::ALL[1023] }
+    pub const fn folder_cog() -> crate::Icon { super::ALL[1306] }
     /// The `folder-dot` icon.
     #[inline]
-    pub const fn folder_dot() -> crate::Icon { super::ALL[1024] }
+    pub const fn folder_dot() -> crate::Icon { super::ALL[1307] }
     /// The `folder-down` icon.
     #[inline]
-    pub const fn folder_down() -> crate::Icon { super::ALL[1025] }
+    pub const fn folder_down() -> crate::Icon { super::ALL[1308] }
     /// The `folder-git` icon.
     #[inline]
-    pub const fn folder_git() -> crate::Icon { super::ALL[1026] }
+    pub const fn folder_git() -> crate::Icon { super::ALL[1309] }
     /// The `folder-git-2` icon.
     #[inline]
-    pub const fn folder_git_2() -> crate::Icon { super::ALL[1027] }
+    pub const fn folder_git_2() -> crate::Icon { super::ALL[1310] }
     /// The `folder-heart` icon.
     #[inline]
-    pub const fn folder_heart() -> crate::Icon { super::ALL[1028] }
+    pub const fn folder_heart() -> crate::Icon { super::ALL[1311] }
     /// The `folder-input` icon.
     #[inline]
-    pub const fn folder_input() -> crate::Icon { super::ALL[1029] }
+    pub const fn folder_input() -> crate::Icon { super::ALL[1312] }
     /// The `folder-kanban` icon.
     #[inline]
-    pub const fn folder_kanban() -> crate::Icon { super::ALL[1030] }
+    pub const fn folder_kanban() -> crate::Icon { super::ALL[1313] }
     /// The `folder-key` icon.
     #[inline]
-    pub const fn folder_key() -> crate::Icon { super::ALL[1031] }
+    pub const fn folder_key() -> crate::Icon { super::ALL[1314] }
     /// The `folder-lock` icon.
     #[inline]
-    pub const fn folder_lock() -> crate::Icon { super::ALL[1032] }
+    pub const fn folder_lock() -> crate::Icon { super::ALL[1315] }
     /// The `folder-minus` icon.
     #[inline]
-    pub const fn folder_minus() -> crate::Icon { super::ALL[1033] }
+    pub const fn folder_minus() -> crate::Icon { super::ALL[1316] }
     /// The `folder-network` icon.
     #[inline]
-    pub const fn folder_network() -> crate::Icon { super::ALL[1034] }
+    pub const fn folder_network() -> crate::Icon { super::ALL[1317] }
     /// The `folder-open` icon.
     #[inline]
-    pub const fn folder_open() -> crate::Icon { super::ALL[1035] }
+    pub const fn folder_open() -> crate::Icon { super::ALL[1318] }
     /// The `folder-open-dot` icon.
     #[inline]
-    pub const fn folder_open_dot() -> crate::Icon { super::ALL[1036] }
+    pub const fn folder_open_dot() -> crate::Icon { super::ALL[1319] }
     /// The `folder-output` icon.
     #[inline]
-    pub const fn folder_output() -> crate::Icon { super::ALL[1037] }
+    pub const fn folder_output() -> crate::Icon { super::ALL[1320] }
     /// The `folder-pen` icon.
     #[inline]
-    pub const fn folder_pen() -> crate::Icon { super::ALL[1038] }
+    pub const fn folder_pen() -> crate::Icon { super::ALL[1321] }
     /// The `folder-plus` icon.
     #[inline]
-    pub const fn folder_plus() -> crate::Icon { super::ALL[1039] }
+    pub const fn folder_plus() -> crate::Icon { super::ALL[1322] }
     /// The `folder-plus-corner` icon.
     #[inline]
-    pub const fn folder_plus_corner() -> crate::Icon { super::ALL[1040] }
+    pub const fn folder_plus_corner() -> crate::Icon { super::ALL[1323] }
     /// The `folder-root` icon.
     #[inline]
-    pub const fn folder_root() -> crate::Icon { super::ALL[1041] }
+    pub const fn folder_root() -> crate::Icon { super::ALL[1324] }
     /// The `folder-search` icon.
     #[inline]
-    pub const fn folder_search() -> crate::Icon { super::ALL[1042] }
+    pub const fn folder_search() -> crate::Icon { super::ALL[1325] }
     /// The `folder-search-2` icon.
     #[inline]
-    pub const fn folder_search_2() -> crate::Icon { super::ALL[1043] }
+    pub const fn folder_search_2() -> crate::Icon { super::ALL[1326] }
     /// The `folder-symlink` icon.
     #[inline]
-    pub const fn folder_symlink() -> crate::Icon { super::ALL[1044] }
+    pub const fn folder_symlink() -> crate::Icon { super::ALL[1327] }
     /// The `folder-sync` icon.
     #[inline]
-    pub const fn folder_sync() -> crate::Icon { super::ALL[1045] }
+    pub const fn folder_sync() -> crate::Icon { super::ALL[1328] }
     /// The `folder-tree` icon.
     #[inline]
-    pub const fn folder_tree() -> crate::Icon { super::ALL[1046] }
+    pub const fn folder_tree() -> crate::Icon { super::ALL[1329] }
     /// The `folder-up` icon.
     #[inline]
-    pub const fn folder_up() -> crate::Icon { super::ALL[1047] }
+    pub const fn folder_up() -> crate::Icon { super::ALL[1330] }
     /// The `folder-user` icon.
     #[inline]
-    pub const fn folder_user() -> crate::Icon { super::ALL[1048] }
+    pub const fn folder_user() -> crate::Icon { super::ALL[1331] }
     /// The `folder-users` icon.
     #[inline]
-    pub const fn folder_users() -> crate::Icon { super::ALL[1049] }
+    pub const fn folder_users() -> crate::Icon { super::ALL[1332] }
     /// The `folder-x` icon.
     #[inline]
-    pub const fn folder_x() -> crate::Icon { super::ALL[1050] }
+    pub const fn folder_x() -> crate::Icon { super::ALL[1333] }
     /// The `folders` icon.
     #[inline]
-    pub const fn folders() -> crate::Icon { super::ALL[1051] }
+    pub const fn folders() -> crate::Icon { super::ALL[1334] }
     /// The `footprints` icon.
     #[inline]
-    pub const fn footprints() -> crate::Icon { super::ALL[1052] }
+    pub const fn footprints() -> crate::Icon { super::ALL[1335] }
     /// The `forklift` icon.
     #[inline]
-    pub const fn forklift() -> crate::Icon { super::ALL[1053] }
+    pub const fn forklift() -> crate::Icon { super::ALL[1336] }
     /// The `form` icon.
     #[inline]
-    pub const fn form() -> crate::Icon { super::ALL[1054] }
+    pub const fn form() -> crate::Icon { super::ALL[1337] }
     /// The `forward` icon.
     #[inline]
-    pub const fn forward() -> crate::Icon { super::ALL[1055] }
+    pub const fn forward() -> crate::Icon { super::ALL[1338] }
     /// The `frame` icon.
     #[inline]
-    pub const fn frame() -> crate::Icon { super::ALL[1056] }
+    pub const fn frame() -> crate::Icon { super::ALL[1339] }
     /// The `fuel` icon.
     #[inline]
-    pub const fn fuel() -> crate::Icon { super::ALL[1057] }
+    pub const fn fuel() -> crate::Icon { super::ALL[1340] }
     /// The `fullscreen` icon.
     #[inline]
-    pub const fn fullscreen() -> crate::Icon { super::ALL[1058] }
+    pub const fn fullscreen() -> crate::Icon { super::ALL[1341] }
     /// The `function` icon.
     #[inline]
-    pub const fn function() -> crate::Icon { super::ALL[1059] }
+    pub const fn function() -> crate::Icon { super::ALL[1342] }
     /// The `funnel` icon.
     #[inline]
-    pub const fn funnel() -> crate::Icon { super::ALL[1060] }
+    pub const fn funnel() -> crate::Icon { super::ALL[1343] }
     /// The `funnel-plus` icon.
     #[inline]
-    pub const fn funnel_plus() -> crate::Icon { super::ALL[1061] }
+    pub const fn funnel_plus() -> crate::Icon { super::ALL[1344] }
     /// The `funnel-x` icon.
     #[inline]
-    pub const fn funnel_x() -> crate::Icon { super::ALL[1062] }
+    pub const fn funnel_x() -> crate::Icon { super::ALL[1345] }
     /// The `galaxy` icon.
     #[inline]
-    pub const fn galaxy() -> crate::Icon { super::ALL[1063] }
+    pub const fn galaxy() -> crate::Icon { super::ALL[1346] }
     /// The `gallery-horizontal` icon.
     #[inline]
-    pub const fn gallery_horizontal() -> crate::Icon { super::ALL[1064] }
+    pub const fn gallery_horizontal() -> crate::Icon { super::ALL[1347] }
     /// The `gallery-horizontal-end` icon.
     #[inline]
-    pub const fn gallery_horizontal_end() -> crate::Icon { super::ALL[1065] }
+    pub const fn gallery_horizontal_end() -> crate::Icon { super::ALL[1348] }
     /// The `gallery-thumbnails` icon.
     #[inline]
-    pub const fn gallery_thumbnails() -> crate::Icon { super::ALL[1066] }
+    pub const fn gallery_thumbnails() -> crate::Icon { super::ALL[1349] }
     /// The `gallery-vertical` icon.
     #[inline]
-    pub const fn gallery_vertical() -> crate::Icon { super::ALL[1067] }
+    pub const fn gallery_vertical() -> crate::Icon { super::ALL[1350] }
     /// The `gallery-vertical-end` icon.
     #[inline]
-    pub const fn gallery_vertical_end() -> crate::Icon { super::ALL[1068] }
+    pub const fn gallery_vertical_end() -> crate::Icon { super::ALL[1351] }
     /// The `gamepad` icon.
     #[inline]
-    pub const fn gamepad() -> crate::Icon { super::ALL[1069] }
+    pub const fn gamepad() -> crate::Icon { super::ALL[1352] }
     /// The `gamepad-2` icon.
     #[inline]
-    pub const fn gamepad_2() -> crate::Icon { super::ALL[1070] }
+    pub const fn gamepad_2() -> crate::Icon { super::ALL[1353] }
     /// The `gamepad-directional` icon.
     #[inline]
-    pub const fn gamepad_directional() -> crate::Icon { super::ALL[1071] }
+    pub const fn gamepad_directional() -> crate::Icon { super::ALL[1354] }
     /// The `gap-horizontal` icon.
     #[inline]
-    pub const fn gap_horizontal() -> crate::Icon { super::ALL[1072] }
+    pub const fn gap_horizontal() -> crate::Icon { super::ALL[1355] }
     /// The `gap-vertical` icon.
     #[inline]
-    pub const fn gap_vertical() -> crate::Icon { super::ALL[1073] }
+    pub const fn gap_vertical() -> crate::Icon { super::ALL[1356] }
     /// The `garden-cart` icon.
     #[inline]
-    pub const fn garden_cart() -> crate::Icon { super::ALL[1074] }
+    pub const fn garden_cart() -> crate::Icon { super::ALL[1357] }
     /// The `gas-station` icon.
     #[inline]
-    pub const fn gas_station() -> crate::Icon { super::ALL[1075] }
+    pub const fn gas_station() -> crate::Icon { super::ALL[1358] }
     /// The `gauge` icon.
     #[inline]
-    pub const fn gauge() -> crate::Icon { super::ALL[1076] }
+    pub const fn gauge() -> crate::Icon { super::ALL[1359] }
     /// The `gavel` icon.
     #[inline]
-    pub const fn gavel() -> crate::Icon { super::ALL[1077] }
+    pub const fn gavel() -> crate::Icon { super::ALL[1360] }
     /// The `gem` icon.
     #[inline]
-    pub const fn gem() -> crate::Icon { super::ALL[1078] }
+    pub const fn gem() -> crate::Icon { super::ALL[1361] }
     /// The `georgian-lari` icon.
     #[inline]
-    pub const fn georgian_lari() -> crate::Icon { super::ALL[1079] }
+    pub const fn georgian_lari() -> crate::Icon { super::ALL[1362] }
     /// The `germ` icon.
     #[inline]
-    pub const fn germ() -> crate::Icon { super::ALL[1080] }
+    pub const fn germ() -> crate::Icon { super::ALL[1363] }
     /// The `germ-off` icon.
     #[inline]
-    pub const fn germ_off() -> crate::Icon { super::ALL[1081] }
+    pub const fn germ_off() -> crate::Icon { super::ALL[1364] }
     /// The `ghost` icon.
     #[inline]
-    pub const fn ghost() -> crate::Icon { super::ALL[1082] }
+    pub const fn ghost() -> crate::Icon { super::ALL[1365] }
     /// The `gift` icon.
     #[inline]
-    pub const fn gift() -> crate::Icon { super::ALL[1083] }
+    pub const fn gift() -> crate::Icon { super::ALL[1366] }
     /// The `git-branch` icon.
     #[inline]
-    pub const fn git_branch() -> crate::Icon { super::ALL[1084] }
+    pub const fn git_branch() -> crate::Icon { super::ALL[1367] }
     /// The `git-branch-minus` icon.
     #[inline]
-    pub const fn git_branch_minus() -> crate::Icon { super::ALL[1085] }
+    pub const fn git_branch_minus() -> crate::Icon { super::ALL[1368] }
     /// The `git-branch-plus` icon.
     #[inline]
-    pub const fn git_branch_plus() -> crate::Icon { super::ALL[1086] }
+    pub const fn git_branch_plus() -> crate::Icon { super::ALL[1369] }
     /// The `git-commit-horizontal` icon.
     #[inline]
-    pub const fn git_commit_horizontal() -> crate::Icon { super::ALL[1087] }
+    pub const fn git_commit_horizontal() -> crate::Icon { super::ALL[1370] }
     /// The `git-commit-vertical` icon.
     #[inline]
-    pub const fn git_commit_vertical() -> crate::Icon { super::ALL[1088] }
+    pub const fn git_commit_vertical() -> crate::Icon { super::ALL[1371] }
     /// The `git-compare` icon.
     #[inline]
-    pub const fn git_compare() -> crate::Icon { super::ALL[1089] }
+    pub const fn git_compare() -> crate::Icon { super::ALL[1372] }
     /// The `git-compare-arrows` icon.
     #[inline]
-    pub const fn git_compare_arrows() -> crate::Icon { super::ALL[1090] }
+    pub const fn git_compare_arrows() -> crate::Icon { super::ALL[1373] }
     /// The `git-fork` icon.
     #[inline]
-    pub const fn git_fork() -> crate::Icon { super::ALL[1091] }
+    pub const fn git_fork() -> crate::Icon { super::ALL[1374] }
     /// The `git-graph` icon.
     #[inline]
-    pub const fn git_graph() -> crate::Icon { super::ALL[1092] }
+    pub const fn git_graph() -> crate::Icon { super::ALL[1375] }
     /// The `git-merge` icon.
     #[inline]
-    pub const fn git_merge() -> crate::Icon { super::ALL[1093] }
+    pub const fn git_merge() -> crate::Icon { super::ALL[1376] }
     /// The `git-merge-conflict` icon.
     #[inline]
-    pub const fn git_merge_conflict() -> crate::Icon { super::ALL[1094] }
+    pub const fn git_merge_conflict() -> crate::Icon { super::ALL[1377] }
     /// The `git-pull-request` icon.
     #[inline]
-    pub const fn git_pull_request() -> crate::Icon { super::ALL[1095] }
+    pub const fn git_pull_request() -> crate::Icon { super::ALL[1378] }
     /// The `git-pull-request-arrow` icon.
     #[inline]
-    pub const fn git_pull_request_arrow() -> crate::Icon { super::ALL[1096] }
+    pub const fn git_pull_request_arrow() -> crate::Icon { super::ALL[1379] }
     /// The `git-pull-request-closed` icon.
     #[inline]
-    pub const fn git_pull_request_closed() -> crate::Icon { super::ALL[1097] }
+    pub const fn git_pull_request_closed() -> crate::Icon { super::ALL[1380] }
     /// The `git-pull-request-create` icon.
     #[inline]
-    pub const fn git_pull_request_create() -> crate::Icon { super::ALL[1098] }
+    pub const fn git_pull_request_create() -> crate::Icon { super::ALL[1381] }
     /// The `git-pull-request-create-arrow` icon.
     #[inline]
-    pub const fn git_pull_request_create_arrow() -> crate::Icon { super::ALL[1099] }
+    pub const fn git_pull_request_create_arrow() -> crate::Icon { super::ALL[1382] }
     /// The `git-pull-request-draft` icon.
     #[inline]
-    pub const fn git_pull_request_draft() -> crate::Icon { super::ALL[1100] }
+    pub const fn git_pull_request_draft() -> crate::Icon { super::ALL[1383] }
     /// The `github` icon.
     #[inline]
-    pub const fn github() -> crate::Icon { super::ALL[1101] }
+    pub const fn github() -> crate::Icon { super::ALL[1384] }
     /// The `gitlab` icon.
     #[inline]
-    pub const fn gitlab() -> crate::Icon { super::ALL[1102] }
+    pub const fn gitlab() -> crate::Icon { super::ALL[1385] }
     /// The `glass` icon.
     #[inline]
-    pub const fn glass() -> crate::Icon { super::ALL[1103] }
+    pub const fn glass() -> crate::Icon { super::ALL[1386] }
     /// The `glass-champagne` icon.
     #[inline]
-    pub const fn glass_champagne() -> crate::Icon { super::ALL[1104] }
+    pub const fn glass_champagne() -> crate::Icon { super::ALL[1387] }
     /// The `glass-cocktail` icon.
     #[inline]
-    pub const fn glass_cocktail() -> crate::Icon { super::ALL[1105] }
+    pub const fn glass_cocktail() -> crate::Icon { super::ALL[1388] }
     /// The `glass-full` icon.
     #[inline]
-    pub const fn glass_full() -> crate::Icon { super::ALL[1106] }
+    pub const fn glass_full() -> crate::Icon { super::ALL[1389] }
     /// The `glass-gin` icon.
     #[inline]
-    pub const fn glass_gin() -> crate::Icon { super::ALL[1107] }
+    pub const fn glass_gin() -> crate::Icon { super::ALL[1390] }
     /// The `glass-water` icon.
     #[inline]
-    pub const fn glass_water() -> crate::Icon { super::ALL[1108] }
+    pub const fn glass_water() -> crate::Icon { super::ALL[1391] }
     /// The `glasses` icon.
     #[inline]
-    pub const fn glasses() -> crate::Icon { super::ALL[1109] }
+    pub const fn glasses() -> crate::Icon { super::ALL[1392] }
     /// The `globe` icon.
     #[inline]
-    pub const fn globe() -> crate::Icon { super::ALL[1110] }
+    pub const fn globe() -> crate::Icon { super::ALL[1393] }
     /// The `globe-ban` icon.
     #[inline]
-    pub const fn globe_ban() -> crate::Icon { super::ALL[1111] }
+    pub const fn globe_ban() -> crate::Icon { super::ALL[1394] }
     /// The `globe-check` icon.
     #[inline]
-    pub const fn globe_check() -> crate::Icon { super::ALL[1112] }
+    pub const fn globe_check() -> crate::Icon { super::ALL[1395] }
     /// The `globe-clock` icon.
     #[inline]
-    pub const fn globe_clock() -> crate::Icon { super::ALL[1113] }
+    pub const fn globe_clock() -> crate::Icon { super::ALL[1396] }
     /// The `globe-code` icon.
     #[inline]
-    pub const fn globe_code() -> crate::Icon { super::ALL[1114] }
+    pub const fn globe_code() -> crate::Icon { super::ALL[1397] }
     /// The `globe-lock` icon.
     #[inline]
-    pub const fn globe_lock() -> crate::Icon { super::ALL[1115] }
+    pub const fn globe_lock() -> crate::Icon { super::ALL[1398] }
     /// The `globe-off` icon.
     #[inline]
-    pub const fn globe_off() -> crate::Icon { super::ALL[1116] }
+    pub const fn globe_off() -> crate::Icon { super::ALL[1399] }
     /// The `globe-plus` icon.
     #[inline]
-    pub const fn globe_plus() -> crate::Icon { super::ALL[1117] }
+    pub const fn globe_plus() -> crate::Icon { super::ALL[1400] }
     /// The `globe-x` icon.
     #[inline]
-    pub const fn globe_x() -> crate::Icon { super::ALL[1118] }
+    pub const fn globe_x() -> crate::Icon { super::ALL[1401] }
     /// The `goal` icon.
     #[inline]
-    pub const fn goal() -> crate::Icon { super::ALL[1119] }
+    pub const fn goal() -> crate::Icon { super::ALL[1402] }
     /// The `golf` icon.
     #[inline]
-    pub const fn golf() -> crate::Icon { super::ALL[1120] }
+    pub const fn golf() -> crate::Icon { super::ALL[1403] }
     /// The `gpu` icon.
     #[inline]
-    pub const fn gpu() -> crate::Icon { super::ALL[1121] }
+    pub const fn gpu() -> crate::Icon { super::ALL[1404] }
     /// The `graduation-cap` icon.
     #[inline]
-    pub const fn graduation_cap() -> crate::Icon { super::ALL[1122] }
+    pub const fn graduation_cap() -> crate::Icon { super::ALL[1405] }
     /// The `grape` icon.
     #[inline]
-    pub const fn grape() -> crate::Icon { super::ALL[1123] }
+    pub const fn grape() -> crate::Icon { super::ALL[1406] }
     /// The `graph-hub` icon.
     #[inline]
-    pub const fn graph_hub() -> crate::Icon { super::ALL[1124] }
+    pub const fn graph_hub() -> crate::Icon { super::ALL[1407] }
     /// The `graph-path` icon.
     #[inline]
-    pub const fn graph_path() -> crate::Icon { super::ALL[1125] }
+    pub const fn graph_path() -> crate::Icon { super::ALL[1408] }
     /// The `graph-ring` icon.
     #[inline]
-    pub const fn graph_ring() -> crate::Icon { super::ALL[1126] }
+    pub const fn graph_ring() -> crate::Icon { super::ALL[1409] }
     /// The `graph-star` icon.
     #[inline]
-    pub const fn graph_star() -> crate::Icon { super::ALL[1127] }
+    pub const fn graph_star() -> crate::Icon { super::ALL[1410] }
     /// The `grid-2x2` icon.
     #[inline]
-    pub const fn grid_2x2() -> crate::Icon { super::ALL[1128] }
+    pub const fn grid_2x2() -> crate::Icon { super::ALL[1411] }
     /// The `grid-2x2-check` icon.
     #[inline]
-    pub const fn grid_2x2_check() -> crate::Icon { super::ALL[1129] }
+    pub const fn grid_2x2_check() -> crate::Icon { super::ALL[1412] }
     /// The `grid-2x2-plus` icon.
     #[inline]
-    pub const fn grid_2x2_plus() -> crate::Icon { super::ALL[1130] }
+    pub const fn grid_2x2_plus() -> crate::Icon { super::ALL[1413] }
     /// The `grid-2x2-x` icon.
     #[inline]
-    pub const fn grid_2x2_x() -> crate::Icon { super::ALL[1131] }
+    pub const fn grid_2x2_x() -> crate::Icon { super::ALL[1414] }
     /// The `grid-3x2` icon.
     #[inline]
-    pub const fn grid_3x2() -> crate::Icon { super::ALL[1132] }
+    pub const fn grid_3x2() -> crate::Icon { super::ALL[1415] }
     /// The `grid-3x3` icon.
     #[inline]
-    pub const fn grid_3x3() -> crate::Icon { super::ALL[1133] }
+    pub const fn grid_3x3() -> crate::Icon { super::ALL[1416] }
     /// The `grid-3x3-off` icon.
     #[inline]
-    pub const fn grid_3x3_off() -> crate::Icon { super::ALL[1134] }
+    pub const fn grid_3x3_off() -> crate::Icon { super::ALL[1417] }
     /// The `grill` icon.
     #[inline]
-    pub const fn grill() -> crate::Icon { super::ALL[1135] }
+    pub const fn grill() -> crate::Icon { super::ALL[1418] }
     /// The `grill-fork` icon.
     #[inline]
-    pub const fn grill_fork() -> crate::Icon { super::ALL[1136] }
+    pub const fn grill_fork() -> crate::Icon { super::ALL[1419] }
     /// The `grill-spatula` icon.
     #[inline]
-    pub const fn grill_spatula() -> crate::Icon { super::ALL[1137] }
+    pub const fn grill_spatula() -> crate::Icon { super::ALL[1420] }
     /// The `grip` icon.
     #[inline]
-    pub const fn grip() -> crate::Icon { super::ALL[1138] }
+    pub const fn grip() -> crate::Icon { super::ALL[1421] }
     /// The `grip-horizontal` icon.
     #[inline]
-    pub const fn grip_horizontal() -> crate::Icon { super::ALL[1139] }
+    pub const fn grip_horizontal() -> crate::Icon { super::ALL[1422] }
     /// The `grip-vertical` icon.
     #[inline]
-    pub const fn grip_vertical() -> crate::Icon { super::ALL[1140] }
+    pub const fn grip_vertical() -> crate::Icon { super::ALL[1423] }
     /// The `groceries` icon.
     #[inline]
-    pub const fn groceries() -> crate::Icon { super::ALL[1141] }
+    pub const fn groceries() -> crate::Icon { super::ALL[1424] }
     /// The `group` icon.
     #[inline]
-    pub const fn group() -> crate::Icon { super::ALL[1142] }
+    pub const fn group() -> crate::Icon { super::ALL[1425] }
     /// The `growth` icon.
     #[inline]
-    pub const fn growth() -> crate::Icon { super::ALL[1143] }
+    pub const fn growth() -> crate::Icon { super::ALL[1426] }
     /// The `guitar` icon.
     #[inline]
-    pub const fn guitar() -> crate::Icon { super::ALL[1144] }
+    pub const fn guitar() -> crate::Icon { super::ALL[1427] }
     /// The `guitar-electric` icon.
     #[inline]
-    pub const fn guitar_electric() -> crate::Icon { super::ALL[1145] }
+    pub const fn guitar_electric() -> crate::Icon { super::ALL[1428] }
     /// The `gymnastics` icon.
     #[inline]
-    pub const fn gymnastics() -> crate::Icon { super::ALL[1146] }
+    pub const fn gymnastics() -> crate::Icon { super::ALL[1429] }
     /// The `half-note` icon.
     #[inline]
-    pub const fn half_note() -> crate::Icon { super::ALL[1147] }
+    pub const fn half_note() -> crate::Icon { super::ALL[1430] }
     /// The `ham` icon.
     #[inline]
-    pub const fn ham() -> crate::Icon { super::ALL[1148] }
+    pub const fn ham() -> crate::Icon { super::ALL[1431] }
     /// The `hamburger` icon.
     #[inline]
-    pub const fn hamburger() -> crate::Icon { super::ALL[1149] }
+    pub const fn hamburger() -> crate::Icon { super::ALL[1432] }
     /// The `hammer` icon.
     #[inline]
-    pub const fn hammer() -> crate::Icon { super::ALL[1150] }
+    pub const fn hammer() -> crate::Icon { super::ALL[1433] }
     /// The `hand` icon.
     #[inline]
-    pub const fn hand() -> crate::Icon { super::ALL[1151] }
+    pub const fn hand() -> crate::Icon { super::ALL[1434] }
     /// The `hand-click` icon.
     #[inline]
-    pub const fn hand_click() -> crate::Icon { super::ALL[1152] }
+    pub const fn hand_click() -> crate::Icon { super::ALL[1435] }
     /// The `hand-coins` icon.
     #[inline]
-    pub const fn hand_coins() -> crate::Icon { super::ALL[1153] }
+    pub const fn hand_coins() -> crate::Icon { super::ALL[1436] }
     /// The `hand-finger` icon.
     #[inline]
-    pub const fn hand_finger() -> crate::Icon { super::ALL[1154] }
+    pub const fn hand_finger() -> crate::Icon { super::ALL[1437] }
     /// The `hand-finger-down` icon.
     #[inline]
-    pub const fn hand_finger_down() -> crate::Icon { super::ALL[1155] }
+    pub const fn hand_finger_down() -> crate::Icon { super::ALL[1438] }
     /// The `hand-finger-left` icon.
     #[inline]
-    pub const fn hand_finger_left() -> crate::Icon { super::ALL[1156] }
+    pub const fn hand_finger_left() -> crate::Icon { super::ALL[1439] }
     /// The `hand-finger-right` icon.
     #[inline]
-    pub const fn hand_finger_right() -> crate::Icon { super::ALL[1157] }
+    pub const fn hand_finger_right() -> crate::Icon { super::ALL[1440] }
     /// The `hand-fist` icon.
     #[inline]
-    pub const fn hand_fist() -> crate::Icon { super::ALL[1158] }
+    pub const fn hand_fist() -> crate::Icon { super::ALL[1441] }
     /// The `hand-grab` icon.
     #[inline]
-    pub const fn hand_grab() -> crate::Icon { super::ALL[1159] }
+    pub const fn hand_grab() -> crate::Icon { super::ALL[1442] }
     /// The `hand-heart` icon.
     #[inline]
-    pub const fn hand_heart() -> crate::Icon { super::ALL[1160] }
+    pub const fn hand_heart() -> crate::Icon { super::ALL[1443] }
     /// The `hand-helping` icon.
     #[inline]
-    pub const fn hand_helping() -> crate::Icon { super::ALL[1161] }
+    pub const fn hand_helping() -> crate::Icon { super::ALL[1444] }
     /// The `hand-little-finger` icon.
     #[inline]
-    pub const fn hand_little_finger() -> crate::Icon { super::ALL[1162] }
+    pub const fn hand_little_finger() -> crate::Icon { super::ALL[1445] }
     /// The `hand-love-you` icon.
     #[inline]
-    pub const fn hand_love_you() -> crate::Icon { super::ALL[1163] }
+    pub const fn hand_love_you() -> crate::Icon { super::ALL[1446] }
     /// The `hand-metal` icon.
     #[inline]
-    pub const fn hand_metal() -> crate::Icon { super::ALL[1164] }
+    pub const fn hand_metal() -> crate::Icon { super::ALL[1447] }
     /// The `hand-move` icon.
     #[inline]
-    pub const fn hand_move() -> crate::Icon { super::ALL[1165] }
+    pub const fn hand_move() -> crate::Icon { super::ALL[1448] }
     /// The `hand-platter` icon.
     #[inline]
-    pub const fn hand_platter() -> crate::Icon { super::ALL[1166] }
+    pub const fn hand_platter() -> crate::Icon { super::ALL[1449] }
     /// The `hand-ring-finger` icon.
     #[inline]
-    pub const fn hand_ring_finger() -> crate::Icon { super::ALL[1167] }
+    pub const fn hand_ring_finger() -> crate::Icon { super::ALL[1450] }
     /// The `hand-sanitizer` icon.
     #[inline]
-    pub const fn hand_sanitizer() -> crate::Icon { super::ALL[1168] }
+    pub const fn hand_sanitizer() -> crate::Icon { super::ALL[1451] }
     /// The `hand-stop` icon.
     #[inline]
-    pub const fn hand_stop() -> crate::Icon { super::ALL[1169] }
+    pub const fn hand_stop() -> crate::Icon { super::ALL[1452] }
     /// The `hand-three-fingers` icon.
     #[inline]
-    pub const fn hand_three_fingers() -> crate::Icon { super::ALL[1170] }
+    pub const fn hand_three_fingers() -> crate::Icon { super::ALL[1453] }
     /// The `hand-truck` icon.
     #[inline]
-    pub const fn hand_truck() -> crate::Icon { super::ALL[1171] }
+    pub const fn hand_truck() -> crate::Icon { super::ALL[1454] }
     /// The `hand-two-fingers` icon.
     #[inline]
-    pub const fn hand_two_fingers() -> crate::Icon { super::ALL[1172] }
+    pub const fn hand_two_fingers() -> crate::Icon { super::ALL[1455] }
     /// The `handbag` icon.
     #[inline]
-    pub const fn handbag() -> crate::Icon { super::ALL[1173] }
+    pub const fn handbag() -> crate::Icon { super::ALL[1456] }
     /// The `handle-bottom-right` icon.
     #[inline]
-    pub const fn handle_bottom_right() -> crate::Icon { super::ALL[1174] }
+    pub const fn handle_bottom_right() -> crate::Icon { super::ALL[1457] }
     /// The `handshake` icon.
     #[inline]
-    pub const fn handshake() -> crate::Icon { super::ALL[1175] }
+    pub const fn handshake() -> crate::Icon { super::ALL[1458] }
     /// The `hard-drive` icon.
     #[inline]
-    pub const fn hard_drive() -> crate::Icon { super::ALL[1176] }
+    pub const fn hard_drive() -> crate::Icon { super::ALL[1459] }
     /// The `hard-drive-download` icon.
     #[inline]
-    pub const fn hard_drive_download() -> crate::Icon { super::ALL[1177] }
+    pub const fn hard_drive_download() -> crate::Icon { super::ALL[1460] }
     /// The `hard-drive-upload` icon.
     #[inline]
-    pub const fn hard_drive_upload() -> crate::Icon { super::ALL[1178] }
+    pub const fn hard_drive_upload() -> crate::Icon { super::ALL[1461] }
     /// The `hard-hat` icon.
     #[inline]
-    pub const fn hard_hat() -> crate::Icon { super::ALL[1179] }
+    pub const fn hard_hat() -> crate::Icon { super::ALL[1462] }
     /// The `hash` icon.
     #[inline]
-    pub const fn hash() -> crate::Icon { super::ALL[1180] }
+    pub const fn hash() -> crate::Icon { super::ALL[1463] }
     /// The `hat-glasses` icon.
     #[inline]
-    pub const fn hat_glasses() -> crate::Icon { super::ALL[1181] }
+    pub const fn hat_glasses() -> crate::Icon { super::ALL[1464] }
     /// The `haze` icon.
     #[inline]
-    pub const fn haze() -> crate::Icon { super::ALL[1182] }
+    pub const fn haze() -> crate::Icon { super::ALL[1465] }
     /// The `haze-moon` icon.
     #[inline]
-    pub const fn haze_moon() -> crate::Icon { super::ALL[1183] }
+    pub const fn haze_moon() -> crate::Icon { super::ALL[1466] }
     /// The `hd` icon.
     #[inline]
-    pub const fn hd() -> crate::Icon { super::ALL[1184] }
+    pub const fn hd() -> crate::Icon { super::ALL[1467] }
     /// The `hdmi-port` icon.
     #[inline]
-    pub const fn hdmi_port() -> crate::Icon { super::ALL[1185] }
+    pub const fn hdmi_port() -> crate::Icon { super::ALL[1468] }
+    /// The `hdr` icon.
+    #[inline]
+    pub const fn hdr() -> crate::Icon { super::ALL[1469] }
     /// The `heading-1` icon.
     #[inline]
-    pub const fn heading_1() -> crate::Icon { super::ALL[1186] }
+    pub const fn heading_1() -> crate::Icon { super::ALL[1470] }
     /// The `heading-2` icon.
     #[inline]
-    pub const fn heading_2() -> crate::Icon { super::ALL[1187] }
+    pub const fn heading_2() -> crate::Icon { super::ALL[1471] }
     /// The `heading-3` icon.
     #[inline]
-    pub const fn heading_3() -> crate::Icon { super::ALL[1188] }
+    pub const fn heading_3() -> crate::Icon { super::ALL[1472] }
     /// The `heading-4` icon.
     #[inline]
-    pub const fn heading_4() -> crate::Icon { super::ALL[1189] }
+    pub const fn heading_4() -> crate::Icon { super::ALL[1473] }
     /// The `heading-5` icon.
     #[inline]
-    pub const fn heading_5() -> crate::Icon { super::ALL[1190] }
+    pub const fn heading_5() -> crate::Icon { super::ALL[1474] }
     /// The `heading-6` icon.
     #[inline]
-    pub const fn heading_6() -> crate::Icon { super::ALL[1191] }
+    pub const fn heading_6() -> crate::Icon { super::ALL[1475] }
     /// The `headphone-off` icon.
     #[inline]
-    pub const fn headphone_off() -> crate::Icon { super::ALL[1192] }
+    pub const fn headphone_off() -> crate::Icon { super::ALL[1476] }
     /// The `headphones` icon.
     #[inline]
-    pub const fn headphones() -> crate::Icon { super::ALL[1193] }
+    pub const fn headphones() -> crate::Icon { super::ALL[1477] }
     /// The `headset` icon.
     #[inline]
-    pub const fn headset() -> crate::Icon { super::ALL[1194] }
+    pub const fn headset() -> crate::Icon { super::ALL[1478] }
     /// The `heart` icon.
     #[inline]
-    pub const fn heart() -> crate::Icon { super::ALL[1195] }
+    pub const fn heart() -> crate::Icon { super::ALL[1479] }
     /// The `heart-crack` icon.
     #[inline]
-    pub const fn heart_crack() -> crate::Icon { super::ALL[1196] }
+    pub const fn heart_crack() -> crate::Icon { super::ALL[1480] }
     /// The `heart-filled` icon.
     #[inline]
-    pub const fn heart_filled() -> crate::Icon { super::ALL[1197] }
+    pub const fn heart_filled() -> crate::Icon { super::ALL[1481] }
     /// The `heart-handshake` icon.
     #[inline]
-    pub const fn heart_handshake() -> crate::Icon { super::ALL[1198] }
+    pub const fn heart_handshake() -> crate::Icon { super::ALL[1482] }
     /// The `heart-minus` icon.
     #[inline]
-    pub const fn heart_minus() -> crate::Icon { super::ALL[1199] }
+    pub const fn heart_minus() -> crate::Icon { super::ALL[1483] }
     /// The `heart-off` icon.
     #[inline]
-    pub const fn heart_off() -> crate::Icon { super::ALL[1200] }
+    pub const fn heart_off() -> crate::Icon { super::ALL[1484] }
     /// The `heart-plus` icon.
     #[inline]
-    pub const fn heart_plus() -> crate::Icon { super::ALL[1201] }
+    pub const fn heart_plus() -> crate::Icon { super::ALL[1485] }
     /// The `heart-pulse` icon.
     #[inline]
-    pub const fn heart_pulse() -> crate::Icon { super::ALL[1202] }
+    pub const fn heart_pulse() -> crate::Icon { super::ALL[1486] }
     /// The `heart-rate-monitor` icon.
     #[inline]
-    pub const fn heart_rate_monitor() -> crate::Icon { super::ALL[1203] }
+    pub const fn heart_rate_monitor() -> crate::Icon { super::ALL[1487] }
     /// The `heart-x` icon.
     #[inline]
-    pub const fn heart_x() -> crate::Icon { super::ALL[1204] }
+    pub const fn heart_x() -> crate::Icon { super::ALL[1488] }
     /// The `heartbeat` icon.
     #[inline]
-    pub const fn heartbeat() -> crate::Icon { super::ALL[1205] }
+    pub const fn heartbeat() -> crate::Icon { super::ALL[1489] }
     /// The `heater` icon.
     #[inline]
-    pub const fn heater() -> crate::Icon { super::ALL[1206] }
+    pub const fn heater() -> crate::Icon { super::ALL[1490] }
     /// The `helicopter` icon.
     #[inline]
-    pub const fn helicopter() -> crate::Icon { super::ALL[1207] }
+    pub const fn helicopter() -> crate::Icon { super::ALL[1491] }
     /// The `helicopter-landing` icon.
     #[inline]
-    pub const fn helicopter_landing() -> crate::Icon { super::ALL[1208] }
+    pub const fn helicopter_landing() -> crate::Icon { super::ALL[1492] }
     /// The `helmet` icon.
     #[inline]
-    pub const fn helmet() -> crate::Icon { super::ALL[1209] }
+    pub const fn helmet() -> crate::Icon { super::ALL[1493] }
     /// The `hexagon` icon.
     #[inline]
-    pub const fn hexagon() -> crate::Icon { super::ALL[1210] }
+    pub const fn hexagon() -> crate::Icon { super::ALL[1494] }
     /// The `highlighter` icon.
     #[inline]
-    pub const fn highlighter() -> crate::Icon { super::ALL[1211] }
+    pub const fn highlighter() -> crate::Icon { super::ALL[1495] }
     /// The `hiking-stick` icon.
     #[inline]
-    pub const fn hiking_stick() -> crate::Icon { super::ALL[1212] }
+    pub const fn hiking_stick() -> crate::Icon { super::ALL[1496] }
     /// The `hockey-stick` icon.
     #[inline]
-    pub const fn hockey_stick() -> crate::Icon { super::ALL[1213] }
+    pub const fn hockey_stick() -> crate::Icon { super::ALL[1497] }
     /// The `hole` icon.
     #[inline]
-    pub const fn hole() -> crate::Icon { super::ALL[1214] }
+    pub const fn hole() -> crate::Icon { super::ALL[1498] }
     /// The `hop` icon.
     #[inline]
-    pub const fn hop() -> crate::Icon { super::ALL[1215] }
+    pub const fn hop() -> crate::Icon { super::ALL[1499] }
     /// The `hop-off` icon.
     #[inline]
-    pub const fn hop_off() -> crate::Icon { super::ALL[1216] }
+    pub const fn hop_off() -> crate::Icon { super::ALL[1500] }
     /// The `horse` icon.
     #[inline]
-    pub const fn horse() -> crate::Icon { super::ALL[1217] }
+    pub const fn horse() -> crate::Icon { super::ALL[1501] }
     /// The `horseshoe` icon.
     #[inline]
-    pub const fn horseshoe() -> crate::Icon { super::ALL[1218] }
+    pub const fn horseshoe() -> crate::Icon { super::ALL[1502] }
     /// The `hospital` icon.
     #[inline]
-    pub const fn hospital() -> crate::Icon { super::ALL[1219] }
+    pub const fn hospital() -> crate::Icon { super::ALL[1503] }
     /// The `hospital-circle` icon.
     #[inline]
-    pub const fn hospital_circle() -> crate::Icon { super::ALL[1220] }
+    pub const fn hospital_circle() -> crate::Icon { super::ALL[1504] }
     /// The `hot-air-balloon` icon.
     #[inline]
-    pub const fn hot_air_balloon() -> crate::Icon { super::ALL[1221] }
+    pub const fn hot_air_balloon() -> crate::Icon { super::ALL[1505] }
     /// The `hotel` icon.
     #[inline]
-    pub const fn hotel() -> crate::Icon { super::ALL[1222] }
+    pub const fn hotel() -> crate::Icon { super::ALL[1506] }
     /// The `hotel-service` icon.
     #[inline]
-    pub const fn hotel_service() -> crate::Icon { super::ALL[1223] }
+    pub const fn hotel_service() -> crate::Icon { super::ALL[1507] }
     /// The `hourglass` icon.
     #[inline]
-    pub const fn hourglass() -> crate::Icon { super::ALL[1224] }
+    pub const fn hourglass() -> crate::Icon { super::ALL[1508] }
     /// The `hourglass-cog` icon.
     #[inline]
-    pub const fn hourglass_cog() -> crate::Icon { super::ALL[1225] }
+    pub const fn hourglass_cog() -> crate::Icon { super::ALL[1509] }
     /// The `house` icon.
     #[inline]
-    pub const fn house() -> crate::Icon { super::ALL[1226] }
+    pub const fn house() -> crate::Icon { super::ALL[1510] }
     /// The `house-arrow-left` icon.
     #[inline]
-    pub const fn house_arrow_left() -> crate::Icon { super::ALL[1227] }
+    pub const fn house_arrow_left() -> crate::Icon { super::ALL[1511] }
     /// The `house-arrow-right` icon.
     #[inline]
-    pub const fn house_arrow_right() -> crate::Icon { super::ALL[1228] }
+    pub const fn house_arrow_right() -> crate::Icon { super::ALL[1512] }
     /// The `house-cog` icon.
     #[inline]
-    pub const fn house_cog() -> crate::Icon { super::ALL[1229] }
+    pub const fn house_cog() -> crate::Icon { super::ALL[1513] }
     /// The `house-heart` icon.
     #[inline]
-    pub const fn house_heart() -> crate::Icon { super::ALL[1230] }
+    pub const fn house_heart() -> crate::Icon { super::ALL[1514] }
     /// The `house-plug` icon.
     #[inline]
-    pub const fn house_plug() -> crate::Icon { super::ALL[1231] }
+    pub const fn house_plug() -> crate::Icon { super::ALL[1515] }
     /// The `house-plus` icon.
     #[inline]
-    pub const fn house_plus() -> crate::Icon { super::ALL[1232] }
+    pub const fn house_plus() -> crate::Icon { super::ALL[1516] }
     /// The `house-wifi` icon.
     #[inline]
-    pub const fn house_wifi() -> crate::Icon { super::ALL[1233] }
+    pub const fn house_wifi() -> crate::Icon { super::ALL[1517] }
     /// The `houses` icon.
     #[inline]
-    pub const fn houses() -> crate::Icon { super::ALL[1234] }
+    pub const fn houses() -> crate::Icon { super::ALL[1518] }
     /// The `http-connect` icon.
     #[inline]
-    pub const fn http_connect() -> crate::Icon { super::ALL[1235] }
+    pub const fn http_connect() -> crate::Icon { super::ALL[1519] }
     /// The `http-delete` icon.
     #[inline]
-    pub const fn http_delete() -> crate::Icon { super::ALL[1236] }
+    pub const fn http_delete() -> crate::Icon { super::ALL[1520] }
     /// The `http-get` icon.
     #[inline]
-    pub const fn http_get() -> crate::Icon { super::ALL[1237] }
+    pub const fn http_get() -> crate::Icon { super::ALL[1521] }
     /// The `http-head` icon.
     #[inline]
-    pub const fn http_head() -> crate::Icon { super::ALL[1238] }
+    pub const fn http_head() -> crate::Icon { super::ALL[1522] }
     /// The `http-options` icon.
     #[inline]
-    pub const fn http_options() -> crate::Icon { super::ALL[1239] }
+    pub const fn http_options() -> crate::Icon { super::ALL[1523] }
     /// The `http-patch` icon.
     #[inline]
-    pub const fn http_patch() -> crate::Icon { super::ALL[1240] }
+    pub const fn http_patch() -> crate::Icon { super::ALL[1524] }
     /// The `http-post` icon.
     #[inline]
-    pub const fn http_post() -> crate::Icon { super::ALL[1241] }
+    pub const fn http_post() -> crate::Icon { super::ALL[1525] }
     /// The `http-put` icon.
     #[inline]
-    pub const fn http_put() -> crate::Icon { super::ALL[1242] }
+    pub const fn http_put() -> crate::Icon { super::ALL[1526] }
     /// The `http-trace` icon.
     #[inline]
-    pub const fn http_trace() -> crate::Icon { super::ALL[1243] }
+    pub const fn http_trace() -> crate::Icon { super::ALL[1527] }
     /// The `hula-hoop` icon.
     #[inline]
-    pub const fn hula_hoop() -> crate::Icon { super::ALL[1244] }
+    pub const fn hula_hoop() -> crate::Icon { super::ALL[1528] }
     /// The `ice-cream` icon.
     #[inline]
-    pub const fn ice_cream() -> crate::Icon { super::ALL[1245] }
+    pub const fn ice_cream() -> crate::Icon { super::ALL[1529] }
     /// The `ice-cream-bowl` icon.
     #[inline]
-    pub const fn ice_cream_bowl() -> crate::Icon { super::ALL[1246] }
+    pub const fn ice_cream_bowl() -> crate::Icon { super::ALL[1530] }
     /// The `ice-cream-cone` icon.
     #[inline]
-    pub const fn ice_cream_cone() -> crate::Icon { super::ALL[1247] }
+    pub const fn ice_cream_cone() -> crate::Icon { super::ALL[1531] }
     /// The `ice-skating` icon.
     #[inline]
-    pub const fn ice_skating() -> crate::Icon { super::ALL[1248] }
+    pub const fn ice_skating() -> crate::Icon { super::ALL[1532] }
     /// The `iceberg` icon.
     #[inline]
-    pub const fn iceberg() -> crate::Icon { super::ALL[1249] }
+    pub const fn iceberg() -> crate::Icon { super::ALL[1533] }
     /// The `id-card` icon.
     #[inline]
-    pub const fn id_card() -> crate::Icon { super::ALL[1250] }
+    pub const fn id_card() -> crate::Icon { super::ALL[1534] }
     /// The `id-card-lanyard` icon.
     #[inline]
-    pub const fn id_card_lanyard() -> crate::Icon { super::ALL[1251] }
+    pub const fn id_card_lanyard() -> crate::Icon { super::ALL[1535] }
     /// The `image` icon.
     #[inline]
-    pub const fn image() -> crate::Icon { super::ALL[1252] }
+    pub const fn image() -> crate::Icon { super::ALL[1536] }
     /// The `image-down` icon.
     #[inline]
-    pub const fn image_down() -> crate::Icon { super::ALL[1253] }
+    pub const fn image_down() -> crate::Icon { super::ALL[1537] }
     /// The `image-generation` icon.
     #[inline]
-    pub const fn image_generation() -> crate::Icon { super::ALL[1254] }
+    pub const fn image_generation() -> crate::Icon { super::ALL[1538] }
+    /// The `image-in-picture` icon.
+    #[inline]
+    pub const fn image_in_picture() -> crate::Icon { super::ALL[1539] }
     /// The `image-minus` icon.
     #[inline]
-    pub const fn image_minus() -> crate::Icon { super::ALL[1255] }
+    pub const fn image_minus() -> crate::Icon { super::ALL[1540] }
     /// The `image-off` icon.
     #[inline]
-    pub const fn image_off() -> crate::Icon { super::ALL[1256] }
+    pub const fn image_off() -> crate::Icon { super::ALL[1541] }
     /// The `image-play` icon.
     #[inline]
-    pub const fn image_play() -> crate::Icon { super::ALL[1257] }
+    pub const fn image_play() -> crate::Icon { super::ALL[1542] }
     /// The `image-plus` icon.
     #[inline]
-    pub const fn image_plus() -> crate::Icon { super::ALL[1258] }
+    pub const fn image_plus() -> crate::Icon { super::ALL[1543] }
     /// The `image-sparkles` icon.
     #[inline]
-    pub const fn image_sparkles() -> crate::Icon { super::ALL[1259] }
+    pub const fn image_sparkles() -> crate::Icon { super::ALL[1544] }
     /// The `image-up` icon.
     #[inline]
-    pub const fn image_up() -> crate::Icon { super::ALL[1260] }
+    pub const fn image_up() -> crate::Icon { super::ALL[1545] }
     /// The `image-upscale` icon.
     #[inline]
-    pub const fn image_upscale() -> crate::Icon { super::ALL[1261] }
+    pub const fn image_upscale() -> crate::Icon { super::ALL[1546] }
     /// The `images` icon.
     #[inline]
-    pub const fn images() -> crate::Icon { super::ALL[1262] }
+    pub const fn images() -> crate::Icon { super::ALL[1547] }
     /// The `import` icon.
     #[inline]
-    pub const fn import() -> crate::Icon { super::ALL[1263] }
+    pub const fn import() -> crate::Icon { super::ALL[1548] }
     /// The `inbox` icon.
     #[inline]
-    pub const fn inbox() -> crate::Icon { super::ALL[1264] }
+    pub const fn inbox() -> crate::Icon { super::ALL[1549] }
     /// The `indian-rupee` icon.
     #[inline]
-    pub const fn indian_rupee() -> crate::Icon { super::ALL[1265] }
+    pub const fn indian_rupee() -> crate::Icon { super::ALL[1550] }
     /// The `infinity` icon.
     #[inline]
-    pub const fn infinity() -> crate::Icon { super::ALL[1266] }
+    pub const fn infinity() -> crate::Icon { super::ALL[1551] }
     /// The `info` icon.
     #[inline]
-    pub const fn info() -> crate::Icon { super::ALL[1267] }
+    pub const fn info() -> crate::Icon { super::ALL[1552] }
     /// The `inspection-panel` icon.
     #[inline]
-    pub const fn inspection_panel() -> crate::Icon { super::ALL[1268] }
+    pub const fn inspection_panel() -> crate::Icon { super::ALL[1553] }
     /// The `instagram` icon.
     #[inline]
-    pub const fn instagram() -> crate::Icon { super::ALL[1269] }
+    pub const fn instagram() -> crate::Icon { super::ALL[1554] }
     /// The `italic` icon.
     #[inline]
-    pub const fn italic() -> crate::Icon { super::ALL[1270] }
+    pub const fn italic() -> crate::Icon { super::ALL[1555] }
     /// The `iteration-ccw` icon.
     #[inline]
-    pub const fn iteration_ccw() -> crate::Icon { super::ALL[1271] }
+    pub const fn iteration_ccw() -> crate::Icon { super::ALL[1556] }
     /// The `iteration-cw` icon.
     #[inline]
-    pub const fn iteration_cw() -> crate::Icon { super::ALL[1272] }
+    pub const fn iteration_cw() -> crate::Icon { super::ALL[1557] }
     /// The `iv-bag` icon.
     #[inline]
-    pub const fn iv_bag() -> crate::Icon { super::ALL[1273] }
+    pub const fn iv_bag() -> crate::Icon { super::ALL[1558] }
     /// The `jacket` icon.
     #[inline]
-    pub const fn jacket() -> crate::Icon { super::ALL[1274] }
+    pub const fn jacket() -> crate::Icon { super::ALL[1559] }
     /// The `japanese-yen` icon.
     #[inline]
-    pub const fn japanese_yen() -> crate::Icon { super::ALL[1275] }
+    pub const fn japanese_yen() -> crate::Icon { super::ALL[1560] }
     /// The `jetpack` icon.
     #[inline]
-    pub const fn jetpack() -> crate::Icon { super::ALL[1276] }
+    pub const fn jetpack() -> crate::Icon { super::ALL[1561] }
     /// The `jetski` icon.
     #[inline]
-    pub const fn jetski() -> crate::Icon { super::ALL[1277] }
+    pub const fn jetski() -> crate::Icon { super::ALL[1562] }
     /// The `joystick` icon.
     #[inline]
-    pub const fn joystick() -> crate::Icon { super::ALL[1278] }
+    pub const fn joystick() -> crate::Icon { super::ALL[1563] }
     /// The `jump-rope` icon.
     #[inline]
-    pub const fn jump_rope() -> crate::Icon { super::ALL[1279] }
+    pub const fn jump_rope() -> crate::Icon { super::ALL[1564] }
     /// The `kanban` icon.
     #[inline]
-    pub const fn kanban() -> crate::Icon { super::ALL[1280] }
+    pub const fn kanban() -> crate::Icon { super::ALL[1565] }
     /// The `karate` icon.
     #[inline]
-    pub const fn karate() -> crate::Icon { super::ALL[1281] }
+    pub const fn karate() -> crate::Icon { super::ALL[1566] }
     /// The `kayak` icon.
     #[inline]
-    pub const fn kayak() -> crate::Icon { super::ALL[1282] }
+    pub const fn kayak() -> crate::Icon { super::ALL[1567] }
     /// The `kazakh-tenge` icon.
     #[inline]
-    pub const fn kazakh_tenge() -> crate::Icon { super::ALL[1283] }
+    pub const fn kazakh_tenge() -> crate::Icon { super::ALL[1568] }
     /// The `key` icon.
     #[inline]
-    pub const fn key() -> crate::Icon { super::ALL[1284] }
+    pub const fn key() -> crate::Icon { super::ALL[1569] }
     /// The `key-round` icon.
     #[inline]
-    pub const fn key_round() -> crate::Icon { super::ALL[1285] }
+    pub const fn key_round() -> crate::Icon { super::ALL[1570] }
     /// The `key-square` icon.
     #[inline]
-    pub const fn key_square() -> crate::Icon { super::ALL[1286] }
+    pub const fn key_square() -> crate::Icon { super::ALL[1571] }
     /// The `keyboard` icon.
     #[inline]
-    pub const fn keyboard() -> crate::Icon { super::ALL[1287] }
+    pub const fn keyboard() -> crate::Icon { super::ALL[1572] }
     /// The `keyboard-music` icon.
     #[inline]
-    pub const fn keyboard_music() -> crate::Icon { super::ALL[1288] }
+    pub const fn keyboard_music() -> crate::Icon { super::ALL[1573] }
     /// The `keyboard-off` icon.
     #[inline]
-    pub const fn keyboard_off() -> crate::Icon { super::ALL[1289] }
+    pub const fn keyboard_off() -> crate::Icon { super::ALL[1574] }
     /// The `lambda` icon.
     #[inline]
-    pub const fn lambda() -> crate::Icon { super::ALL[1290] }
+    pub const fn lambda() -> crate::Icon { super::ALL[1575] }
     /// The `lamp` icon.
     #[inline]
-    pub const fn lamp() -> crate::Icon { super::ALL[1291] }
+    pub const fn lamp() -> crate::Icon { super::ALL[1576] }
     /// The `lamp-ceiling` icon.
     #[inline]
-    pub const fn lamp_ceiling() -> crate::Icon { super::ALL[1292] }
+    pub const fn lamp_ceiling() -> crate::Icon { super::ALL[1577] }
     /// The `lamp-desk` icon.
     #[inline]
-    pub const fn lamp_desk() -> crate::Icon { super::ALL[1293] }
+    pub const fn lamp_desk() -> crate::Icon { super::ALL[1578] }
     /// The `lamp-floor` icon.
     #[inline]
-    pub const fn lamp_floor() -> crate::Icon { super::ALL[1294] }
+    pub const fn lamp_floor() -> crate::Icon { super::ALL[1579] }
     /// The `lamp-wall-down` icon.
     #[inline]
-    pub const fn lamp_wall_down() -> crate::Icon { super::ALL[1295] }
+    pub const fn lamp_wall_down() -> crate::Icon { super::ALL[1580] }
     /// The `lamp-wall-up` icon.
     #[inline]
-    pub const fn lamp_wall_up() -> crate::Icon { super::ALL[1296] }
+    pub const fn lamp_wall_up() -> crate::Icon { super::ALL[1581] }
     /// The `land-plot` icon.
     #[inline]
-    pub const fn land_plot() -> crate::Icon { super::ALL[1297] }
+    pub const fn land_plot() -> crate::Icon { super::ALL[1582] }
     /// The `landmark` icon.
     #[inline]
-    pub const fn landmark() -> crate::Icon { super::ALL[1298] }
+    pub const fn landmark() -> crate::Icon { super::ALL[1583] }
     /// The `languages` icon.
     #[inline]
-    pub const fn languages() -> crate::Icon { super::ALL[1299] }
+    pub const fn languages() -> crate::Icon { super::ALL[1584] }
     /// The `laptop` icon.
     #[inline]
-    pub const fn laptop() -> crate::Icon { super::ALL[1300] }
+    pub const fn laptop() -> crate::Icon { super::ALL[1585] }
     /// The `laptop-minimal` icon.
     #[inline]
-    pub const fn laptop_minimal() -> crate::Icon { super::ALL[1301] }
+    pub const fn laptop_minimal() -> crate::Icon { super::ALL[1586] }
     /// The `laptop-minimal-check` icon.
     #[inline]
-    pub const fn laptop_minimal_check() -> crate::Icon { super::ALL[1302] }
+    pub const fn laptop_minimal_check() -> crate::Icon { super::ALL[1587] }
     /// The `laser` icon.
     #[inline]
-    pub const fn laser() -> crate::Icon { super::ALL[1303] }
+    pub const fn laser() -> crate::Icon { super::ALL[1588] }
     /// The `lasso` icon.
     #[inline]
-    pub const fn lasso() -> crate::Icon { super::ALL[1304] }
+    pub const fn lasso() -> crate::Icon { super::ALL[1589] }
     /// The `lasso-select` icon.
     #[inline]
-    pub const fn lasso_select() -> crate::Icon { super::ALL[1305] }
+    pub const fn lasso_select() -> crate::Icon { super::ALL[1590] }
     /// The `layer-arrow-down` icon.
     #[inline]
-    pub const fn layer_arrow_down() -> crate::Icon { super::ALL[1306] }
+    pub const fn layer_arrow_down() -> crate::Icon { super::ALL[1591] }
     /// The `layer-arrow-up` icon.
     #[inline]
-    pub const fn layer_arrow_up() -> crate::Icon { super::ALL[1307] }
+    pub const fn layer_arrow_up() -> crate::Icon { super::ALL[1592] }
     /// The `layers` icon.
     #[inline]
-    pub const fn layers() -> crate::Icon { super::ALL[1308] }
+    pub const fn layers() -> crate::Icon { super::ALL[1593] }
     /// The `layers-2` icon.
     #[inline]
-    pub const fn layers_2() -> crate::Icon { super::ALL[1309] }
+    pub const fn layers_2() -> crate::Icon { super::ALL[1594] }
     /// The `layers-arrow-down` icon.
     #[inline]
-    pub const fn layers_arrow_down() -> crate::Icon { super::ALL[1310] }
+    pub const fn layers_arrow_down() -> crate::Icon { super::ALL[1595] }
     /// The `layers-arrow-up` icon.
     #[inline]
-    pub const fn layers_arrow_up() -> crate::Icon { super::ALL[1311] }
+    pub const fn layers_arrow_up() -> crate::Icon { super::ALL[1596] }
     /// The `layers-minus` icon.
     #[inline]
-    pub const fn layers_minus() -> crate::Icon { super::ALL[1312] }
+    pub const fn layers_minus() -> crate::Icon { super::ALL[1597] }
     /// The `layers-plus` icon.
     #[inline]
-    pub const fn layers_plus() -> crate::Icon { super::ALL[1313] }
+    pub const fn layers_plus() -> crate::Icon { super::ALL[1598] }
     /// The `layout-arrow-down` icon.
     #[inline]
-    pub const fn layout_arrow_down() -> crate::Icon { super::ALL[1314] }
+    pub const fn layout_arrow_down() -> crate::Icon { super::ALL[1599] }
     /// The `layout-arrow-right` icon.
     #[inline]
-    pub const fn layout_arrow_right() -> crate::Icon { super::ALL[1315] }
+    pub const fn layout_arrow_right() -> crate::Icon { super::ALL[1600] }
     /// The `layout-dashboard` icon.
     #[inline]
-    pub const fn layout_dashboard() -> crate::Icon { super::ALL[1316] }
+    pub const fn layout_dashboard() -> crate::Icon { super::ALL[1601] }
     /// The `layout-freeform` icon.
     #[inline]
-    pub const fn layout_freeform() -> crate::Icon { super::ALL[1317] }
+    pub const fn layout_freeform() -> crate::Icon { super::ALL[1602] }
     /// The `layout-grid` icon.
     #[inline]
-    pub const fn layout_grid() -> crate::Icon { super::ALL[1318] }
+    pub const fn layout_grid() -> crate::Icon { super::ALL[1603] }
     /// The `layout-grid-circles` icon.
     #[inline]
-    pub const fn layout_grid_circles() -> crate::Icon { super::ALL[1319] }
+    pub const fn layout_grid_circles() -> crate::Icon { super::ALL[1604] }
     /// The `layout-grid-plus` icon.
     #[inline]
-    pub const fn layout_grid_plus() -> crate::Icon { super::ALL[1320] }
+    pub const fn layout_grid_plus() -> crate::Icon { super::ALL[1605] }
     /// The `layout-list` icon.
     #[inline]
-    pub const fn layout_list() -> crate::Icon { super::ALL[1321] }
+    pub const fn layout_list() -> crate::Icon { super::ALL[1606] }
     /// The `layout-panel-left` icon.
     #[inline]
-    pub const fn layout_panel_left() -> crate::Icon { super::ALL[1322] }
+    pub const fn layout_panel_left() -> crate::Icon { super::ALL[1607] }
     /// The `layout-panel-top` icon.
     #[inline]
-    pub const fn layout_panel_top() -> crate::Icon { super::ALL[1323] }
+    pub const fn layout_panel_top() -> crate::Icon { super::ALL[1608] }
     /// The `layout-template` icon.
     #[inline]
-    pub const fn layout_template() -> crate::Icon { super::ALL[1324] }
+    pub const fn layout_template() -> crate::Icon { super::ALL[1609] }
     /// The `leaf` icon.
     #[inline]
-    pub const fn leaf() -> crate::Icon { super::ALL[1325] }
+    pub const fn leaf() -> crate::Icon { super::ALL[1610] }
     /// The `leaf-maple` icon.
     #[inline]
-    pub const fn leaf_maple() -> crate::Icon { super::ALL[1326] }
+    pub const fn leaf_maple() -> crate::Icon { super::ALL[1611] }
     /// The `leafy-green` icon.
     #[inline]
-    pub const fn leafy_green() -> crate::Icon { super::ALL[1327] }
+    pub const fn leafy_green() -> crate::Icon { super::ALL[1612] }
     /// The `lectern` icon.
     #[inline]
-    pub const fn lectern() -> crate::Icon { super::ALL[1328] }
+    pub const fn lectern() -> crate::Icon { super::ALL[1613] }
     /// The `lemon` icon.
     #[inline]
-    pub const fn lemon() -> crate::Icon { super::ALL[1329] }
+    pub const fn lemon() -> crate::Icon { super::ALL[1614] }
     /// The `lens` icon.
     #[inline]
-    pub const fn lens() -> crate::Icon { super::ALL[1330] }
+    pub const fn lens() -> crate::Icon { super::ALL[1615] }
     /// The `lens-concave` icon.
     #[inline]
-    pub const fn lens_concave() -> crate::Icon { super::ALL[1331] }
+    pub const fn lens_concave() -> crate::Icon { super::ALL[1616] }
     /// The `lens-convex` icon.
     #[inline]
-    pub const fn lens_convex() -> crate::Icon { super::ALL[1332] }
+    pub const fn lens_convex() -> crate::Icon { super::ALL[1617] }
     /// The `letter-a` icon.
     #[inline]
-    pub const fn letter_a() -> crate::Icon { super::ALL[1333] }
+    pub const fn letter_a() -> crate::Icon { super::ALL[1618] }
     /// The `letter-b` icon.
     #[inline]
-    pub const fn letter_b() -> crate::Icon { super::ALL[1334] }
+    pub const fn letter_b() -> crate::Icon { super::ALL[1619] }
     /// The `letter-c` icon.
     #[inline]
-    pub const fn letter_c() -> crate::Icon { super::ALL[1335] }
+    pub const fn letter_c() -> crate::Icon { super::ALL[1620] }
     /// The `letter-d` icon.
     #[inline]
-    pub const fn letter_d() -> crate::Icon { super::ALL[1336] }
+    pub const fn letter_d() -> crate::Icon { super::ALL[1621] }
     /// The `letter-e` icon.
     #[inline]
-    pub const fn letter_e() -> crate::Icon { super::ALL[1337] }
+    pub const fn letter_e() -> crate::Icon { super::ALL[1622] }
     /// The `letter-f` icon.
     #[inline]
-    pub const fn letter_f() -> crate::Icon { super::ALL[1338] }
+    pub const fn letter_f() -> crate::Icon { super::ALL[1623] }
     /// The `letter-g` icon.
     #[inline]
-    pub const fn letter_g() -> crate::Icon { super::ALL[1339] }
+    pub const fn letter_g() -> crate::Icon { super::ALL[1624] }
     /// The `letter-h` icon.
     #[inline]
-    pub const fn letter_h() -> crate::Icon { super::ALL[1340] }
+    pub const fn letter_h() -> crate::Icon { super::ALL[1625] }
     /// The `letter-i` icon.
     #[inline]
-    pub const fn letter_i() -> crate::Icon { super::ALL[1341] }
+    pub const fn letter_i() -> crate::Icon { super::ALL[1626] }
     /// The `letter-j` icon.
     #[inline]
-    pub const fn letter_j() -> crate::Icon { super::ALL[1342] }
+    pub const fn letter_j() -> crate::Icon { super::ALL[1627] }
     /// The `letter-k` icon.
     #[inline]
-    pub const fn letter_k() -> crate::Icon { super::ALL[1343] }
+    pub const fn letter_k() -> crate::Icon { super::ALL[1628] }
     /// The `letter-l` icon.
     #[inline]
-    pub const fn letter_l() -> crate::Icon { super::ALL[1344] }
+    pub const fn letter_l() -> crate::Icon { super::ALL[1629] }
     /// The `letter-m` icon.
     #[inline]
-    pub const fn letter_m() -> crate::Icon { super::ALL[1345] }
+    pub const fn letter_m() -> crate::Icon { super::ALL[1630] }
     /// The `letter-n` icon.
     #[inline]
-    pub const fn letter_n() -> crate::Icon { super::ALL[1346] }
+    pub const fn letter_n() -> crate::Icon { super::ALL[1631] }
     /// The `letter-o` icon.
     #[inline]
-    pub const fn letter_o() -> crate::Icon { super::ALL[1347] }
+    pub const fn letter_o() -> crate::Icon { super::ALL[1632] }
     /// The `letter-p` icon.
     #[inline]
-    pub const fn letter_p() -> crate::Icon { super::ALL[1348] }
+    pub const fn letter_p() -> crate::Icon { super::ALL[1633] }
     /// The `letter-q` icon.
     #[inline]
-    pub const fn letter_q() -> crate::Icon { super::ALL[1349] }
+    pub const fn letter_q() -> crate::Icon { super::ALL[1634] }
     /// The `letter-r` icon.
     #[inline]
-    pub const fn letter_r() -> crate::Icon { super::ALL[1350] }
+    pub const fn letter_r() -> crate::Icon { super::ALL[1635] }
     /// The `letter-s` icon.
     #[inline]
-    pub const fn letter_s() -> crate::Icon { super::ALL[1351] }
+    pub const fn letter_s() -> crate::Icon { super::ALL[1636] }
     /// The `letter-spacing` icon.
     #[inline]
-    pub const fn letter_spacing() -> crate::Icon { super::ALL[1352] }
+    pub const fn letter_spacing() -> crate::Icon { super::ALL[1637] }
     /// The `letter-t` icon.
     #[inline]
-    pub const fn letter_t() -> crate::Icon { super::ALL[1353] }
+    pub const fn letter_t() -> crate::Icon { super::ALL[1638] }
     /// The `letter-u` icon.
     #[inline]
-    pub const fn letter_u() -> crate::Icon { super::ALL[1354] }
+    pub const fn letter_u() -> crate::Icon { super::ALL[1639] }
     /// The `letter-v` icon.
     #[inline]
-    pub const fn letter_v() -> crate::Icon { super::ALL[1355] }
+    pub const fn letter_v() -> crate::Icon { super::ALL[1640] }
     /// The `letter-w` icon.
     #[inline]
-    pub const fn letter_w() -> crate::Icon { super::ALL[1356] }
+    pub const fn letter_w() -> crate::Icon { super::ALL[1641] }
     /// The `letter-x` icon.
     #[inline]
-    pub const fn letter_x() -> crate::Icon { super::ALL[1357] }
+    pub const fn letter_x() -> crate::Icon { super::ALL[1642] }
     /// The `letter-y` icon.
     #[inline]
-    pub const fn letter_y() -> crate::Icon { super::ALL[1358] }
+    pub const fn letter_y() -> crate::Icon { super::ALL[1643] }
     /// The `letter-z` icon.
     #[inline]
-    pub const fn letter_z() -> crate::Icon { super::ALL[1359] }
+    pub const fn letter_z() -> crate::Icon { super::ALL[1644] }
     /// The `letters` icon.
     #[inline]
-    pub const fn letters() -> crate::Icon { super::ALL[1360] }
+    pub const fn letters() -> crate::Icon { super::ALL[1645] }
     /// The `library` icon.
     #[inline]
-    pub const fn library() -> crate::Icon { super::ALL[1361] }
+    pub const fn library() -> crate::Icon { super::ALL[1646] }
     /// The `library-big` icon.
     #[inline]
-    pub const fn library_big() -> crate::Icon { super::ALL[1362] }
+    pub const fn library_big() -> crate::Icon { super::ALL[1647] }
     /// The `life-buoy` icon.
     #[inline]
-    pub const fn life_buoy() -> crate::Icon { super::ALL[1363] }
+    pub const fn life_buoy() -> crate::Icon { super::ALL[1648] }
     /// The `ligature` icon.
     #[inline]
-    pub const fn ligature() -> crate::Icon { super::ALL[1364] }
+    pub const fn ligature() -> crate::Icon { super::ALL[1649] }
     /// The `lightbulb` icon.
     #[inline]
-    pub const fn lightbulb() -> crate::Icon { super::ALL[1365] }
+    pub const fn lightbulb() -> crate::Icon { super::ALL[1650] }
     /// The `lightbulb-off` icon.
     #[inline]
-    pub const fn lightbulb_off() -> crate::Icon { super::ALL[1366] }
+    pub const fn lightbulb_off() -> crate::Icon { super::ALL[1651] }
     /// The `lighthouse` icon.
     #[inline]
-    pub const fn lighthouse() -> crate::Icon { super::ALL[1367] }
+    pub const fn lighthouse() -> crate::Icon { super::ALL[1652] }
     /// The `line-dot-bottom-vertical` icon.
     #[inline]
-    pub const fn line_dot_bottom_vertical() -> crate::Icon { super::ALL[1368] }
+    pub const fn line_dot_bottom_vertical() -> crate::Icon { super::ALL[1653] }
     /// The `line-dot-left-horizontal` icon.
     #[inline]
-    pub const fn line_dot_left_horizontal() -> crate::Icon { super::ALL[1369] }
+    pub const fn line_dot_left_horizontal() -> crate::Icon { super::ALL[1654] }
     /// The `line-dot-right-horizontal` icon.
     #[inline]
-    pub const fn line_dot_right_horizontal() -> crate::Icon { super::ALL[1370] }
+    pub const fn line_dot_right_horizontal() -> crate::Icon { super::ALL[1655] }
     /// The `line-dot-top-vertical` icon.
     #[inline]
-    pub const fn line_dot_top_vertical() -> crate::Icon { super::ALL[1371] }
+    pub const fn line_dot_top_vertical() -> crate::Icon { super::ALL[1656] }
     /// The `line-height` icon.
     #[inline]
-    pub const fn line_height() -> crate::Icon { super::ALL[1372] }
+    pub const fn line_height() -> crate::Icon { super::ALL[1657] }
     /// The `line-squiggle` icon.
     #[inline]
-    pub const fn line_squiggle() -> crate::Icon { super::ALL[1373] }
+    pub const fn line_squiggle() -> crate::Icon { super::ALL[1658] }
     /// The `line-style` icon.
     #[inline]
-    pub const fn line_style() -> crate::Icon { super::ALL[1374] }
+    pub const fn line_style() -> crate::Icon { super::ALL[1659] }
     /// The `link` icon.
     #[inline]
-    pub const fn link() -> crate::Icon { super::ALL[1375] }
+    pub const fn link() -> crate::Icon { super::ALL[1660] }
     /// The `link-2` icon.
     #[inline]
-    pub const fn link_2() -> crate::Icon { super::ALL[1376] }
+    pub const fn link_2() -> crate::Icon { super::ALL[1661] }
     /// The `link-2-off` icon.
     #[inline]
-    pub const fn link_2_off() -> crate::Icon { super::ALL[1377] }
+    pub const fn link_2_off() -> crate::Icon { super::ALL[1662] }
     /// The `linkedin` icon.
     #[inline]
-    pub const fn linkedin() -> crate::Icon { super::ALL[1378] }
+    pub const fn linkedin() -> crate::Icon { super::ALL[1663] }
     /// The `list` icon.
     #[inline]
-    pub const fn list() -> crate::Icon { super::ALL[1379] }
+    pub const fn list() -> crate::Icon { super::ALL[1664] }
     /// The `list-check` icon.
     #[inline]
-    pub const fn list_check() -> crate::Icon { super::ALL[1380] }
+    pub const fn list_check() -> crate::Icon { super::ALL[1665] }
     /// The `list-checks` icon.
     #[inline]
-    pub const fn list_checks() -> crate::Icon { super::ALL[1381] }
+    pub const fn list_checks() -> crate::Icon { super::ALL[1666] }
     /// The `list-chevrons-down-up` icon.
     #[inline]
-    pub const fn list_chevrons_down_up() -> crate::Icon { super::ALL[1382] }
+    pub const fn list_chevrons_down_up() -> crate::Icon { super::ALL[1667] }
     /// The `list-chevrons-up-down` icon.
     #[inline]
-    pub const fn list_chevrons_up_down() -> crate::Icon { super::ALL[1383] }
+    pub const fn list_chevrons_up_down() -> crate::Icon { super::ALL[1668] }
     /// The `list-clock` icon.
     #[inline]
-    pub const fn list_clock() -> crate::Icon { super::ALL[1384] }
+    pub const fn list_clock() -> crate::Icon { super::ALL[1669] }
     /// The `list-collapse` icon.
     #[inline]
-    pub const fn list_collapse() -> crate::Icon { super::ALL[1385] }
+    pub const fn list_collapse() -> crate::Icon { super::ALL[1670] }
     /// The `list-end` icon.
     #[inline]
-    pub const fn list_end() -> crate::Icon { super::ALL[1386] }
+    pub const fn list_end() -> crate::Icon { super::ALL[1671] }
     /// The `list-filter` icon.
     #[inline]
-    pub const fn list_filter() -> crate::Icon { super::ALL[1387] }
+    pub const fn list_filter() -> crate::Icon { super::ALL[1672] }
     /// The `list-filter-plus` icon.
     #[inline]
-    pub const fn list_filter_plus() -> crate::Icon { super::ALL[1388] }
+    pub const fn list_filter_plus() -> crate::Icon { super::ALL[1673] }
     /// The `list-indent-decrease` icon.
     #[inline]
-    pub const fn list_indent_decrease() -> crate::Icon { super::ALL[1389] }
+    pub const fn list_indent_decrease() -> crate::Icon { super::ALL[1674] }
     /// The `list-indent-increase` icon.
     #[inline]
-    pub const fn list_indent_increase() -> crate::Icon { super::ALL[1390] }
+    pub const fn list_indent_increase() -> crate::Icon { super::ALL[1675] }
     /// The `list-minus` icon.
     #[inline]
-    pub const fn list_minus() -> crate::Icon { super::ALL[1391] }
+    pub const fn list_minus() -> crate::Icon { super::ALL[1676] }
     /// The `list-music` icon.
     #[inline]
-    pub const fn list_music() -> crate::Icon { super::ALL[1392] }
+    pub const fn list_music() -> crate::Icon { super::ALL[1677] }
     /// The `list-ordered` icon.
     #[inline]
-    pub const fn list_ordered() -> crate::Icon { super::ALL[1393] }
+    pub const fn list_ordered() -> crate::Icon { super::ALL[1678] }
     /// The `list-plus` icon.
     #[inline]
-    pub const fn list_plus() -> crate::Icon { super::ALL[1394] }
+    pub const fn list_plus() -> crate::Icon { super::ALL[1679] }
     /// The `list-restart` icon.
     #[inline]
-    pub const fn list_restart() -> crate::Icon { super::ALL[1395] }
+    pub const fn list_restart() -> crate::Icon { super::ALL[1680] }
     /// The `list-sort-ascending` icon.
     #[inline]
-    pub const fn list_sort_ascending() -> crate::Icon { super::ALL[1396] }
+    pub const fn list_sort_ascending() -> crate::Icon { super::ALL[1681] }
     /// The `list-sort-descending` icon.
     #[inline]
-    pub const fn list_sort_descending() -> crate::Icon { super::ALL[1397] }
+    pub const fn list_sort_descending() -> crate::Icon { super::ALL[1682] }
     /// The `list-start` icon.
     #[inline]
-    pub const fn list_start() -> crate::Icon { super::ALL[1398] }
+    pub const fn list_start() -> crate::Icon { super::ALL[1683] }
     /// The `list-todo` icon.
     #[inline]
-    pub const fn list_todo() -> crate::Icon { super::ALL[1399] }
+    pub const fn list_todo() -> crate::Icon { super::ALL[1684] }
     /// The `list-tree` icon.
     #[inline]
-    pub const fn list_tree() -> crate::Icon { super::ALL[1400] }
+    pub const fn list_tree() -> crate::Icon { super::ALL[1685] }
     /// The `list-video` icon.
     #[inline]
-    pub const fn list_video() -> crate::Icon { super::ALL[1401] }
+    pub const fn list_video() -> crate::Icon { super::ALL[1686] }
     /// The `list-x` icon.
     #[inline]
-    pub const fn list_x() -> crate::Icon { super::ALL[1402] }
+    pub const fn list_x() -> crate::Icon { super::ALL[1687] }
     /// The `list-x-corner` icon.
     #[inline]
-    pub const fn list_x_corner() -> crate::Icon { super::ALL[1403] }
+    pub const fn list_x_corner() -> crate::Icon { super::ALL[1688] }
+    /// The `live-photo` icon.
+    #[inline]
+    pub const fn live_photo() -> crate::Icon { super::ALL[1689] }
     /// The `load-balancer` icon.
     #[inline]
-    pub const fn load_balancer() -> crate::Icon { super::ALL[1404] }
+    pub const fn load_balancer() -> crate::Icon { super::ALL[1690] }
     /// The `loader` icon.
     #[inline]
-    pub const fn loader() -> crate::Icon { super::ALL[1405] }
+    pub const fn loader() -> crate::Icon { super::ALL[1691] }
     /// The `loader-circle` icon.
     #[inline]
-    pub const fn loader_circle() -> crate::Icon { super::ALL[1406] }
+    pub const fn loader_circle() -> crate::Icon { super::ALL[1692] }
     /// The `loader-pinwheel` icon.
     #[inline]
-    pub const fn loader_pinwheel() -> crate::Icon { super::ALL[1407] }
+    pub const fn loader_pinwheel() -> crate::Icon { super::ALL[1693] }
     /// The `locate` icon.
     #[inline]
-    pub const fn locate() -> crate::Icon { super::ALL[1408] }
+    pub const fn locate() -> crate::Icon { super::ALL[1694] }
     /// The `locate-fixed` icon.
     #[inline]
-    pub const fn locate_fixed() -> crate::Icon { super::ALL[1409] }
+    pub const fn locate_fixed() -> crate::Icon { super::ALL[1695] }
     /// The `locate-off` icon.
     #[inline]
-    pub const fn locate_off() -> crate::Icon { super::ALL[1410] }
+    pub const fn locate_off() -> crate::Icon { super::ALL[1696] }
     /// The `lock` icon.
     #[inline]
-    pub const fn lock() -> crate::Icon { super::ALL[1411] }
+    pub const fn lock() -> crate::Icon { super::ALL[1697] }
     /// The `lock-keyhole` icon.
     #[inline]
-    pub const fn lock_keyhole() -> crate::Icon { super::ALL[1412] }
+    pub const fn lock_keyhole() -> crate::Icon { super::ALL[1698] }
     /// The `lock-keyhole-open` icon.
     #[inline]
-    pub const fn lock_keyhole_open() -> crate::Icon { super::ALL[1413] }
+    pub const fn lock_keyhole_open() -> crate::Icon { super::ALL[1699] }
     /// The `lock-open` icon.
     #[inline]
-    pub const fn lock_open() -> crate::Icon { super::ALL[1414] }
+    pub const fn lock_open() -> crate::Icon { super::ALL[1700] }
     /// The `log-in` icon.
     #[inline]
-    pub const fn log_in() -> crate::Icon { super::ALL[1415] }
+    pub const fn log_in() -> crate::Icon { super::ALL[1701] }
     /// The `log-out` icon.
     #[inline]
-    pub const fn log_out() -> crate::Icon { super::ALL[1416] }
+    pub const fn log_out() -> crate::Icon { super::ALL[1702] }
     /// The `logs` icon.
     #[inline]
-    pub const fn logs() -> crate::Icon { super::ALL[1417] }
+    pub const fn logs() -> crate::Icon { super::ALL[1703] }
     /// The `lollipop` icon.
     #[inline]
-    pub const fn lollipop() -> crate::Icon { super::ALL[1418] }
+    pub const fn lollipop() -> crate::Icon { super::ALL[1704] }
     /// The `luggage` icon.
     #[inline]
-    pub const fn luggage() -> crate::Icon { super::ALL[1419] }
+    pub const fn luggage() -> crate::Icon { super::ALL[1705] }
     /// The `lungs` icon.
     #[inline]
-    pub const fn lungs() -> crate::Icon { super::ALL[1420] }
+    pub const fn lungs() -> crate::Icon { super::ALL[1706] }
+    /// The `macro` icon.
+    #[inline]
+    pub const fn macro_icon() -> crate::Icon { super::ALL[1707] }
     /// The `magnet` icon.
     #[inline]
-    pub const fn magnet() -> crate::Icon { super::ALL[1421] }
+    pub const fn magnet() -> crate::Icon { super::ALL[1708] }
     /// The `mail` icon.
     #[inline]
-    pub const fn mail() -> crate::Icon { super::ALL[1422] }
+    pub const fn mail() -> crate::Icon { super::ALL[1709] }
+    /// The `mail-ai` icon.
+    #[inline]
+    pub const fn mail_ai() -> crate::Icon { super::ALL[1710] }
     /// The `mail-badge` icon.
     #[inline]
-    pub const fn mail_badge() -> crate::Icon { super::ALL[1423] }
+    pub const fn mail_badge() -> crate::Icon { super::ALL[1711] }
+    /// The `mail-bitcoin` icon.
+    #[inline]
+    pub const fn mail_bitcoin() -> crate::Icon { super::ALL[1712] }
+    /// The `mail-bolt` icon.
+    #[inline]
+    pub const fn mail_bolt() -> crate::Icon { super::ALL[1713] }
+    /// The `mail-cancel` icon.
+    #[inline]
+    pub const fn mail_cancel() -> crate::Icon { super::ALL[1714] }
     /// The `mail-check` icon.
     #[inline]
-    pub const fn mail_check() -> crate::Icon { super::ALL[1424] }
+    pub const fn mail_check() -> crate::Icon { super::ALL[1715] }
     /// The `mail-clock` icon.
     #[inline]
-    pub const fn mail_clock() -> crate::Icon { super::ALL[1425] }
+    pub const fn mail_clock() -> crate::Icon { super::ALL[1716] }
+    /// The `mail-code` icon.
+    #[inline]
+    pub const fn mail_code() -> crate::Icon { super::ALL[1717] }
+    /// The `mail-cog` icon.
+    #[inline]
+    pub const fn mail_cog() -> crate::Icon { super::ALL[1718] }
+    /// The `mail-dollar` icon.
+    #[inline]
+    pub const fn mail_dollar() -> crate::Icon { super::ALL[1719] }
     /// The `mail-dot` icon.
     #[inline]
-    pub const fn mail_dot() -> crate::Icon { super::ALL[1426] }
+    pub const fn mail_dot() -> crate::Icon { super::ALL[1720] }
+    /// The `mail-down` icon.
+    #[inline]
+    pub const fn mail_down() -> crate::Icon { super::ALL[1721] }
+    /// The `mail-exclamation` icon.
+    #[inline]
+    pub const fn mail_exclamation() -> crate::Icon { super::ALL[1722] }
     /// The `mail-exclamation-point` icon.
     #[inline]
-    pub const fn mail_exclamation_point() -> crate::Icon { super::ALL[1427] }
+    pub const fn mail_exclamation_point() -> crate::Icon { super::ALL[1723] }
+    /// The `mail-fast` icon.
+    #[inline]
+    pub const fn mail_fast() -> crate::Icon { super::ALL[1724] }
+    /// The `mail-flame` icon.
+    #[inline]
+    pub const fn mail_flame() -> crate::Icon { super::ALL[1725] }
+    /// The `mail-forward` icon.
+    #[inline]
+    pub const fn mail_forward() -> crate::Icon { super::ALL[1726] }
+    /// The `mail-heart` icon.
+    #[inline]
+    pub const fn mail_heart() -> crate::Icon { super::ALL[1727] }
+    /// The `mail-key` icon.
+    #[inline]
+    pub const fn mail_key() -> crate::Icon { super::ALL[1728] }
     /// The `mail-minus` icon.
     #[inline]
-    pub const fn mail_minus() -> crate::Icon { super::ALL[1428] }
+    pub const fn mail_minus() -> crate::Icon { super::ALL[1729] }
     /// The `mail-open` icon.
     #[inline]
-    pub const fn mail_open() -> crate::Icon { super::ALL[1429] }
+    pub const fn mail_open() -> crate::Icon { super::ALL[1730] }
+    /// The `mail-opened` icon.
+    #[inline]
+    pub const fn mail_opened() -> crate::Icon { super::ALL[1731] }
+    /// The `mail-pause` icon.
+    #[inline]
+    pub const fn mail_pause() -> crate::Icon { super::ALL[1732] }
     /// The `mail-pen` icon.
     #[inline]
-    pub const fn mail_pen() -> crate::Icon { super::ALL[1430] }
+    pub const fn mail_pen() -> crate::Icon { super::ALL[1733] }
+    /// The `mail-pin` icon.
+    #[inline]
+    pub const fn mail_pin() -> crate::Icon { super::ALL[1734] }
     /// The `mail-plus` icon.
     #[inline]
-    pub const fn mail_plus() -> crate::Icon { super::ALL[1431] }
+    pub const fn mail_plus() -> crate::Icon { super::ALL[1735] }
+    /// The `mail-question` icon.
+    #[inline]
+    pub const fn mail_question() -> crate::Icon { super::ALL[1736] }
     /// The `mail-question-mark` icon.
     #[inline]
-    pub const fn mail_question_mark() -> crate::Icon { super::ALL[1432] }
+    pub const fn mail_question_mark() -> crate::Icon { super::ALL[1737] }
     /// The `mail-search` icon.
     #[inline]
-    pub const fn mail_search() -> crate::Icon { super::ALL[1433] }
+    pub const fn mail_search() -> crate::Icon { super::ALL[1738] }
     /// The `mail-x` icon.
     #[inline]
-    pub const fn mail_x() -> crate::Icon { super::ALL[1434] }
+    pub const fn mail_x() -> crate::Icon { super::ALL[1739] }
     /// The `mailbox` icon.
     #[inline]
-    pub const fn mailbox() -> crate::Icon { super::ALL[1435] }
+    pub const fn mailbox() -> crate::Icon { super::ALL[1740] }
     /// The `mails` icon.
     #[inline]
-    pub const fn mails() -> crate::Icon { super::ALL[1436] }
+    pub const fn mails() -> crate::Icon { super::ALL[1741] }
     /// The `mango` icon.
     #[inline]
-    pub const fn mango() -> crate::Icon { super::ALL[1437] }
+    pub const fn mango() -> crate::Icon { super::ALL[1742] }
     /// The `map` icon.
     #[inline]
-    pub const fn map() -> crate::Icon { super::ALL[1438] }
+    pub const fn map() -> crate::Icon { super::ALL[1743] }
     /// The `map-minus` icon.
     #[inline]
-    pub const fn map_minus() -> crate::Icon { super::ALL[1439] }
+    pub const fn map_minus() -> crate::Icon { super::ALL[1744] }
     /// The `map-pin` icon.
     #[inline]
-    pub const fn map_pin() -> crate::Icon { super::ALL[1440] }
+    pub const fn map_pin() -> crate::Icon { super::ALL[1745] }
     /// The `map-pin-check` icon.
     #[inline]
-    pub const fn map_pin_check() -> crate::Icon { super::ALL[1441] }
+    pub const fn map_pin_check() -> crate::Icon { super::ALL[1746] }
     /// The `map-pin-check-inside` icon.
     #[inline]
-    pub const fn map_pin_check_inside() -> crate::Icon { super::ALL[1442] }
+    pub const fn map_pin_check_inside() -> crate::Icon { super::ALL[1747] }
     /// The `map-pin-house` icon.
     #[inline]
-    pub const fn map_pin_house() -> crate::Icon { super::ALL[1443] }
+    pub const fn map_pin_house() -> crate::Icon { super::ALL[1748] }
     /// The `map-pin-minus` icon.
     #[inline]
-    pub const fn map_pin_minus() -> crate::Icon { super::ALL[1444] }
+    pub const fn map_pin_minus() -> crate::Icon { super::ALL[1749] }
     /// The `map-pin-minus-inside` icon.
     #[inline]
-    pub const fn map_pin_minus_inside() -> crate::Icon { super::ALL[1445] }
+    pub const fn map_pin_minus_inside() -> crate::Icon { super::ALL[1750] }
     /// The `map-pin-off` icon.
     #[inline]
-    pub const fn map_pin_off() -> crate::Icon { super::ALL[1446] }
+    pub const fn map_pin_off() -> crate::Icon { super::ALL[1751] }
     /// The `map-pin-pen` icon.
     #[inline]
-    pub const fn map_pin_pen() -> crate::Icon { super::ALL[1447] }
+    pub const fn map_pin_pen() -> crate::Icon { super::ALL[1752] }
     /// The `map-pin-plus` icon.
     #[inline]
-    pub const fn map_pin_plus() -> crate::Icon { super::ALL[1448] }
+    pub const fn map_pin_plus() -> crate::Icon { super::ALL[1753] }
     /// The `map-pin-plus-inside` icon.
     #[inline]
-    pub const fn map_pin_plus_inside() -> crate::Icon { super::ALL[1449] }
+    pub const fn map_pin_plus_inside() -> crate::Icon { super::ALL[1754] }
     /// The `map-pin-search` icon.
     #[inline]
-    pub const fn map_pin_search() -> crate::Icon { super::ALL[1450] }
+    pub const fn map_pin_search() -> crate::Icon { super::ALL[1755] }
     /// The `map-pin-x` icon.
     #[inline]
-    pub const fn map_pin_x() -> crate::Icon { super::ALL[1451] }
+    pub const fn map_pin_x() -> crate::Icon { super::ALL[1756] }
     /// The `map-pin-x-inside` icon.
     #[inline]
-    pub const fn map_pin_x_inside() -> crate::Icon { super::ALL[1452] }
+    pub const fn map_pin_x_inside() -> crate::Icon { super::ALL[1757] }
     /// The `map-pinned` icon.
     #[inline]
-    pub const fn map_pinned() -> crate::Icon { super::ALL[1453] }
+    pub const fn map_pinned() -> crate::Icon { super::ALL[1758] }
     /// The `map-plus` icon.
     #[inline]
-    pub const fn map_plus() -> crate::Icon { super::ALL[1454] }
+    pub const fn map_plus() -> crate::Icon { super::ALL[1759] }
     /// The `margin` icon.
     #[inline]
-    pub const fn margin() -> crate::Icon { super::ALL[1455] }
+    pub const fn margin() -> crate::Icon { super::ALL[1760] }
     /// The `margin-bottom` icon.
     #[inline]
-    pub const fn margin_bottom() -> crate::Icon { super::ALL[1456] }
+    pub const fn margin_bottom() -> crate::Icon { super::ALL[1761] }
     /// The `margin-horizontal` icon.
     #[inline]
-    pub const fn margin_horizontal() -> crate::Icon { super::ALL[1457] }
+    pub const fn margin_horizontal() -> crate::Icon { super::ALL[1762] }
     /// The `margin-left` icon.
     #[inline]
-    pub const fn margin_left() -> crate::Icon { super::ALL[1458] }
+    pub const fn margin_left() -> crate::Icon { super::ALL[1763] }
     /// The `margin-right` icon.
     #[inline]
-    pub const fn margin_right() -> crate::Icon { super::ALL[1459] }
+    pub const fn margin_right() -> crate::Icon { super::ALL[1764] }
     /// The `margin-top` icon.
     #[inline]
-    pub const fn margin_top() -> crate::Icon { super::ALL[1460] }
+    pub const fn margin_top() -> crate::Icon { super::ALL[1765] }
     /// The `margin-vertical` icon.
     #[inline]
-    pub const fn margin_vertical() -> crate::Icon { super::ALL[1461] }
+    pub const fn margin_vertical() -> crate::Icon { super::ALL[1766] }
     /// The `mars` icon.
     #[inline]
-    pub const fn mars() -> crate::Icon { super::ALL[1462] }
+    pub const fn mars() -> crate::Icon { super::ALL[1767] }
     /// The `mars-stroke` icon.
     #[inline]
-    pub const fn mars_stroke() -> crate::Icon { super::ALL[1463] }
+    pub const fn mars_stroke() -> crate::Icon { super::ALL[1768] }
     /// The `martini` icon.
     #[inline]
-    pub const fn martini() -> crate::Icon { super::ALL[1464] }
+    pub const fn martini() -> crate::Icon { super::ALL[1769] }
     /// The `massage` icon.
     #[inline]
-    pub const fn massage() -> crate::Icon { super::ALL[1465] }
+    pub const fn massage() -> crate::Icon { super::ALL[1770] }
     /// The `math-avg` icon.
     #[inline]
-    pub const fn math_avg() -> crate::Icon { super::ALL[1466] }
+    pub const fn math_avg() -> crate::Icon { super::ALL[1771] }
     /// The `math-cos` icon.
     #[inline]
-    pub const fn math_cos() -> crate::Icon { super::ALL[1467] }
+    pub const fn math_cos() -> crate::Icon { super::ALL[1772] }
     /// The `math-ctg` icon.
     #[inline]
-    pub const fn math_ctg() -> crate::Icon { super::ALL[1468] }
+    pub const fn math_ctg() -> crate::Icon { super::ALL[1773] }
     /// The `math-integral` icon.
     #[inline]
-    pub const fn math_integral() -> crate::Icon { super::ALL[1469] }
+    pub const fn math_integral() -> crate::Icon { super::ALL[1774] }
     /// The `math-max` icon.
     #[inline]
-    pub const fn math_max() -> crate::Icon { super::ALL[1470] }
+    pub const fn math_max() -> crate::Icon { super::ALL[1775] }
     /// The `math-max-min` icon.
     #[inline]
-    pub const fn math_max_min() -> crate::Icon { super::ALL[1471] }
+    pub const fn math_max_min() -> crate::Icon { super::ALL[1776] }
     /// The `math-min` icon.
     #[inline]
-    pub const fn math_min() -> crate::Icon { super::ALL[1472] }
+    pub const fn math_min() -> crate::Icon { super::ALL[1777] }
     /// The `math-pi` icon.
     #[inline]
-    pub const fn math_pi() -> crate::Icon { super::ALL[1473] }
+    pub const fn math_pi() -> crate::Icon { super::ALL[1778] }
     /// The `math-sec` icon.
     #[inline]
-    pub const fn math_sec() -> crate::Icon { super::ALL[1474] }
+    pub const fn math_sec() -> crate::Icon { super::ALL[1779] }
     /// The `math-sin` icon.
     #[inline]
-    pub const fn math_sin() -> crate::Icon { super::ALL[1475] }
+    pub const fn math_sin() -> crate::Icon { super::ALL[1780] }
     /// The `math-symbols` icon.
     #[inline]
-    pub const fn math_symbols() -> crate::Icon { super::ALL[1476] }
+    pub const fn math_symbols() -> crate::Icon { super::ALL[1781] }
     /// The `math-tg` icon.
     #[inline]
-    pub const fn math_tg() -> crate::Icon { super::ALL[1477] }
+    pub const fn math_tg() -> crate::Icon { super::ALL[1782] }
     /// The `matrix` icon.
     #[inline]
-    pub const fn matrix() -> crate::Icon { super::ALL[1478] }
+    pub const fn matrix() -> crate::Icon { super::ALL[1783] }
     /// The `maximize` icon.
     #[inline]
-    pub const fn maximize() -> crate::Icon { super::ALL[1479] }
+    pub const fn maximize() -> crate::Icon { super::ALL[1784] }
     /// The `maximize-2` icon.
     #[inline]
-    pub const fn maximize_2() -> crate::Icon { super::ALL[1480] }
+    pub const fn maximize_2() -> crate::Icon { super::ALL[1785] }
     /// The `mcp` icon.
     #[inline]
-    pub const fn mcp() -> crate::Icon { super::ALL[1481] }
+    pub const fn mcp() -> crate::Icon { super::ALL[1786] }
     /// The `meat` icon.
     #[inline]
-    pub const fn meat() -> crate::Icon { super::ALL[1482] }
+    pub const fn meat() -> crate::Icon { super::ALL[1787] }
     /// The `medal` icon.
     #[inline]
-    pub const fn medal() -> crate::Icon { super::ALL[1483] }
+    pub const fn medal() -> crate::Icon { super::ALL[1788] }
     /// The `medicine-syrup` icon.
     #[inline]
-    pub const fn medicine_syrup() -> crate::Icon { super::ALL[1484] }
+    pub const fn medicine_syrup() -> crate::Icon { super::ALL[1789] }
     /// The `meeple` icon.
     #[inline]
-    pub const fn meeple() -> crate::Icon { super::ALL[1485] }
+    pub const fn meeple() -> crate::Icon { super::ALL[1790] }
     /// The `megaphone` icon.
     #[inline]
-    pub const fn megaphone() -> crate::Icon { super::ALL[1486] }
+    pub const fn megaphone() -> crate::Icon { super::ALL[1791] }
     /// The `megaphone-off` icon.
     #[inline]
-    pub const fn megaphone_off() -> crate::Icon { super::ALL[1487] }
+    pub const fn megaphone_off() -> crate::Icon { super::ALL[1792] }
     /// The `melon` icon.
     #[inline]
-    pub const fn melon() -> crate::Icon { super::ALL[1488] }
+    pub const fn melon() -> crate::Icon { super::ALL[1793] }
     /// The `memory-stick` icon.
     #[inline]
-    pub const fn memory_stick() -> crate::Icon { super::ALL[1489] }
+    pub const fn memory_stick() -> crate::Icon { super::ALL[1794] }
     /// The `menu` icon.
     #[inline]
-    pub const fn menu() -> crate::Icon { super::ALL[1490] }
+    pub const fn menu() -> crate::Icon { super::ALL[1795] }
     /// The `merge` icon.
     #[inline]
-    pub const fn merge() -> crate::Icon { super::ALL[1491] }
+    pub const fn merge() -> crate::Icon { super::ALL[1796] }
     /// The `message-circle` icon.
     #[inline]
-    pub const fn message_circle() -> crate::Icon { super::ALL[1492] }
+    pub const fn message_circle() -> crate::Icon { super::ALL[1797] }
     /// The `message-circle-check` icon.
     #[inline]
-    pub const fn message_circle_check() -> crate::Icon { super::ALL[1493] }
+    pub const fn message_circle_check() -> crate::Icon { super::ALL[1798] }
     /// The `message-circle-code` icon.
     #[inline]
-    pub const fn message_circle_code() -> crate::Icon { super::ALL[1494] }
+    pub const fn message_circle_code() -> crate::Icon { super::ALL[1799] }
     /// The `message-circle-dashed` icon.
     #[inline]
-    pub const fn message_circle_dashed() -> crate::Icon { super::ALL[1495] }
+    pub const fn message_circle_dashed() -> crate::Icon { super::ALL[1800] }
     /// The `message-circle-dashed-check` icon.
     #[inline]
-    pub const fn message_circle_dashed_check() -> crate::Icon { super::ALL[1496] }
+    pub const fn message_circle_dashed_check() -> crate::Icon { super::ALL[1801] }
     /// The `message-circle-exclamation-point` icon.
     #[inline]
-    pub const fn message_circle_exclamation_point() -> crate::Icon { super::ALL[1497] }
+    pub const fn message_circle_exclamation_point() -> crate::Icon { super::ALL[1802] }
     /// The `message-circle-heart` icon.
     #[inline]
-    pub const fn message_circle_heart() -> crate::Icon { super::ALL[1498] }
+    pub const fn message_circle_heart() -> crate::Icon { super::ALL[1803] }
     /// The `message-circle-more` icon.
     #[inline]
-    pub const fn message_circle_more() -> crate::Icon { super::ALL[1499] }
+    pub const fn message_circle_more() -> crate::Icon { super::ALL[1804] }
     /// The `message-circle-off` icon.
     #[inline]
-    pub const fn message_circle_off() -> crate::Icon { super::ALL[1500] }
+    pub const fn message_circle_off() -> crate::Icon { super::ALL[1805] }
     /// The `message-circle-plus` icon.
     #[inline]
-    pub const fn message_circle_plus() -> crate::Icon { super::ALL[1501] }
+    pub const fn message_circle_plus() -> crate::Icon { super::ALL[1806] }
     /// The `message-circle-question-mark` icon.
     #[inline]
-    pub const fn message_circle_question_mark() -> crate::Icon { super::ALL[1502] }
+    pub const fn message_circle_question_mark() -> crate::Icon { super::ALL[1807] }
     /// The `message-circle-reply` icon.
     #[inline]
-    pub const fn message_circle_reply() -> crate::Icon { super::ALL[1503] }
+    pub const fn message_circle_reply() -> crate::Icon { super::ALL[1808] }
     /// The `message-circle-text` icon.
     #[inline]
-    pub const fn message_circle_text() -> crate::Icon { super::ALL[1504] }
+    pub const fn message_circle_text() -> crate::Icon { super::ALL[1809] }
     /// The `message-circle-x` icon.
     #[inline]
-    pub const fn message_circle_x() -> crate::Icon { super::ALL[1505] }
+    pub const fn message_circle_x() -> crate::Icon { super::ALL[1810] }
     /// The `message-square` icon.
     #[inline]
-    pub const fn message_square() -> crate::Icon { super::ALL[1506] }
+    pub const fn message_square() -> crate::Icon { super::ALL[1811] }
     /// The `message-square-check` icon.
     #[inline]
-    pub const fn message_square_check() -> crate::Icon { super::ALL[1507] }
+    pub const fn message_square_check() -> crate::Icon { super::ALL[1812] }
     /// The `message-square-code` icon.
     #[inline]
-    pub const fn message_square_code() -> crate::Icon { super::ALL[1508] }
+    pub const fn message_square_code() -> crate::Icon { super::ALL[1813] }
     /// The `message-square-dashed` icon.
     #[inline]
-    pub const fn message_square_dashed() -> crate::Icon { super::ALL[1509] }
+    pub const fn message_square_dashed() -> crate::Icon { super::ALL[1814] }
     /// The `message-square-diff` icon.
     #[inline]
-    pub const fn message_square_diff() -> crate::Icon { super::ALL[1510] }
+    pub const fn message_square_diff() -> crate::Icon { super::ALL[1815] }
     /// The `message-square-dot` icon.
     #[inline]
-    pub const fn message_square_dot() -> crate::Icon { super::ALL[1511] }
+    pub const fn message_square_dot() -> crate::Icon { super::ALL[1816] }
     /// The `message-square-exclamation-point` icon.
     #[inline]
-    pub const fn message_square_exclamation_point() -> crate::Icon { super::ALL[1512] }
+    pub const fn message_square_exclamation_point() -> crate::Icon { super::ALL[1817] }
     /// The `message-square-heart` icon.
     #[inline]
-    pub const fn message_square_heart() -> crate::Icon { super::ALL[1513] }
+    pub const fn message_square_heart() -> crate::Icon { super::ALL[1818] }
     /// The `message-square-lock` icon.
     #[inline]
-    pub const fn message_square_lock() -> crate::Icon { super::ALL[1514] }
+    pub const fn message_square_lock() -> crate::Icon { super::ALL[1819] }
     /// The `message-square-more` icon.
     #[inline]
-    pub const fn message_square_more() -> crate::Icon { super::ALL[1515] }
+    pub const fn message_square_more() -> crate::Icon { super::ALL[1820] }
     /// The `message-square-off` icon.
     #[inline]
-    pub const fn message_square_off() -> crate::Icon { super::ALL[1516] }
+    pub const fn message_square_off() -> crate::Icon { super::ALL[1821] }
     /// The `message-square-plus` icon.
     #[inline]
-    pub const fn message_square_plus() -> crate::Icon { super::ALL[1517] }
+    pub const fn message_square_plus() -> crate::Icon { super::ALL[1822] }
     /// The `message-square-quote` icon.
     #[inline]
-    pub const fn message_square_quote() -> crate::Icon { super::ALL[1518] }
+    pub const fn message_square_quote() -> crate::Icon { super::ALL[1823] }
     /// The `message-square-reply` icon.
     #[inline]
-    pub const fn message_square_reply() -> crate::Icon { super::ALL[1519] }
+    pub const fn message_square_reply() -> crate::Icon { super::ALL[1824] }
     /// The `message-square-share` icon.
     #[inline]
-    pub const fn message_square_share() -> crate::Icon { super::ALL[1520] }
+    pub const fn message_square_share() -> crate::Icon { super::ALL[1825] }
     /// The `message-square-text` icon.
     #[inline]
-    pub const fn message_square_text() -> crate::Icon { super::ALL[1521] }
+    pub const fn message_square_text() -> crate::Icon { super::ALL[1826] }
     /// The `message-square-x` icon.
     #[inline]
-    pub const fn message_square_x() -> crate::Icon { super::ALL[1522] }
+    pub const fn message_square_x() -> crate::Icon { super::ALL[1827] }
     /// The `messages-circle` icon.
     #[inline]
-    pub const fn messages_circle() -> crate::Icon { super::ALL[1523] }
+    pub const fn messages_circle() -> crate::Icon { super::ALL[1828] }
     /// The `messages-square` icon.
     #[inline]
-    pub const fn messages_square() -> crate::Icon { super::ALL[1524] }
+    pub const fn messages_square() -> crate::Icon { super::ALL[1829] }
     /// The `meteor` icon.
     #[inline]
-    pub const fn meteor() -> crate::Icon { super::ALL[1525] }
+    pub const fn meteor() -> crate::Icon { super::ALL[1830] }
     /// The `metronome` icon.
     #[inline]
-    pub const fn metronome() -> crate::Icon { super::ALL[1526] }
+    pub const fn metronome() -> crate::Icon { super::ALL[1831] }
     /// The `mic` icon.
     #[inline]
-    pub const fn mic() -> crate::Icon { super::ALL[1527] }
+    pub const fn mic() -> crate::Icon { super::ALL[1832] }
     /// The `mic-audio-lines` icon.
     #[inline]
-    pub const fn mic_audio_lines() -> crate::Icon { super::ALL[1528] }
+    pub const fn mic_audio_lines() -> crate::Icon { super::ALL[1833] }
     /// The `mic-off` icon.
     #[inline]
-    pub const fn mic_off() -> crate::Icon { super::ALL[1529] }
+    pub const fn mic_off() -> crate::Icon { super::ALL[1834] }
     /// The `mic-signal` icon.
     #[inline]
-    pub const fn mic_signal() -> crate::Icon { super::ALL[1530] }
+    pub const fn mic_signal() -> crate::Icon { super::ALL[1835] }
     /// The `mic-vocal` icon.
     #[inline]
-    pub const fn mic_vocal() -> crate::Icon { super::ALL[1531] }
+    pub const fn mic_vocal() -> crate::Icon { super::ALL[1836] }
     /// The `microchip` icon.
     #[inline]
-    pub const fn microchip() -> crate::Icon { super::ALL[1532] }
+    pub const fn microchip() -> crate::Icon { super::ALL[1837] }
     /// The `microfrontends` icon.
     #[inline]
-    pub const fn microfrontends() -> crate::Icon { super::ALL[1533] }
+    pub const fn microfrontends() -> crate::Icon { super::ALL[1838] }
     /// The `microscope` icon.
     #[inline]
-    pub const fn microscope() -> crate::Icon { super::ALL[1534] }
+    pub const fn microscope() -> crate::Icon { super::ALL[1839] }
     /// The `microwave` icon.
     #[inline]
-    pub const fn microwave() -> crate::Icon { super::ALL[1535] }
+    pub const fn microwave() -> crate::Icon { super::ALL[1840] }
     /// The `middleware` icon.
     #[inline]
-    pub const fn middleware() -> crate::Icon { super::ALL[1536] }
+    pub const fn middleware() -> crate::Icon { super::ALL[1841] }
     /// The `midi-port` icon.
     #[inline]
-    pub const fn midi_port() -> crate::Icon { super::ALL[1537] }
+    pub const fn midi_port() -> crate::Icon { super::ALL[1842] }
     /// The `milestone` icon.
     #[inline]
-    pub const fn milestone() -> crate::Icon { super::ALL[1538] }
+    pub const fn milestone() -> crate::Icon { super::ALL[1843] }
     /// The `milk` icon.
     #[inline]
-    pub const fn milk() -> crate::Icon { super::ALL[1539] }
+    pub const fn milk() -> crate::Icon { super::ALL[1844] }
     /// The `milk-off` icon.
     #[inline]
-    pub const fn milk_off() -> crate::Icon { super::ALL[1540] }
+    pub const fn milk_off() -> crate::Icon { super::ALL[1845] }
     /// The `milkshake` icon.
     #[inline]
-    pub const fn milkshake() -> crate::Icon { super::ALL[1541] }
+    pub const fn milkshake() -> crate::Icon { super::ALL[1846] }
     /// The `minimize` icon.
     #[inline]
-    pub const fn minimize() -> crate::Icon { super::ALL[1542] }
+    pub const fn minimize() -> crate::Icon { super::ALL[1847] }
     /// The `minimize-2` icon.
     #[inline]
-    pub const fn minimize_2() -> crate::Icon { super::ALL[1543] }
+    pub const fn minimize_2() -> crate::Icon { super::ALL[1848] }
     /// The `minus` icon.
     #[inline]
-    pub const fn minus() -> crate::Icon { super::ALL[1544] }
+    pub const fn minus() -> crate::Icon { super::ALL[1849] }
     /// The `mirror-rectangular` icon.
     #[inline]
-    pub const fn mirror_rectangular() -> crate::Icon { super::ALL[1545] }
+    pub const fn mirror_rectangular() -> crate::Icon { super::ALL[1850] }
     /// The `mirror-round` icon.
     #[inline]
-    pub const fn mirror_round() -> crate::Icon { super::ALL[1546] }
+    pub const fn mirror_round() -> crate::Icon { super::ALL[1851] }
     /// The `mist` icon.
     #[inline]
-    pub const fn mist() -> crate::Icon { super::ALL[1547] }
+    pub const fn mist() -> crate::Icon { super::ALL[1852] }
     /// The `model-ai` icon.
     #[inline]
-    pub const fn model_ai() -> crate::Icon { super::ALL[1548] }
+    pub const fn model_ai() -> crate::Icon { super::ALL[1853] }
     /// The `monitor` icon.
     #[inline]
-    pub const fn monitor() -> crate::Icon { super::ALL[1549] }
+    pub const fn monitor() -> crate::Icon { super::ALL[1854] }
     /// The `monitor-activity` icon.
     #[inline]
-    pub const fn monitor_activity() -> crate::Icon { super::ALL[1550] }
+    pub const fn monitor_activity() -> crate::Icon { super::ALL[1855] }
     /// The `monitor-check` icon.
     #[inline]
-    pub const fn monitor_check() -> crate::Icon { super::ALL[1551] }
+    pub const fn monitor_check() -> crate::Icon { super::ALL[1856] }
     /// The `monitor-cloud` icon.
     #[inline]
-    pub const fn monitor_cloud() -> crate::Icon { super::ALL[1552] }
+    pub const fn monitor_cloud() -> crate::Icon { super::ALL[1857] }
     /// The `monitor-cog` icon.
     #[inline]
-    pub const fn monitor_cog() -> crate::Icon { super::ALL[1553] }
+    pub const fn monitor_cog() -> crate::Icon { super::ALL[1858] }
     /// The `monitor-dot` icon.
     #[inline]
-    pub const fn monitor_dot() -> crate::Icon { super::ALL[1554] }
+    pub const fn monitor_dot() -> crate::Icon { super::ALL[1859] }
     /// The `monitor-down` icon.
     #[inline]
-    pub const fn monitor_down() -> crate::Icon { super::ALL[1555] }
+    pub const fn monitor_down() -> crate::Icon { super::ALL[1860] }
     /// The `monitor-off` icon.
     #[inline]
-    pub const fn monitor_off() -> crate::Icon { super::ALL[1556] }
+    pub const fn monitor_off() -> crate::Icon { super::ALL[1861] }
     /// The `monitor-pause` icon.
     #[inline]
-    pub const fn monitor_pause() -> crate::Icon { super::ALL[1557] }
+    pub const fn monitor_pause() -> crate::Icon { super::ALL[1862] }
     /// The `monitor-pc` icon.
     #[inline]
-    pub const fn monitor_pc() -> crate::Icon { super::ALL[1558] }
+    pub const fn monitor_pc() -> crate::Icon { super::ALL[1863] }
     /// The `monitor-play` icon.
     #[inline]
-    pub const fn monitor_play() -> crate::Icon { super::ALL[1559] }
+    pub const fn monitor_play() -> crate::Icon { super::ALL[1864] }
     /// The `monitor-smartphone` icon.
     #[inline]
-    pub const fn monitor_smartphone() -> crate::Icon { super::ALL[1560] }
+    pub const fn monitor_smartphone() -> crate::Icon { super::ALL[1865] }
     /// The `monitor-speaker` icon.
     #[inline]
-    pub const fn monitor_speaker() -> crate::Icon { super::ALL[1561] }
+    pub const fn monitor_speaker() -> crate::Icon { super::ALL[1866] }
     /// The `monitor-stop` icon.
     #[inline]
-    pub const fn monitor_stop() -> crate::Icon { super::ALL[1562] }
+    pub const fn monitor_stop() -> crate::Icon { super::ALL[1867] }
     /// The `monitor-up` icon.
     #[inline]
-    pub const fn monitor_up() -> crate::Icon { super::ALL[1563] }
+    pub const fn monitor_up() -> crate::Icon { super::ALL[1868] }
     /// The `monitor-x` icon.
     #[inline]
-    pub const fn monitor_x() -> crate::Icon { super::ALL[1564] }
+    pub const fn monitor_x() -> crate::Icon { super::ALL[1869] }
+    /// The `mood-angry` icon.
+    #[inline]
+    pub const fn mood_angry() -> crate::Icon { super::ALL[1870] }
+    /// The `mood-annoyed` icon.
+    #[inline]
+    pub const fn mood_annoyed() -> crate::Icon { super::ALL[1871] }
+    /// The `mood-bitcoin` icon.
+    #[inline]
+    pub const fn mood_bitcoin() -> crate::Icon { super::ALL[1872] }
+    /// The `mood-boy` icon.
+    #[inline]
+    pub const fn mood_boy() -> crate::Icon { super::ALL[1873] }
+    /// The `mood-check` icon.
+    #[inline]
+    pub const fn mood_check() -> crate::Icon { super::ALL[1874] }
+    /// The `mood-cog` icon.
+    #[inline]
+    pub const fn mood_cog() -> crate::Icon { super::ALL[1875] }
+    /// The `mood-confused` icon.
+    #[inline]
+    pub const fn mood_confused() -> crate::Icon { super::ALL[1876] }
+    /// The `mood-crazy-happy` icon.
+    #[inline]
+    pub const fn mood_crazy_happy() -> crate::Icon { super::ALL[1877] }
+    /// The `mood-cry` icon.
+    #[inline]
+    pub const fn mood_cry() -> crate::Icon { super::ALL[1878] }
+    /// The `mood-dollar` icon.
+    #[inline]
+    pub const fn mood_dollar() -> crate::Icon { super::ALL[1879] }
+    /// The `mood-edit` icon.
+    #[inline]
+    pub const fn mood_edit() -> crate::Icon { super::ALL[1880] }
+    /// The `mood-empty` icon.
+    #[inline]
+    pub const fn mood_empty() -> crate::Icon { super::ALL[1881] }
+    /// The `mood-happy` icon.
+    #[inline]
+    pub const fn mood_happy() -> crate::Icon { super::ALL[1882] }
+    /// The `mood-heart` icon.
+    #[inline]
+    pub const fn mood_heart() -> crate::Icon { super::ALL[1883] }
+    /// The `mood-kid` icon.
+    #[inline]
+    pub const fn mood_kid() -> crate::Icon { super::ALL[1884] }
+    /// The `mood-look-down` icon.
+    #[inline]
+    pub const fn mood_look_down() -> crate::Icon { super::ALL[1885] }
+    /// The `mood-look-left` icon.
+    #[inline]
+    pub const fn mood_look_left() -> crate::Icon { super::ALL[1886] }
+    /// The `mood-look-right` icon.
+    #[inline]
+    pub const fn mood_look_right() -> crate::Icon { super::ALL[1887] }
+    /// The `mood-look-up` icon.
+    #[inline]
+    pub const fn mood_look_up() -> crate::Icon { super::ALL[1888] }
+    /// The `mood-minus` icon.
+    #[inline]
+    pub const fn mood_minus() -> crate::Icon { super::ALL[1889] }
+    /// The `mood-nerd` icon.
+    #[inline]
+    pub const fn mood_nerd() -> crate::Icon { super::ALL[1890] }
+    /// The `mood-nervous` icon.
+    #[inline]
+    pub const fn mood_nervous() -> crate::Icon { super::ALL[1891] }
+    /// The `mood-neutral` icon.
+    #[inline]
+    pub const fn mood_neutral() -> crate::Icon { super::ALL[1892] }
+    /// The `mood-pin` icon.
+    #[inline]
+    pub const fn mood_pin() -> crate::Icon { super::ALL[1893] }
+    /// The `mood-plus` icon.
+    #[inline]
+    pub const fn mood_plus() -> crate::Icon { super::ALL[1894] }
     /// The `moon` icon.
     #[inline]
-    pub const fn moon() -> crate::Icon { super::ALL[1565] }
+    pub const fn moon() -> crate::Icon { super::ALL[1895] }
     /// The `moon-star` icon.
     #[inline]
-    pub const fn moon_star() -> crate::Icon { super::ALL[1566] }
+    pub const fn moon_star() -> crate::Icon { super::ALL[1896] }
     /// The `moon-stars` icon.
     #[inline]
-    pub const fn moon_stars() -> crate::Icon { super::ALL[1567] }
+    pub const fn moon_stars() -> crate::Icon { super::ALL[1897] }
     /// The `mop` icon.
     #[inline]
-    pub const fn mop() -> crate::Icon { super::ALL[1568] }
+    pub const fn mop() -> crate::Icon { super::ALL[1898] }
     /// The `mop-sparkles` icon.
     #[inline]
-    pub const fn mop_sparkles() -> crate::Icon { super::ALL[1569] }
+    pub const fn mop_sparkles() -> crate::Icon { super::ALL[1899] }
     /// The `moped` icon.
     #[inline]
-    pub const fn moped() -> crate::Icon { super::ALL[1570] }
+    pub const fn moped() -> crate::Icon { super::ALL[1900] }
     /// The `mosque` icon.
     #[inline]
-    pub const fn mosque() -> crate::Icon { super::ALL[1571] }
+    pub const fn mosque() -> crate::Icon { super::ALL[1901] }
     /// The `motorbike` icon.
     #[inline]
-    pub const fn motorbike() -> crate::Icon { super::ALL[1572] }
+    pub const fn motorbike() -> crate::Icon { super::ALL[1902] }
     /// The `mound-shovel` icon.
     #[inline]
-    pub const fn mound_shovel() -> crate::Icon { super::ALL[1573] }
+    pub const fn mound_shovel() -> crate::Icon { super::ALL[1903] }
     /// The `mountain` icon.
     #[inline]
-    pub const fn mountain() -> crate::Icon { super::ALL[1574] }
+    pub const fn mountain() -> crate::Icon { super::ALL[1904] }
     /// The `mountain-snow` icon.
     #[inline]
-    pub const fn mountain_snow() -> crate::Icon { super::ALL[1575] }
+    pub const fn mountain_snow() -> crate::Icon { super::ALL[1905] }
     /// The `mouse` icon.
     #[inline]
-    pub const fn mouse() -> crate::Icon { super::ALL[1576] }
+    pub const fn mouse() -> crate::Icon { super::ALL[1906] }
     /// The `mouse-left` icon.
     #[inline]
-    pub const fn mouse_left() -> crate::Icon { super::ALL[1577] }
+    pub const fn mouse_left() -> crate::Icon { super::ALL[1907] }
     /// The `mouse-off` icon.
     #[inline]
-    pub const fn mouse_off() -> crate::Icon { super::ALL[1578] }
+    pub const fn mouse_off() -> crate::Icon { super::ALL[1908] }
     /// The `mouse-pointer` icon.
     #[inline]
-    pub const fn mouse_pointer() -> crate::Icon { super::ALL[1579] }
+    pub const fn mouse_pointer() -> crate::Icon { super::ALL[1909] }
     /// The `mouse-pointer-2` icon.
     #[inline]
-    pub const fn mouse_pointer_2() -> crate::Icon { super::ALL[1580] }
+    pub const fn mouse_pointer_2() -> crate::Icon { super::ALL[1910] }
     /// The `mouse-pointer-2-off` icon.
     #[inline]
-    pub const fn mouse_pointer_2_off() -> crate::Icon { super::ALL[1581] }
+    pub const fn mouse_pointer_2_off() -> crate::Icon { super::ALL[1911] }
     /// The `mouse-pointer-ban` icon.
     #[inline]
-    pub const fn mouse_pointer_ban() -> crate::Icon { super::ALL[1582] }
+    pub const fn mouse_pointer_ban() -> crate::Icon { super::ALL[1912] }
     /// The `mouse-pointer-click` icon.
     #[inline]
-    pub const fn mouse_pointer_click() -> crate::Icon { super::ALL[1583] }
+    pub const fn mouse_pointer_click() -> crate::Icon { super::ALL[1913] }
     /// The `mouse-right` icon.
     #[inline]
-    pub const fn mouse_right() -> crate::Icon { super::ALL[1584] }
+    pub const fn mouse_right() -> crate::Icon { super::ALL[1914] }
     /// The `mouth` icon.
     #[inline]
-    pub const fn mouth() -> crate::Icon { super::ALL[1585] }
+    pub const fn mouth() -> crate::Icon { super::ALL[1915] }
     /// The `mouth-off` icon.
     #[inline]
-    pub const fn mouth_off() -> crate::Icon { super::ALL[1586] }
+    pub const fn mouth_off() -> crate::Icon { super::ALL[1916] }
     /// The `move` icon.
     #[inline]
-    pub const fn move_icon() -> crate::Icon { super::ALL[1587] }
+    pub const fn move_icon() -> crate::Icon { super::ALL[1917] }
     /// The `move-3d` icon.
     #[inline]
-    pub const fn move_3d() -> crate::Icon { super::ALL[1588] }
+    pub const fn move_3d() -> crate::Icon { super::ALL[1918] }
     /// The `move-diagonal` icon.
     #[inline]
-    pub const fn move_diagonal() -> crate::Icon { super::ALL[1589] }
+    pub const fn move_diagonal() -> crate::Icon { super::ALL[1919] }
     /// The `move-diagonal-2` icon.
     #[inline]
-    pub const fn move_diagonal_2() -> crate::Icon { super::ALL[1590] }
+    pub const fn move_diagonal_2() -> crate::Icon { super::ALL[1920] }
     /// The `move-down` icon.
     #[inline]
-    pub const fn move_down() -> crate::Icon { super::ALL[1591] }
+    pub const fn move_down() -> crate::Icon { super::ALL[1921] }
     /// The `move-down-left` icon.
     #[inline]
-    pub const fn move_down_left() -> crate::Icon { super::ALL[1592] }
+    pub const fn move_down_left() -> crate::Icon { super::ALL[1922] }
     /// The `move-down-right` icon.
     #[inline]
-    pub const fn move_down_right() -> crate::Icon { super::ALL[1593] }
+    pub const fn move_down_right() -> crate::Icon { super::ALL[1923] }
     /// The `move-horizontal` icon.
     #[inline]
-    pub const fn move_horizontal() -> crate::Icon { super::ALL[1594] }
+    pub const fn move_horizontal() -> crate::Icon { super::ALL[1924] }
     /// The `move-left` icon.
     #[inline]
-    pub const fn move_left() -> crate::Icon { super::ALL[1595] }
+    pub const fn move_left() -> crate::Icon { super::ALL[1925] }
     /// The `move-right` icon.
     #[inline]
-    pub const fn move_right() -> crate::Icon { super::ALL[1596] }
+    pub const fn move_right() -> crate::Icon { super::ALL[1926] }
     /// The `move-up` icon.
     #[inline]
-    pub const fn move_up() -> crate::Icon { super::ALL[1597] }
+    pub const fn move_up() -> crate::Icon { super::ALL[1927] }
     /// The `move-up-left` icon.
     #[inline]
-    pub const fn move_up_left() -> crate::Icon { super::ALL[1598] }
+    pub const fn move_up_left() -> crate::Icon { super::ALL[1928] }
     /// The `move-up-right` icon.
     #[inline]
-    pub const fn move_up_right() -> crate::Icon { super::ALL[1599] }
+    pub const fn move_up_right() -> crate::Icon { super::ALL[1929] }
     /// The `move-vertical` icon.
     #[inline]
-    pub const fn move_vertical() -> crate::Icon { super::ALL[1600] }
+    pub const fn move_vertical() -> crate::Icon { super::ALL[1930] }
     /// The `mug` icon.
     #[inline]
-    pub const fn mug() -> crate::Icon { super::ALL[1601] }
+    pub const fn mug() -> crate::Icon { super::ALL[1931] }
     /// The `mushroom` icon.
     #[inline]
-    pub const fn mushroom() -> crate::Icon { super::ALL[1602] }
+    pub const fn mushroom() -> crate::Icon { super::ALL[1932] }
     /// The `navigation` icon.
     #[inline]
-    pub const fn navigation() -> crate::Icon { super::ALL[1603] }
+    pub const fn navigation() -> crate::Icon { super::ALL[1933] }
     /// The `navigation-2` icon.
     #[inline]
-    pub const fn navigation_2() -> crate::Icon { super::ALL[1604] }
+    pub const fn navigation_2() -> crate::Icon { super::ALL[1934] }
     /// The `navigation-2-off` icon.
     #[inline]
-    pub const fn navigation_2_off() -> crate::Icon { super::ALL[1605] }
+    pub const fn navigation_2_off() -> crate::Icon { super::ALL[1935] }
     /// The `navigation-off` icon.
     #[inline]
-    pub const fn navigation_off() -> crate::Icon { super::ALL[1606] }
+    pub const fn navigation_off() -> crate::Icon { super::ALL[1936] }
     /// The `nepali-rupee` icon.
     #[inline]
-    pub const fn nepali_rupee() -> crate::Icon { super::ALL[1607] }
+    pub const fn nepali_rupee() -> crate::Icon { super::ALL[1937] }
     /// The `network` icon.
     #[inline]
-    pub const fn network() -> crate::Icon { super::ALL[1608] }
+    pub const fn network() -> crate::Icon { super::ALL[1938] }
     /// The `newspaper` icon.
     #[inline]
-    pub const fn newspaper() -> crate::Icon { super::ALL[1609] }
+    pub const fn newspaper() -> crate::Icon { super::ALL[1939] }
     /// The `nfc` icon.
     #[inline]
-    pub const fn nfc() -> crate::Icon { super::ALL[1610] }
+    pub const fn nfc() -> crate::Icon { super::ALL[1940] }
     /// The `nigerian-naira` icon.
     #[inline]
-    pub const fn nigerian_naira() -> crate::Icon { super::ALL[1611] }
+    pub const fn nigerian_naira() -> crate::Icon { super::ALL[1941] }
     /// The `non-binary` icon.
     #[inline]
-    pub const fn non_binary() -> crate::Icon { super::ALL[1612] }
+    pub const fn non_binary() -> crate::Icon { super::ALL[1942] }
     /// The `notebook` icon.
     #[inline]
-    pub const fn notebook() -> crate::Icon { super::ALL[1613] }
+    pub const fn notebook() -> crate::Icon { super::ALL[1943] }
     /// The `notebook-dot` icon.
     #[inline]
-    pub const fn notebook_dot() -> crate::Icon { super::ALL[1614] }
+    pub const fn notebook_dot() -> crate::Icon { super::ALL[1944] }
     /// The `notebook-pen` icon.
     #[inline]
-    pub const fn notebook_pen() -> crate::Icon { super::ALL[1615] }
+    pub const fn notebook_pen() -> crate::Icon { super::ALL[1945] }
     /// The `notebook-tabs` icon.
     #[inline]
-    pub const fn notebook_tabs() -> crate::Icon { super::ALL[1616] }
+    pub const fn notebook_tabs() -> crate::Icon { super::ALL[1946] }
     /// The `notebook-text` icon.
     #[inline]
-    pub const fn notebook_text() -> crate::Icon { super::ALL[1617] }
+    pub const fn notebook_text() -> crate::Icon { super::ALL[1947] }
     /// The `notepad-text` icon.
     #[inline]
-    pub const fn notepad_text() -> crate::Icon { super::ALL[1618] }
+    pub const fn notepad_text() -> crate::Icon { super::ALL[1948] }
     /// The `notepad-text-dashed` icon.
     #[inline]
-    pub const fn notepad_text_dashed() -> crate::Icon { super::ALL[1619] }
+    pub const fn notepad_text_dashed() -> crate::Icon { super::ALL[1949] }
     /// The `numbers` icon.
     #[inline]
-    pub const fn numbers() -> crate::Icon { super::ALL[1620] }
+    pub const fn numbers() -> crate::Icon { super::ALL[1950] }
     /// The `nurse` icon.
     #[inline]
-    pub const fn nurse() -> crate::Icon { super::ALL[1621] }
+    pub const fn nurse() -> crate::Icon { super::ALL[1951] }
     /// The `nut` icon.
     #[inline]
-    pub const fn nut() -> crate::Icon { super::ALL[1622] }
+    pub const fn nut() -> crate::Icon { super::ALL[1952] }
     /// The `nut-off` icon.
     #[inline]
-    pub const fn nut_off() -> crate::Icon { super::ALL[1623] }
+    pub const fn nut_off() -> crate::Icon { super::ALL[1953] }
     /// The `octagon` icon.
     #[inline]
-    pub const fn octagon() -> crate::Icon { super::ALL[1624] }
+    pub const fn octagon() -> crate::Icon { super::ALL[1954] }
     /// The `octagon-exclamation-point` icon.
     #[inline]
-    pub const fn octagon_exclamation_point() -> crate::Icon { super::ALL[1625] }
+    pub const fn octagon_exclamation_point() -> crate::Icon { super::ALL[1955] }
     /// The `octagon-minus` icon.
     #[inline]
-    pub const fn octagon_minus() -> crate::Icon { super::ALL[1626] }
+    pub const fn octagon_minus() -> crate::Icon { super::ALL[1956] }
     /// The `octagon-pause` icon.
     #[inline]
-    pub const fn octagon_pause() -> crate::Icon { super::ALL[1627] }
+    pub const fn octagon_pause() -> crate::Icon { super::ALL[1957] }
     /// The `octagon-x` icon.
     #[inline]
-    pub const fn octagon_x() -> crate::Icon { super::ALL[1628] }
+    pub const fn octagon_x() -> crate::Icon { super::ALL[1958] }
     /// The `old` icon.
     #[inline]
-    pub const fn old() -> crate::Icon { super::ALL[1629] }
+    pub const fn old() -> crate::Icon { super::ALL[1959] }
     /// The `olympic-torch` icon.
     #[inline]
-    pub const fn olympic_torch() -> crate::Icon { super::ALL[1630] }
+    pub const fn olympic_torch() -> crate::Icon { super::ALL[1960] }
     /// The `olympics` icon.
     #[inline]
-    pub const fn olympics() -> crate::Icon { super::ALL[1631] }
+    pub const fn olympics() -> crate::Icon { super::ALL[1961] }
     /// The `omega` icon.
     #[inline]
-    pub const fn omega() -> crate::Icon { super::ALL[1632] }
+    pub const fn omega() -> crate::Icon { super::ALL[1962] }
     /// The `opacity` icon.
     #[inline]
-    pub const fn opacity() -> crate::Icon { super::ALL[1633] }
+    pub const fn opacity() -> crate::Icon { super::ALL[1963] }
     /// The `option` icon.
     #[inline]
-    pub const fn option() -> crate::Icon { super::ALL[1634] }
+    pub const fn option() -> crate::Icon { super::ALL[1964] }
     /// The `orbit` icon.
     #[inline]
-    pub const fn orbit() -> crate::Icon { super::ALL[1635] }
+    pub const fn orbit() -> crate::Icon { super::ALL[1965] }
     /// The `origami` icon.
     #[inline]
-    pub const fn origami() -> crate::Icon { super::ALL[1636] }
+    pub const fn origami() -> crate::Icon { super::ALL[1966] }
     /// The `package` icon.
     #[inline]
-    pub const fn package() -> crate::Icon { super::ALL[1637] }
+    pub const fn package() -> crate::Icon { super::ALL[1967] }
     /// The `package-2` icon.
     #[inline]
-    pub const fn package_2() -> crate::Icon { super::ALL[1638] }
+    pub const fn package_2() -> crate::Icon { super::ALL[1968] }
     /// The `package-arrow-bend-up-left` icon.
     #[inline]
-    pub const fn package_arrow_bend_up_left() -> crate::Icon { super::ALL[1639] }
+    pub const fn package_arrow_bend_up_left() -> crate::Icon { super::ALL[1969] }
     /// The `package-check` icon.
     #[inline]
-    pub const fn package_check() -> crate::Icon { super::ALL[1640] }
+    pub const fn package_check() -> crate::Icon { super::ALL[1970] }
     /// The `package-export` icon.
     #[inline]
-    pub const fn package_export() -> crate::Icon { super::ALL[1641] }
+    pub const fn package_export() -> crate::Icon { super::ALL[1971] }
     /// The `package-import` icon.
     #[inline]
-    pub const fn package_import() -> crate::Icon { super::ALL[1642] }
+    pub const fn package_import() -> crate::Icon { super::ALL[1972] }
     /// The `package-minus` icon.
     #[inline]
-    pub const fn package_minus() -> crate::Icon { super::ALL[1643] }
+    pub const fn package_minus() -> crate::Icon { super::ALL[1973] }
     /// The `package-open` icon.
     #[inline]
-    pub const fn package_open() -> crate::Icon { super::ALL[1644] }
+    pub const fn package_open() -> crate::Icon { super::ALL[1974] }
     /// The `package-pen` icon.
     #[inline]
-    pub const fn package_pen() -> crate::Icon { super::ALL[1645] }
+    pub const fn package_pen() -> crate::Icon { super::ALL[1975] }
     /// The `package-plus` icon.
     #[inline]
-    pub const fn package_plus() -> crate::Icon { super::ALL[1646] }
+    pub const fn package_plus() -> crate::Icon { super::ALL[1976] }
     /// The `package-question-mark` icon.
     #[inline]
-    pub const fn package_question_mark() -> crate::Icon { super::ALL[1647] }
+    pub const fn package_question_mark() -> crate::Icon { super::ALL[1977] }
     /// The `package-search` icon.
     #[inline]
-    pub const fn package_search() -> crate::Icon { super::ALL[1648] }
+    pub const fn package_search() -> crate::Icon { super::ALL[1978] }
     /// The `package-x` icon.
     #[inline]
-    pub const fn package_x() -> crate::Icon { super::ALL[1649] }
+    pub const fn package_x() -> crate::Icon { super::ALL[1979] }
     /// The `packages` icon.
     #[inline]
-    pub const fn packages() -> crate::Icon { super::ALL[1650] }
+    pub const fn packages() -> crate::Icon { super::ALL[1980] }
     /// The `paint-bucket` icon.
     #[inline]
-    pub const fn paint_bucket() -> crate::Icon { super::ALL[1651] }
+    pub const fn paint_bucket() -> crate::Icon { super::ALL[1981] }
     /// The `paint-gun` icon.
     #[inline]
-    pub const fn paint_gun() -> crate::Icon { super::ALL[1652] }
+    pub const fn paint_gun() -> crate::Icon { super::ALL[1982] }
     /// The `paint-roller` icon.
     #[inline]
-    pub const fn paint_roller() -> crate::Icon { super::ALL[1653] }
+    pub const fn paint_roller() -> crate::Icon { super::ALL[1983] }
     /// The `paintbrush` icon.
     #[inline]
-    pub const fn paintbrush() -> crate::Icon { super::ALL[1654] }
+    pub const fn paintbrush() -> crate::Icon { super::ALL[1984] }
     /// The `paintbrush-vertical` icon.
     #[inline]
-    pub const fn paintbrush_vertical() -> crate::Icon { super::ALL[1655] }
+    pub const fn paintbrush_vertical() -> crate::Icon { super::ALL[1985] }
     /// The `palette` icon.
     #[inline]
-    pub const fn palette() -> crate::Icon { super::ALL[1656] }
+    pub const fn palette() -> crate::Icon { super::ALL[1986] }
     /// The `panda` icon.
     #[inline]
-    pub const fn panda() -> crate::Icon { super::ALL[1657] }
+    pub const fn panda() -> crate::Icon { super::ALL[1987] }
     /// The `panel-bottom` icon.
     #[inline]
-    pub const fn panel_bottom() -> crate::Icon { super::ALL[1658] }
+    pub const fn panel_bottom() -> crate::Icon { super::ALL[1988] }
     /// The `panel-bottom-close` icon.
     #[inline]
-    pub const fn panel_bottom_close() -> crate::Icon { super::ALL[1659] }
+    pub const fn panel_bottom_close() -> crate::Icon { super::ALL[1989] }
     /// The `panel-bottom-dashed` icon.
     #[inline]
-    pub const fn panel_bottom_dashed() -> crate::Icon { super::ALL[1660] }
+    pub const fn panel_bottom_dashed() -> crate::Icon { super::ALL[1990] }
     /// The `panel-bottom-open` icon.
     #[inline]
-    pub const fn panel_bottom_open() -> crate::Icon { super::ALL[1661] }
+    pub const fn panel_bottom_open() -> crate::Icon { super::ALL[1991] }
     /// The `panel-left` icon.
     #[inline]
-    pub const fn panel_left() -> crate::Icon { super::ALL[1662] }
+    pub const fn panel_left() -> crate::Icon { super::ALL[1992] }
     /// The `panel-left-close` icon.
     #[inline]
-    pub const fn panel_left_close() -> crate::Icon { super::ALL[1663] }
+    pub const fn panel_left_close() -> crate::Icon { super::ALL[1993] }
     /// The `panel-left-dashed` icon.
     #[inline]
-    pub const fn panel_left_dashed() -> crate::Icon { super::ALL[1664] }
+    pub const fn panel_left_dashed() -> crate::Icon { super::ALL[1994] }
     /// The `panel-left-open` icon.
     #[inline]
-    pub const fn panel_left_open() -> crate::Icon { super::ALL[1665] }
+    pub const fn panel_left_open() -> crate::Icon { super::ALL[1995] }
     /// The `panel-left-right-dashed` icon.
     #[inline]
-    pub const fn panel_left_right_dashed() -> crate::Icon { super::ALL[1666] }
+    pub const fn panel_left_right_dashed() -> crate::Icon { super::ALL[1996] }
     /// The `panel-right` icon.
     #[inline]
-    pub const fn panel_right() -> crate::Icon { super::ALL[1667] }
+    pub const fn panel_right() -> crate::Icon { super::ALL[1997] }
     /// The `panel-right-close` icon.
     #[inline]
-    pub const fn panel_right_close() -> crate::Icon { super::ALL[1668] }
+    pub const fn panel_right_close() -> crate::Icon { super::ALL[1998] }
     /// The `panel-right-dashed` icon.
     #[inline]
-    pub const fn panel_right_dashed() -> crate::Icon { super::ALL[1669] }
+    pub const fn panel_right_dashed() -> crate::Icon { super::ALL[1999] }
     /// The `panel-right-open` icon.
     #[inline]
-    pub const fn panel_right_open() -> crate::Icon { super::ALL[1670] }
+    pub const fn panel_right_open() -> crate::Icon { super::ALL[2000] }
     /// The `panel-top` icon.
     #[inline]
-    pub const fn panel_top() -> crate::Icon { super::ALL[1671] }
+    pub const fn panel_top() -> crate::Icon { super::ALL[2001] }
     /// The `panel-top-bottom-dashed` icon.
     #[inline]
-    pub const fn panel_top_bottom_dashed() -> crate::Icon { super::ALL[1672] }
+    pub const fn panel_top_bottom_dashed() -> crate::Icon { super::ALL[2002] }
     /// The `panel-top-close` icon.
     #[inline]
-    pub const fn panel_top_close() -> crate::Icon { super::ALL[1673] }
+    pub const fn panel_top_close() -> crate::Icon { super::ALL[2003] }
     /// The `panel-top-dashed` icon.
     #[inline]
-    pub const fn panel_top_dashed() -> crate::Icon { super::ALL[1674] }
+    pub const fn panel_top_dashed() -> crate::Icon { super::ALL[2004] }
     /// The `panel-top-open` icon.
     #[inline]
-    pub const fn panel_top_open() -> crate::Icon { super::ALL[1675] }
+    pub const fn panel_top_open() -> crate::Icon { super::ALL[2005] }
     /// The `panels-left-bottom` icon.
     #[inline]
-    pub const fn panels_left_bottom() -> crate::Icon { super::ALL[1676] }
+    pub const fn panels_left_bottom() -> crate::Icon { super::ALL[2006] }
     /// The `panels-right-bottom` icon.
     #[inline]
-    pub const fn panels_right_bottom() -> crate::Icon { super::ALL[1677] }
+    pub const fn panels_right_bottom() -> crate::Icon { super::ALL[2007] }
     /// The `panels-top-left` icon.
     #[inline]
-    pub const fn panels_top_left() -> crate::Icon { super::ALL[1678] }
+    pub const fn panels_top_left() -> crate::Icon { super::ALL[2008] }
+    /// The `panorama-horizontal` icon.
+    #[inline]
+    pub const fn panorama_horizontal() -> crate::Icon { super::ALL[2009] }
+    /// The `panorama-vertical` icon.
+    #[inline]
+    pub const fn panorama_vertical() -> crate::Icon { super::ALL[2010] }
     /// The `paper-bag` icon.
     #[inline]
-    pub const fn paper_bag() -> crate::Icon { super::ALL[1679] }
+    pub const fn paper_bag() -> crate::Icon { super::ALL[2011] }
     /// The `paperclip` icon.
     #[inline]
-    pub const fn paperclip() -> crate::Icon { super::ALL[1680] }
+    pub const fn paperclip() -> crate::Icon { super::ALL[2012] }
     /// The `parachute` icon.
     #[inline]
-    pub const fn parachute() -> crate::Icon { super::ALL[1681] }
+    pub const fn parachute() -> crate::Icon { super::ALL[2013] }
     /// The `parasol` icon.
     #[inline]
-    pub const fn parasol() -> crate::Icon { super::ALL[1682] }
+    pub const fn parasol() -> crate::Icon { super::ALL[2014] }
     /// The `parentheses` icon.
     #[inline]
-    pub const fn parentheses() -> crate::Icon { super::ALL[1683] }
+    pub const fn parentheses() -> crate::Icon { super::ALL[2015] }
     /// The `park` icon.
     #[inline]
-    pub const fn park() -> crate::Icon { super::ALL[1684] }
+    pub const fn park() -> crate::Icon { super::ALL[2016] }
     /// The `parking-meter` icon.
     #[inline]
-    pub const fn parking_meter() -> crate::Icon { super::ALL[1685] }
+    pub const fn parking_meter() -> crate::Icon { super::ALL[2017] }
     /// The `party-popper` icon.
     #[inline]
-    pub const fn party_popper() -> crate::Icon { super::ALL[1686] }
+    pub const fn party_popper() -> crate::Icon { super::ALL[2018] }
     /// The `pause` icon.
     #[inline]
-    pub const fn pause() -> crate::Icon { super::ALL[1687] }
+    pub const fn pause() -> crate::Icon { super::ALL[2019] }
     /// The `paw` icon.
     #[inline]
-    pub const fn paw() -> crate::Icon { super::ALL[1688] }
+    pub const fn paw() -> crate::Icon { super::ALL[2020] }
     /// The `paw-print` icon.
     #[inline]
-    pub const fn paw_print() -> crate::Icon { super::ALL[1689] }
+    pub const fn paw_print() -> crate::Icon { super::ALL[2021] }
     /// The `pc-case` icon.
     #[inline]
-    pub const fn pc_case() -> crate::Icon { super::ALL[1690] }
+    pub const fn pc_case() -> crate::Icon { super::ALL[2022] }
     /// The `pen` icon.
     #[inline]
-    pub const fn pen() -> crate::Icon { super::ALL[1691] }
+    pub const fn pen() -> crate::Icon { super::ALL[2023] }
     /// The `pen-line` icon.
     #[inline]
-    pub const fn pen_line() -> crate::Icon { super::ALL[1692] }
+    pub const fn pen_line() -> crate::Icon { super::ALL[2024] }
     /// The `pen-off` icon.
     #[inline]
-    pub const fn pen_off() -> crate::Icon { super::ALL[1693] }
+    pub const fn pen_off() -> crate::Icon { super::ALL[2025] }
     /// The `pen-tool` icon.
     #[inline]
-    pub const fn pen_tool() -> crate::Icon { super::ALL[1694] }
+    pub const fn pen_tool() -> crate::Icon { super::ALL[2026] }
     /// The `pencil` icon.
     #[inline]
-    pub const fn pencil() -> crate::Icon { super::ALL[1695] }
+    pub const fn pencil() -> crate::Icon { super::ALL[2027] }
     /// The `pencil-line` icon.
     #[inline]
-    pub const fn pencil_line() -> crate::Icon { super::ALL[1696] }
+    pub const fn pencil_line() -> crate::Icon { super::ALL[2028] }
     /// The `pencil-off` icon.
     #[inline]
-    pub const fn pencil_off() -> crate::Icon { super::ALL[1697] }
+    pub const fn pencil_off() -> crate::Icon { super::ALL[2029] }
     /// The `pencil-ruler` icon.
     #[inline]
-    pub const fn pencil_ruler() -> crate::Icon { super::ALL[1698] }
+    pub const fn pencil_ruler() -> crate::Icon { super::ALL[2030] }
     /// The `pencil-sparkles` icon.
     #[inline]
-    pub const fn pencil_sparkles() -> crate::Icon { super::ALL[1699] }
+    pub const fn pencil_sparkles() -> crate::Icon { super::ALL[2031] }
     /// The `pendulum` icon.
     #[inline]
-    pub const fn pendulum() -> crate::Icon { super::ALL[1700] }
+    pub const fn pendulum() -> crate::Icon { super::ALL[2032] }
     /// The `pentagon` icon.
     #[inline]
-    pub const fn pentagon() -> crate::Icon { super::ALL[1701] }
+    pub const fn pentagon() -> crate::Icon { super::ALL[2033] }
     /// The `pepper` icon.
     #[inline]
-    pub const fn pepper() -> crate::Icon { super::ALL[1702] }
+    pub const fn pepper() -> crate::Icon { super::ALL[2034] }
     /// The `percent` icon.
     #[inline]
-    pub const fn percent() -> crate::Icon { super::ALL[1703] }
+    pub const fn percent() -> crate::Icon { super::ALL[2035] }
     /// The `percentage` icon.
     #[inline]
-    pub const fn percentage() -> crate::Icon { super::ALL[1704] }
+    pub const fn percentage() -> crate::Icon { super::ALL[2036] }
     /// The `perfume-bottle` icon.
     #[inline]
-    pub const fn perfume_bottle() -> crate::Icon { super::ALL[1705] }
+    pub const fn perfume_bottle() -> crate::Icon { super::ALL[2037] }
     /// The `person-standing` icon.
     #[inline]
-    pub const fn person_standing() -> crate::Icon { super::ALL[1706] }
+    pub const fn person_standing() -> crate::Icon { super::ALL[2038] }
     /// The `phi` icon.
     #[inline]
-    pub const fn phi() -> crate::Icon { super::ALL[1707] }
+    pub const fn phi() -> crate::Icon { super::ALL[2039] }
     /// The `philippine-peso` icon.
     #[inline]
-    pub const fn philippine_peso() -> crate::Icon { super::ALL[1708] }
+    pub const fn philippine_peso() -> crate::Icon { super::ALL[2040] }
     /// The `phone` icon.
     #[inline]
-    pub const fn phone() -> crate::Icon { super::ALL[1709] }
+    pub const fn phone() -> crate::Icon { super::ALL[2041] }
     /// The `phone-call` icon.
     #[inline]
-    pub const fn phone_call() -> crate::Icon { super::ALL[1710] }
+    pub const fn phone_call() -> crate::Icon { super::ALL[2042] }
     /// The `phone-forwarded` icon.
     #[inline]
-    pub const fn phone_forwarded() -> crate::Icon { super::ALL[1711] }
+    pub const fn phone_forwarded() -> crate::Icon { super::ALL[2043] }
     /// The `phone-incoming` icon.
     #[inline]
-    pub const fn phone_incoming() -> crate::Icon { super::ALL[1712] }
+    pub const fn phone_incoming() -> crate::Icon { super::ALL[2044] }
     /// The `phone-log` icon.
     #[inline]
-    pub const fn phone_log() -> crate::Icon { super::ALL[1713] }
+    pub const fn phone_log() -> crate::Icon { super::ALL[2045] }
     /// The `phone-missed` icon.
     #[inline]
-    pub const fn phone_missed() -> crate::Icon { super::ALL[1714] }
+    pub const fn phone_missed() -> crate::Icon { super::ALL[2046] }
     /// The `phone-off` icon.
     #[inline]
-    pub const fn phone_off() -> crate::Icon { super::ALL[1715] }
+    pub const fn phone_off() -> crate::Icon { super::ALL[2047] }
     /// The `phone-outgoing` icon.
     #[inline]
-    pub const fn phone_outgoing() -> crate::Icon { super::ALL[1716] }
+    pub const fn phone_outgoing() -> crate::Icon { super::ALL[2048] }
+    /// The `photo-bitcoin` icon.
+    #[inline]
+    pub const fn photo_bitcoin() -> crate::Icon { super::ALL[2049] }
+    /// The `photo-circle` icon.
+    #[inline]
+    pub const fn photo_circle() -> crate::Icon { super::ALL[2050] }
+    /// The `photo-hexagon` icon.
+    #[inline]
+    pub const fn photo_hexagon() -> crate::Icon { super::ALL[2051] }
+    /// The `photo-pentagon` icon.
+    #[inline]
+    pub const fn photo_pentagon() -> crate::Icon { super::ALL[2052] }
+    /// The `photo-sensor` icon.
+    #[inline]
+    pub const fn photo_sensor() -> crate::Icon { super::ALL[2053] }
+    /// The `photo-square-rounded` icon.
+    #[inline]
+    pub const fn photo_square_rounded() -> crate::Icon { super::ALL[2054] }
+    /// The `photo-video` icon.
+    #[inline]
+    pub const fn photo_video() -> crate::Icon { super::ALL[2055] }
     /// The `physiotherapist` icon.
     #[inline]
-    pub const fn physiotherapist() -> crate::Icon { super::ALL[1717] }
+    pub const fn physiotherapist() -> crate::Icon { super::ALL[2056] }
     /// The `pi` icon.
     #[inline]
-    pub const fn pi() -> crate::Icon { super::ALL[1718] }
+    pub const fn pi() -> crate::Icon { super::ALL[2057] }
     /// The `piano` icon.
     #[inline]
-    pub const fn piano() -> crate::Icon { super::ALL[1719] }
+    pub const fn piano() -> crate::Icon { super::ALL[2058] }
     /// The `pickaxe` icon.
     #[inline]
-    pub const fn pickaxe() -> crate::Icon { super::ALL[1720] }
+    pub const fn pickaxe() -> crate::Icon { super::ALL[2059] }
     /// The `picture-in-picture` icon.
     #[inline]
-    pub const fn picture_in_picture() -> crate::Icon { super::ALL[1721] }
+    pub const fn picture_in_picture() -> crate::Icon { super::ALL[2060] }
     /// The `picture-in-picture-2` icon.
     #[inline]
-    pub const fn picture_in_picture_2() -> crate::Icon { super::ALL[1722] }
+    pub const fn picture_in_picture_2() -> crate::Icon { super::ALL[2061] }
     /// The `pig` icon.
     #[inline]
-    pub const fn pig() -> crate::Icon { super::ALL[1723] }
+    pub const fn pig() -> crate::Icon { super::ALL[2062] }
     /// The `pig-money` icon.
     #[inline]
-    pub const fn pig_money() -> crate::Icon { super::ALL[1724] }
+    pub const fn pig_money() -> crate::Icon { super::ALL[2063] }
     /// The `piggy-bank` icon.
     #[inline]
-    pub const fn piggy_bank() -> crate::Icon { super::ALL[1725] }
+    pub const fn piggy_bank() -> crate::Icon { super::ALL[2064] }
     /// The `pilcrow` icon.
     #[inline]
-    pub const fn pilcrow() -> crate::Icon { super::ALL[1726] }
+    pub const fn pilcrow() -> crate::Icon { super::ALL[2065] }
     /// The `pilcrow-left` icon.
     #[inline]
-    pub const fn pilcrow_left() -> crate::Icon { super::ALL[1727] }
+    pub const fn pilcrow_left() -> crate::Icon { super::ALL[2066] }
     /// The `pilcrow-right` icon.
     #[inline]
-    pub const fn pilcrow_right() -> crate::Icon { super::ALL[1728] }
+    pub const fn pilcrow_right() -> crate::Icon { super::ALL[2067] }
     /// The `pill` icon.
     #[inline]
-    pub const fn pill() -> crate::Icon { super::ALL[1729] }
+    pub const fn pill() -> crate::Icon { super::ALL[2068] }
     /// The `pill-bottle` icon.
     #[inline]
-    pub const fn pill_bottle() -> crate::Icon { super::ALL[1730] }
+    pub const fn pill_bottle() -> crate::Icon { super::ALL[2069] }
     /// The `pillow` icon.
     #[inline]
-    pub const fn pillow() -> crate::Icon { super::ALL[1731] }
+    pub const fn pillow() -> crate::Icon { super::ALL[2070] }
     /// The `pills` icon.
     #[inline]
-    pub const fn pills() -> crate::Icon { super::ALL[1732] }
+    pub const fn pills() -> crate::Icon { super::ALL[2071] }
     /// The `pin` icon.
     #[inline]
-    pub const fn pin() -> crate::Icon { super::ALL[1733] }
+    pub const fn pin() -> crate::Icon { super::ALL[2072] }
     /// The `pin-off` icon.
     #[inline]
-    pub const fn pin_off() -> crate::Icon { super::ALL[1734] }
+    pub const fn pin_off() -> crate::Icon { super::ALL[2073] }
     /// The `ping-pong` icon.
     #[inline]
-    pub const fn ping_pong() -> crate::Icon { super::ALL[1735] }
+    pub const fn ping_pong() -> crate::Icon { super::ALL[2074] }
     /// The `pipeline` icon.
     #[inline]
-    pub const fn pipeline() -> crate::Icon { super::ALL[1736] }
+    pub const fn pipeline() -> crate::Icon { super::ALL[2075] }
     /// The `pipette` icon.
     #[inline]
-    pub const fn pipette() -> crate::Icon { super::ALL[1737] }
+    pub const fn pipette() -> crate::Icon { super::ALL[2076] }
     /// The `pizza` icon.
     #[inline]
-    pub const fn pizza() -> crate::Icon { super::ALL[1738] }
+    pub const fn pizza() -> crate::Icon { super::ALL[2077] }
     /// The `plane` icon.
     #[inline]
-    pub const fn plane() -> crate::Icon { super::ALL[1739] }
+    pub const fn plane() -> crate::Icon { super::ALL[2078] }
     /// The `plane-arrival` icon.
     #[inline]
-    pub const fn plane_arrival() -> crate::Icon { super::ALL[1740] }
+    pub const fn plane_arrival() -> crate::Icon { super::ALL[2079] }
     /// The `plane-departure` icon.
     #[inline]
-    pub const fn plane_departure() -> crate::Icon { super::ALL[1741] }
+    pub const fn plane_departure() -> crate::Icon { super::ALL[2080] }
     /// The `plane-inflight` icon.
     #[inline]
-    pub const fn plane_inflight() -> crate::Icon { super::ALL[1742] }
+    pub const fn plane_inflight() -> crate::Icon { super::ALL[2081] }
     /// The `plane-landing` icon.
     #[inline]
-    pub const fn plane_landing() -> crate::Icon { super::ALL[1743] }
+    pub const fn plane_landing() -> crate::Icon { super::ALL[2082] }
     /// The `plane-off` icon.
     #[inline]
-    pub const fn plane_off() -> crate::Icon { super::ALL[1744] }
+    pub const fn plane_off() -> crate::Icon { super::ALL[2083] }
     /// The `plane-takeoff` icon.
     #[inline]
-    pub const fn plane_takeoff() -> crate::Icon { super::ALL[1745] }
+    pub const fn plane_takeoff() -> crate::Icon { super::ALL[2084] }
     /// The `plane-tilt` icon.
     #[inline]
-    pub const fn plane_tilt() -> crate::Icon { super::ALL[1746] }
+    pub const fn plane_tilt() -> crate::Icon { super::ALL[2085] }
     /// The `plant` icon.
     #[inline]
-    pub const fn plant() -> crate::Icon { super::ALL[1747] }
+    pub const fn plant() -> crate::Icon { super::ALL[2086] }
     /// The `plant-pot` icon.
     #[inline]
-    pub const fn plant_pot() -> crate::Icon { super::ALL[1748] }
+    pub const fn plant_pot() -> crate::Icon { super::ALL[2087] }
     /// The `play` icon.
     #[inline]
-    pub const fn play() -> crate::Icon { super::ALL[1749] }
+    pub const fn play() -> crate::Icon { super::ALL[2088] }
     /// The `play-basketball` icon.
     #[inline]
-    pub const fn play_basketball() -> crate::Icon { super::ALL[1750] }
+    pub const fn play_basketball() -> crate::Icon { super::ALL[2089] }
     /// The `play-football` icon.
     #[inline]
-    pub const fn play_football() -> crate::Icon { super::ALL[1751] }
+    pub const fn play_football() -> crate::Icon { super::ALL[2090] }
     /// The `play-handball` icon.
     #[inline]
-    pub const fn play_handball() -> crate::Icon { super::ALL[1752] }
+    pub const fn play_handball() -> crate::Icon { super::ALL[2091] }
     /// The `play-off` icon.
     #[inline]
-    pub const fn play_off() -> crate::Icon { super::ALL[1753] }
+    pub const fn play_off() -> crate::Icon { super::ALL[2092] }
     /// The `play-volleyball` icon.
     #[inline]
-    pub const fn play_volleyball() -> crate::Icon { super::ALL[1754] }
+    pub const fn play_volleyball() -> crate::Icon { super::ALL[2093] }
     /// The `playing-card` icon.
     #[inline]
-    pub const fn playing_card() -> crate::Icon { super::ALL[1755] }
+    pub const fn playing_card() -> crate::Icon { super::ALL[2094] }
     /// The `playing-cards` icon.
     #[inline]
-    pub const fn playing_cards() -> crate::Icon { super::ALL[1756] }
+    pub const fn playing_cards() -> crate::Icon { super::ALL[2095] }
     /// The `playing-cards-fan` icon.
     #[inline]
-    pub const fn playing_cards_fan() -> crate::Icon { super::ALL[1757] }
+    pub const fn playing_cards_fan() -> crate::Icon { super::ALL[2096] }
     /// The `plug` icon.
     #[inline]
-    pub const fn plug() -> crate::Icon { super::ALL[1758] }
+    pub const fn plug() -> crate::Icon { super::ALL[2097] }
     /// The `plug-2` icon.
     #[inline]
-    pub const fn plug_2() -> crate::Icon { super::ALL[1759] }
+    pub const fn plug_2() -> crate::Icon { super::ALL[2098] }
     /// The `plug-zap` icon.
     #[inline]
-    pub const fn plug_zap() -> crate::Icon { super::ALL[1760] }
+    pub const fn plug_zap() -> crate::Icon { super::ALL[2099] }
     /// The `plus` icon.
     #[inline]
-    pub const fn plus() -> crate::Icon { super::ALL[1761] }
+    pub const fn plus() -> crate::Icon { super::ALL[2100] }
     /// The `plus-equal` icon.
     #[inline]
-    pub const fn plus_equal() -> crate::Icon { super::ALL[1762] }
+    pub const fn plus_equal() -> crate::Icon { super::ALL[2101] }
     /// The `pocket-knife` icon.
     #[inline]
-    pub const fn pocket_knife() -> crate::Icon { super::ALL[1763] }
+    pub const fn pocket_knife() -> crate::Icon { super::ALL[2102] }
     /// The `podium` icon.
     #[inline]
-    pub const fn podium() -> crate::Icon { super::ALL[1764] }
+    pub const fn podium() -> crate::Icon { super::ALL[2103] }
     /// The `pointer` icon.
     #[inline]
-    pub const fn pointer() -> crate::Icon { super::ALL[1765] }
+    pub const fn pointer() -> crate::Icon { super::ALL[2104] }
     /// The `pointer-off` icon.
     #[inline]
-    pub const fn pointer_off() -> crate::Icon { super::ALL[1766] }
+    pub const fn pointer_off() -> crate::Icon { super::ALL[2105] }
+    /// The `polaroid` icon.
+    #[inline]
+    pub const fn polaroid() -> crate::Icon { super::ALL[2106] }
     /// The `pool` icon.
     #[inline]
-    pub const fn pool() -> crate::Icon { super::ALL[1767] }
+    pub const fn pool() -> crate::Icon { super::ALL[2107] }
     /// The `popcorn` icon.
     #[inline]
-    pub const fn popcorn() -> crate::Icon { super::ALL[1768] }
+    pub const fn popcorn() -> crate::Icon { super::ALL[2108] }
     /// The `popsicle` icon.
     #[inline]
-    pub const fn popsicle() -> crate::Icon { super::ALL[1769] }
+    pub const fn popsicle() -> crate::Icon { super::ALL[2109] }
     /// The `pound-sterling` icon.
     #[inline]
-    pub const fn pound_sterling() -> crate::Icon { super::ALL[1770] }
+    pub const fn pound_sterling() -> crate::Icon { super::ALL[2110] }
     /// The `power` icon.
     #[inline]
-    pub const fn power() -> crate::Icon { super::ALL[1771] }
+    pub const fn power() -> crate::Icon { super::ALL[2111] }
     /// The `power-off` icon.
     #[inline]
-    pub const fn power_off() -> crate::Icon { super::ALL[1772] }
+    pub const fn power_off() -> crate::Icon { super::ALL[2112] }
     /// The `prescription` icon.
     #[inline]
-    pub const fn prescription() -> crate::Icon { super::ALL[1773] }
+    pub const fn prescription() -> crate::Icon { super::ALL[2113] }
     /// The `presentation` icon.
     #[inline]
-    pub const fn presentation() -> crate::Icon { super::ALL[1774] }
+    pub const fn presentation() -> crate::Icon { super::ALL[2114] }
     /// The `printer` icon.
     #[inline]
-    pub const fn printer() -> crate::Icon { super::ALL[1775] }
+    pub const fn printer() -> crate::Icon { super::ALL[2115] }
     /// The `printer-3d` icon.
     #[inline]
-    pub const fn printer_3d() -> crate::Icon { super::ALL[1776] }
+    pub const fn printer_3d() -> crate::Icon { super::ALL[2116] }
     /// The `printer-check` icon.
     #[inline]
-    pub const fn printer_check() -> crate::Icon { super::ALL[1777] }
+    pub const fn printer_check() -> crate::Icon { super::ALL[2117] }
     /// The `printer-x` icon.
     #[inline]
-    pub const fn printer_x() -> crate::Icon { super::ALL[1778] }
+    pub const fn printer_x() -> crate::Icon { super::ALL[2118] }
     /// The `projector` icon.
     #[inline]
-    pub const fn projector() -> crate::Icon { super::ALL[1779] }
+    pub const fn projector() -> crate::Icon { super::ALL[2119] }
     /// The `prompt` icon.
     #[inline]
-    pub const fn prompt() -> crate::Icon { super::ALL[1780] }
+    pub const fn prompt() -> crate::Icon { super::ALL[2120] }
     /// The `propeller` icon.
     #[inline]
-    pub const fn propeller() -> crate::Icon { super::ALL[1781] }
+    pub const fn propeller() -> crate::Icon { super::ALL[2121] }
     /// The `proportions` icon.
     #[inline]
-    pub const fn proportions() -> crate::Icon { super::ALL[1782] }
+    pub const fn proportions() -> crate::Icon { super::ALL[2122] }
     /// The `puzzle` icon.
     #[inline]
-    pub const fn puzzle() -> crate::Icon { super::ALL[1783] }
+    pub const fn puzzle() -> crate::Icon { super::ALL[2123] }
     /// The `pyramid` icon.
     #[inline]
-    pub const fn pyramid() -> crate::Icon { super::ALL[1784] }
+    pub const fn pyramid() -> crate::Icon { super::ALL[2124] }
     /// The `qr-code` icon.
     #[inline]
-    pub const fn qr_code() -> crate::Icon { super::ALL[1785] }
+    pub const fn qr_code() -> crate::Icon { super::ALL[2125] }
     /// The `question-mark` icon.
     #[inline]
-    pub const fn question_mark() -> crate::Icon { super::ALL[1786] }
+    pub const fn question_mark() -> crate::Icon { super::ALL[2126] }
     /// The `quote` icon.
     #[inline]
-    pub const fn quote() -> crate::Icon { super::ALL[1787] }
+    pub const fn quote() -> crate::Icon { super::ALL[2127] }
     /// The `rabbit` icon.
     #[inline]
-    pub const fn rabbit() -> crate::Icon { super::ALL[1788] }
+    pub const fn rabbit() -> crate::Icon { super::ALL[2128] }
     /// The `radar` icon.
     #[inline]
-    pub const fn radar() -> crate::Icon { super::ALL[1789] }
+    pub const fn radar() -> crate::Icon { super::ALL[2129] }
     /// The `radiation` icon.
     #[inline]
-    pub const fn radiation() -> crate::Icon { super::ALL[1790] }
+    pub const fn radiation() -> crate::Icon { super::ALL[2130] }
     /// The `radical` icon.
     #[inline]
-    pub const fn radical() -> crate::Icon { super::ALL[1791] }
+    pub const fn radical() -> crate::Icon { super::ALL[2131] }
     /// The `radio` icon.
     #[inline]
-    pub const fn radio() -> crate::Icon { super::ALL[1792] }
+    pub const fn radio() -> crate::Icon { super::ALL[2132] }
     /// The `radio-off` icon.
     #[inline]
-    pub const fn radio_off() -> crate::Icon { super::ALL[1793] }
+    pub const fn radio_off() -> crate::Icon { super::ALL[2133] }
     /// The `radio-receiver` icon.
     #[inline]
-    pub const fn radio_receiver() -> crate::Icon { super::ALL[1794] }
+    pub const fn radio_receiver() -> crate::Icon { super::ALL[2134] }
     /// The `radio-tower` icon.
     #[inline]
-    pub const fn radio_tower() -> crate::Icon { super::ALL[1795] }
+    pub const fn radio_tower() -> crate::Icon { super::ALL[2135] }
     /// The `radius` icon.
     #[inline]
-    pub const fn radius() -> crate::Icon { super::ALL[1796] }
+    pub const fn radius() -> crate::Icon { super::ALL[2136] }
     /// The `rainbow` icon.
     #[inline]
-    pub const fn rainbow() -> crate::Icon { super::ALL[1797] }
+    pub const fn rainbow() -> crate::Icon { super::ALL[2137] }
     /// The `rat` icon.
     #[inline]
-    pub const fn rat() -> crate::Icon { super::ALL[1798] }
+    pub const fn rat() -> crate::Icon { super::ALL[2138] }
     /// The `ratio` icon.
     #[inline]
-    pub const fn ratio() -> crate::Icon { super::ALL[1799] }
+    pub const fn ratio() -> crate::Icon { super::ALL[2139] }
     /// The `razor-electric` icon.
     #[inline]
-    pub const fn razor_electric() -> crate::Icon { super::ALL[1800] }
+    pub const fn razor_electric() -> crate::Icon { super::ALL[2140] }
     /// The `receipt` icon.
     #[inline]
-    pub const fn receipt() -> crate::Icon { super::ALL[1801] }
+    pub const fn receipt() -> crate::Icon { super::ALL[2141] }
     /// The `receipt-cent` icon.
     #[inline]
-    pub const fn receipt_cent() -> crate::Icon { super::ALL[1802] }
+    pub const fn receipt_cent() -> crate::Icon { super::ALL[2142] }
     /// The `receipt-euro` icon.
     #[inline]
-    pub const fn receipt_euro() -> crate::Icon { super::ALL[1803] }
+    pub const fn receipt_euro() -> crate::Icon { super::ALL[2143] }
     /// The `receipt-indian-rupee` icon.
     #[inline]
-    pub const fn receipt_indian_rupee() -> crate::Icon { super::ALL[1804] }
+    pub const fn receipt_indian_rupee() -> crate::Icon { super::ALL[2144] }
     /// The `receipt-japanese-yen` icon.
     #[inline]
-    pub const fn receipt_japanese_yen() -> crate::Icon { super::ALL[1805] }
+    pub const fn receipt_japanese_yen() -> crate::Icon { super::ALL[2145] }
     /// The `receipt-pound-sterling` icon.
     #[inline]
-    pub const fn receipt_pound_sterling() -> crate::Icon { super::ALL[1806] }
+    pub const fn receipt_pound_sterling() -> crate::Icon { super::ALL[2146] }
     /// The `receipt-russian-ruble` icon.
     #[inline]
-    pub const fn receipt_russian_ruble() -> crate::Icon { super::ALL[1807] }
+    pub const fn receipt_russian_ruble() -> crate::Icon { super::ALL[2147] }
     /// The `receipt-swiss-franc` icon.
     #[inline]
-    pub const fn receipt_swiss_franc() -> crate::Icon { super::ALL[1808] }
+    pub const fn receipt_swiss_franc() -> crate::Icon { super::ALL[2148] }
     /// The `receipt-text` icon.
     #[inline]
-    pub const fn receipt_text() -> crate::Icon { super::ALL[1809] }
+    pub const fn receipt_text() -> crate::Icon { super::ALL[2149] }
     /// The `receipt-turkish-lira` icon.
     #[inline]
-    pub const fn receipt_turkish_lira() -> crate::Icon { super::ALL[1810] }
+    pub const fn receipt_turkish_lira() -> crate::Icon { super::ALL[2150] }
     /// The `rectangle-circle` icon.
     #[inline]
-    pub const fn rectangle_circle() -> crate::Icon { super::ALL[1811] }
+    pub const fn rectangle_circle() -> crate::Icon { super::ALL[2151] }
     /// The `rectangle-ellipsis` icon.
     #[inline]
-    pub const fn rectangle_ellipsis() -> crate::Icon { super::ALL[1812] }
+    pub const fn rectangle_ellipsis() -> crate::Icon { super::ALL[2152] }
     /// The `rectangle-goggles` icon.
     #[inline]
-    pub const fn rectangle_goggles() -> crate::Icon { super::ALL[1813] }
+    pub const fn rectangle_goggles() -> crate::Icon { super::ALL[2153] }
     /// The `rectangle-horizontal` icon.
     #[inline]
-    pub const fn rectangle_horizontal() -> crate::Icon { super::ALL[1814] }
+    pub const fn rectangle_horizontal() -> crate::Icon { super::ALL[2154] }
     /// The `rectangle-horizontal-play` icon.
     #[inline]
-    pub const fn rectangle_horizontal_play() -> crate::Icon { super::ALL[1815] }
+    pub const fn rectangle_horizontal_play() -> crate::Icon { super::ALL[2155] }
     /// The `rectangle-horizontal-plus` icon.
     #[inline]
-    pub const fn rectangle_horizontal_plus() -> crate::Icon { super::ALL[1816] }
+    pub const fn rectangle_horizontal_plus() -> crate::Icon { super::ALL[2156] }
     /// The `rectangle-vertical` icon.
     #[inline]
-    pub const fn rectangle_vertical() -> crate::Icon { super::ALL[1817] }
+    pub const fn rectangle_vertical() -> crate::Icon { super::ALL[2157] }
     /// The `recycle` icon.
     #[inline]
-    pub const fn recycle() -> crate::Icon { super::ALL[1818] }
+    pub const fn recycle() -> crate::Icon { super::ALL[2158] }
     /// The `redo` icon.
     #[inline]
-    pub const fn redo() -> crate::Icon { super::ALL[1819] }
+    pub const fn redo() -> crate::Icon { super::ALL[2159] }
     /// The `redo-2` icon.
     #[inline]
-    pub const fn redo_2() -> crate::Icon { super::ALL[1820] }
+    pub const fn redo_2() -> crate::Icon { super::ALL[2160] }
     /// The `redo-dot` icon.
     #[inline]
-    pub const fn redo_dot() -> crate::Icon { super::ALL[1821] }
+    pub const fn redo_dot() -> crate::Icon { super::ALL[2161] }
     /// The `refresh-ccw` icon.
     #[inline]
-    pub const fn refresh_ccw() -> crate::Icon { super::ALL[1822] }
+    pub const fn refresh_ccw() -> crate::Icon { super::ALL[2162] }
     /// The `refresh-ccw-dot` icon.
     #[inline]
-    pub const fn refresh_ccw_dot() -> crate::Icon { super::ALL[1823] }
+    pub const fn refresh_ccw_dot() -> crate::Icon { super::ALL[2163] }
     /// The `refresh-cw` icon.
     #[inline]
-    pub const fn refresh_cw() -> crate::Icon { super::ALL[1824] }
+    pub const fn refresh_cw() -> crate::Icon { super::ALL[2164] }
     /// The `refresh-cw-off` icon.
     #[inline]
-    pub const fn refresh_cw_off() -> crate::Icon { super::ALL[1825] }
+    pub const fn refresh_cw_off() -> crate::Icon { super::ALL[2165] }
     /// The `refrigerator` icon.
     #[inline]
-    pub const fn refrigerator() -> crate::Icon { super::ALL[1826] }
+    pub const fn refrigerator() -> crate::Icon { super::ALL[2166] }
     /// The `regex` icon.
     #[inline]
-    pub const fn regex() -> crate::Icon { super::ALL[1827] }
+    pub const fn regex() -> crate::Icon { super::ALL[2167] }
     /// The `relation-many-to-many` icon.
     #[inline]
-    pub const fn relation_many_to_many() -> crate::Icon { super::ALL[1828] }
+    pub const fn relation_many_to_many() -> crate::Icon { super::ALL[2168] }
     /// The `relation-one-to-many` icon.
     #[inline]
-    pub const fn relation_one_to_many() -> crate::Icon { super::ALL[1829] }
+    pub const fn relation_one_to_many() -> crate::Icon { super::ALL[2169] }
     /// The `relation-one-to-one` icon.
     #[inline]
-    pub const fn relation_one_to_one() -> crate::Icon { super::ALL[1830] }
+    pub const fn relation_one_to_one() -> crate::Icon { super::ALL[2170] }
     /// The `remove-formatting` icon.
     #[inline]
-    pub const fn remove_formatting() -> crate::Icon { super::ALL[1831] }
+    pub const fn remove_formatting() -> crate::Icon { super::ALL[2171] }
     /// The `repeat` icon.
     #[inline]
-    pub const fn repeat() -> crate::Icon { super::ALL[1832] }
+    pub const fn repeat() -> crate::Icon { super::ALL[2172] }
     /// The `repeat-1` icon.
     #[inline]
-    pub const fn repeat_1() -> crate::Icon { super::ALL[1833] }
+    pub const fn repeat_1() -> crate::Icon { super::ALL[2173] }
     /// The `repeat-2` icon.
     #[inline]
-    pub const fn repeat_2() -> crate::Icon { super::ALL[1834] }
+    pub const fn repeat_2() -> crate::Icon { super::ALL[2174] }
     /// The `repeat-off` icon.
     #[inline]
-    pub const fn repeat_off() -> crate::Icon { super::ALL[1835] }
+    pub const fn repeat_off() -> crate::Icon { super::ALL[2175] }
     /// The `replace` icon.
     #[inline]
-    pub const fn replace() -> crate::Icon { super::ALL[1836] }
+    pub const fn replace() -> crate::Icon { super::ALL[2176] }
     /// The `replace-all` icon.
     #[inline]
-    pub const fn replace_all() -> crate::Icon { super::ALL[1837] }
+    pub const fn replace_all() -> crate::Icon { super::ALL[2177] }
     /// The `reply` icon.
     #[inline]
-    pub const fn reply() -> crate::Icon { super::ALL[1838] }
+    pub const fn reply() -> crate::Icon { super::ALL[2178] }
     /// The `reply-all` icon.
     #[inline]
-    pub const fn reply_all() -> crate::Icon { super::ALL[1839] }
+    pub const fn reply_all() -> crate::Icon { super::ALL[2179] }
     /// The `rewind` icon.
     #[inline]
-    pub const fn rewind() -> crate::Icon { super::ALL[1840] }
+    pub const fn rewind() -> crate::Icon { super::ALL[2180] }
     /// The `ribbon` icon.
     #[inline]
-    pub const fn ribbon() -> crate::Icon { super::ALL[1841] }
+    pub const fn ribbon() -> crate::Icon { super::ALL[2181] }
     /// The `rings` icon.
     #[inline]
-    pub const fn rings() -> crate::Icon { super::ALL[1842] }
+    pub const fn rings() -> crate::Icon { super::ALL[2182] }
     /// The `ripple` icon.
     #[inline]
-    pub const fn ripple() -> crate::Icon { super::ALL[1843] }
+    pub const fn ripple() -> crate::Icon { super::ALL[2183] }
     /// The `road` icon.
     #[inline]
-    pub const fn road() -> crate::Icon { super::ALL[1844] }
+    pub const fn road() -> crate::Icon { super::ALL[2184] }
     /// The `robot-arm` icon.
     #[inline]
-    pub const fn robot_arm() -> crate::Icon { super::ALL[1845] }
+    pub const fn robot_arm() -> crate::Icon { super::ALL[2185] }
     /// The `robot-vacuum` icon.
     #[inline]
-    pub const fn robot_vacuum() -> crate::Icon { super::ALL[1846] }
+    pub const fn robot_vacuum() -> crate::Icon { super::ALL[2186] }
     /// The `rocket` icon.
     #[inline]
-    pub const fn rocket() -> crate::Icon { super::ALL[1847] }
+    pub const fn rocket() -> crate::Icon { super::ALL[2187] }
     /// The `rocking-chair` icon.
     #[inline]
-    pub const fn rocking_chair() -> crate::Icon { super::ALL[1848] }
+    pub const fn rocking_chair() -> crate::Icon { super::ALL[2188] }
     /// The `roller-coaster` icon.
     #[inline]
-    pub const fn roller_coaster() -> crate::Icon { super::ALL[1849] }
+    pub const fn roller_coaster() -> crate::Icon { super::ALL[2189] }
     /// The `roller-skating` icon.
     #[inline]
-    pub const fn roller_skating() -> crate::Icon { super::ALL[1850] }
+    pub const fn roller_skating() -> crate::Icon { super::ALL[2190] }
     /// The `rollercoaster` icon.
     #[inline]
-    pub const fn rollercoaster() -> crate::Icon { super::ALL[1851] }
+    pub const fn rollercoaster() -> crate::Icon { super::ALL[2191] }
     /// The `rose` icon.
     #[inline]
-    pub const fn rose() -> crate::Icon { super::ALL[1852] }
+    pub const fn rose() -> crate::Icon { super::ALL[2192] }
     /// The `rotate-3d` icon.
     #[inline]
-    pub const fn rotate_3d() -> crate::Icon { super::ALL[1853] }
+    pub const fn rotate_3d() -> crate::Icon { super::ALL[2193] }
     /// The `rotate-ccw` icon.
     #[inline]
-    pub const fn rotate_ccw() -> crate::Icon { super::ALL[1854] }
+    pub const fn rotate_ccw() -> crate::Icon { super::ALL[2194] }
     /// The `rotate-ccw-clock` icon.
     #[inline]
-    pub const fn rotate_ccw_clock() -> crate::Icon { super::ALL[1855] }
+    pub const fn rotate_ccw_clock() -> crate::Icon { super::ALL[2195] }
     /// The `rotate-ccw-key` icon.
     #[inline]
-    pub const fn rotate_ccw_key() -> crate::Icon { super::ALL[1856] }
+    pub const fn rotate_ccw_key() -> crate::Icon { super::ALL[2196] }
     /// The `rotate-ccw-square` icon.
     #[inline]
-    pub const fn rotate_ccw_square() -> crate::Icon { super::ALL[1857] }
+    pub const fn rotate_ccw_square() -> crate::Icon { super::ALL[2197] }
     /// The `rotate-cw` icon.
     #[inline]
-    pub const fn rotate_cw() -> crate::Icon { super::ALL[1858] }
+    pub const fn rotate_cw() -> crate::Icon { super::ALL[2198] }
     /// The `rotate-cw-clock` icon.
     #[inline]
-    pub const fn rotate_cw_clock() -> crate::Icon { super::ALL[1859] }
+    pub const fn rotate_cw_clock() -> crate::Icon { super::ALL[2199] }
     /// The `rotate-cw-fading-clock` icon.
     #[inline]
-    pub const fn rotate_cw_fading_clock() -> crate::Icon { super::ALL[1860] }
+    pub const fn rotate_cw_fading_clock() -> crate::Icon { super::ALL[2200] }
     /// The `rotate-cw-square` icon.
     #[inline]
-    pub const fn rotate_cw_square() -> crate::Icon { super::ALL[1861] }
+    pub const fn rotate_cw_square() -> crate::Icon { super::ALL[2201] }
     /// The `route` icon.
     #[inline]
-    pub const fn route() -> crate::Icon { super::ALL[1862] }
+    pub const fn route() -> crate::Icon { super::ALL[2202] }
     /// The `route-arrow-right` icon.
     #[inline]
-    pub const fn route_arrow_right() -> crate::Icon { super::ALL[1863] }
+    pub const fn route_arrow_right() -> crate::Icon { super::ALL[2203] }
     /// The `route-off` icon.
     #[inline]
-    pub const fn route_off() -> crate::Icon { super::ALL[1864] }
+    pub const fn route_off() -> crate::Icon { super::ALL[2204] }
     /// The `router` icon.
     #[inline]
-    pub const fn router() -> crate::Icon { super::ALL[1865] }
+    pub const fn router() -> crate::Icon { super::ALL[2205] }
+    /// The `row-insert-bottom` icon.
+    #[inline]
+    pub const fn row_insert_bottom() -> crate::Icon { super::ALL[2206] }
+    /// The `row-insert-top` icon.
+    #[inline]
+    pub const fn row_insert_top() -> crate::Icon { super::ALL[2207] }
+    /// The `row-remove` icon.
+    #[inline]
+    pub const fn row_remove() -> crate::Icon { super::ALL[2208] }
     /// The `rows-2` icon.
     #[inline]
-    pub const fn rows_2() -> crate::Icon { super::ALL[1866] }
+    pub const fn rows_2() -> crate::Icon { super::ALL[2209] }
     /// The `rows-2-plus-bottom` icon.
     #[inline]
-    pub const fn rows_2_plus_bottom() -> crate::Icon { super::ALL[1867] }
+    pub const fn rows_2_plus_bottom() -> crate::Icon { super::ALL[2210] }
     /// The `rows-2-plus-top` icon.
     #[inline]
-    pub const fn rows_2_plus_top() -> crate::Icon { super::ALL[1868] }
+    pub const fn rows_2_plus_top() -> crate::Icon { super::ALL[2211] }
     /// The `rows-3` icon.
     #[inline]
-    pub const fn rows_3() -> crate::Icon { super::ALL[1869] }
+    pub const fn rows_3() -> crate::Icon { super::ALL[2212] }
     /// The `rows-4` icon.
     #[inline]
-    pub const fn rows_4() -> crate::Icon { super::ALL[1870] }
+    pub const fn rows_4() -> crate::Icon { super::ALL[2213] }
     /// The `rss` icon.
     #[inline]
-    pub const fn rss() -> crate::Icon { super::ALL[1871] }
+    pub const fn rss() -> crate::Icon { super::ALL[2214] }
     /// The `rugby` icon.
     #[inline]
-    pub const fn rugby() -> crate::Icon { super::ALL[1872] }
+    pub const fn rugby() -> crate::Icon { super::ALL[2215] }
     /// The `rugby-ball` icon.
     #[inline]
-    pub const fn rugby_ball() -> crate::Icon { super::ALL[1873] }
+    pub const fn rugby_ball() -> crate::Icon { super::ALL[2216] }
     /// The `ruler` icon.
     #[inline]
-    pub const fn ruler() -> crate::Icon { super::ALL[1874] }
+    pub const fn ruler() -> crate::Icon { super::ALL[2217] }
     /// The `ruler-dimension-line` icon.
     #[inline]
-    pub const fn ruler_dimension_line() -> crate::Icon { super::ALL[1875] }
+    pub const fn ruler_dimension_line() -> crate::Icon { super::ALL[2218] }
     /// The `run` icon.
     #[inline]
-    pub const fn run() -> crate::Icon { super::ALL[1876] }
+    pub const fn run() -> crate::Icon { super::ALL[2219] }
     /// The `run-sprint` icon.
     #[inline]
-    pub const fn run_sprint() -> crate::Icon { super::ALL[1877] }
+    pub const fn run_sprint() -> crate::Icon { super::ALL[2220] }
     /// The `russian-ruble` icon.
     #[inline]
-    pub const fn russian_ruble() -> crate::Icon { super::ALL[1878] }
+    pub const fn russian_ruble() -> crate::Icon { super::ALL[2221] }
     /// The `sailboat` icon.
     #[inline]
-    pub const fn sailboat() -> crate::Icon { super::ALL[1879] }
+    pub const fn sailboat() -> crate::Icon { super::ALL[2222] }
     /// The `salad` icon.
     #[inline]
-    pub const fn salad() -> crate::Icon { super::ALL[1880] }
+    pub const fn salad() -> crate::Icon { super::ALL[2223] }
     /// The `salt` icon.
     #[inline]
-    pub const fn salt() -> crate::Icon { super::ALL[1881] }
+    pub const fn salt() -> crate::Icon { super::ALL[2224] }
     /// The `sandwich` icon.
     #[inline]
-    pub const fn sandwich() -> crate::Icon { super::ALL[1882] }
+    pub const fn sandwich() -> crate::Icon { super::ALL[2225] }
     /// The `satellite` icon.
     #[inline]
-    pub const fn satellite() -> crate::Icon { super::ALL[1883] }
+    pub const fn satellite() -> crate::Icon { super::ALL[2226] }
     /// The `satellite-dish` icon.
     #[inline]
-    pub const fn satellite_dish() -> crate::Icon { super::ALL[1884] }
+    pub const fn satellite_dish() -> crate::Icon { super::ALL[2227] }
     /// The `saudi-riyal` icon.
     #[inline]
-    pub const fn saudi_riyal() -> crate::Icon { super::ALL[1885] }
+    pub const fn saudi_riyal() -> crate::Icon { super::ALL[2228] }
     /// The `sausage` icon.
     #[inline]
-    pub const fn sausage() -> crate::Icon { super::ALL[1886] }
+    pub const fn sausage() -> crate::Icon { super::ALL[2229] }
     /// The `save` icon.
     #[inline]
-    pub const fn save() -> crate::Icon { super::ALL[1887] }
+    pub const fn save() -> crate::Icon { super::ALL[2230] }
     /// The `save-all` icon.
     #[inline]
-    pub const fn save_all() -> crate::Icon { super::ALL[1888] }
+    pub const fn save_all() -> crate::Icon { super::ALL[2231] }
     /// The `save-check` icon.
     #[inline]
-    pub const fn save_check() -> crate::Icon { super::ALL[1889] }
+    pub const fn save_check() -> crate::Icon { super::ALL[2232] }
     /// The `save-off` icon.
     #[inline]
-    pub const fn save_off() -> crate::Icon { super::ALL[1890] }
+    pub const fn save_off() -> crate::Icon { super::ALL[2233] }
     /// The `save-pen` icon.
     #[inline]
-    pub const fn save_pen() -> crate::Icon { super::ALL[1891] }
+    pub const fn save_pen() -> crate::Icon { super::ALL[2234] }
     /// The `save-plus` icon.
     #[inline]
-    pub const fn save_plus() -> crate::Icon { super::ALL[1892] }
+    pub const fn save_plus() -> crate::Icon { super::ALL[2235] }
     /// The `scale` icon.
     #[inline]
-    pub const fn scale() -> crate::Icon { super::ALL[1893] }
+    pub const fn scale() -> crate::Icon { super::ALL[2236] }
     /// The `scale-3d` icon.
     #[inline]
-    pub const fn scale_3d() -> crate::Icon { super::ALL[1894] }
+    pub const fn scale_3d() -> crate::Icon { super::ALL[2237] }
     /// The `scaling` icon.
     #[inline]
-    pub const fn scaling() -> crate::Icon { super::ALL[1895] }
+    pub const fn scaling() -> crate::Icon { super::ALL[2238] }
     /// The `scan` icon.
     #[inline]
-    pub const fn scan() -> crate::Icon { super::ALL[1896] }
+    pub const fn scan() -> crate::Icon { super::ALL[2239] }
     /// The `scan-barcode` icon.
     #[inline]
-    pub const fn scan_barcode() -> crate::Icon { super::ALL[1897] }
+    pub const fn scan_barcode() -> crate::Icon { super::ALL[2240] }
     /// The `scan-box` icon.
     #[inline]
-    pub const fn scan_box() -> crate::Icon { super::ALL[1898] }
+    pub const fn scan_box() -> crate::Icon { super::ALL[2241] }
     /// The `scan-eye` icon.
     #[inline]
-    pub const fn scan_eye() -> crate::Icon { super::ALL[1899] }
+    pub const fn scan_eye() -> crate::Icon { super::ALL[2242] }
     /// The `scan-face` icon.
     #[inline]
-    pub const fn scan_face() -> crate::Icon { super::ALL[1900] }
+    pub const fn scan_face() -> crate::Icon { super::ALL[2243] }
     /// The `scan-heart` icon.
     #[inline]
-    pub const fn scan_heart() -> crate::Icon { super::ALL[1901] }
+    pub const fn scan_heart() -> crate::Icon { super::ALL[2244] }
     /// The `scan-line` icon.
     #[inline]
-    pub const fn scan_line() -> crate::Icon { super::ALL[1902] }
+    pub const fn scan_line() -> crate::Icon { super::ALL[2245] }
     /// The `scan-qr-code` icon.
     #[inline]
-    pub const fn scan_qr_code() -> crate::Icon { super::ALL[1903] }
+    pub const fn scan_qr_code() -> crate::Icon { super::ALL[2246] }
     /// The `scan-search` icon.
     #[inline]
-    pub const fn scan_search() -> crate::Icon { super::ALL[1904] }
+    pub const fn scan_search() -> crate::Icon { super::ALL[2247] }
     /// The `scan-square` icon.
     #[inline]
-    pub const fn scan_square() -> crate::Icon { super::ALL[1905] }
+    pub const fn scan_square() -> crate::Icon { super::ALL[2248] }
     /// The `scan-text` icon.
     #[inline]
-    pub const fn scan_text() -> crate::Icon { super::ALL[1906] }
+    pub const fn scan_text() -> crate::Icon { super::ALL[2249] }
     /// The `scan-traces` icon.
     #[inline]
-    pub const fn scan_traces() -> crate::Icon { super::ALL[1907] }
+    pub const fn scan_traces() -> crate::Icon { super::ALL[2250] }
     /// The `schema` icon.
     #[inline]
-    pub const fn schema() -> crate::Icon { super::ALL[1908] }
+    pub const fn schema() -> crate::Icon { super::ALL[2251] }
     /// The `school` icon.
     #[inline]
-    pub const fn school() -> crate::Icon { super::ALL[1909] }
+    pub const fn school() -> crate::Icon { super::ALL[2252] }
     /// The `school-bell` icon.
     #[inline]
-    pub const fn school_bell() -> crate::Icon { super::ALL[1910] }
+    pub const fn school_bell() -> crate::Icon { super::ALL[2253] }
     /// The `scissors` icon.
     #[inline]
-    pub const fn scissors() -> crate::Icon { super::ALL[1911] }
+    pub const fn scissors() -> crate::Icon { super::ALL[2254] }
     /// The `scissors-line-dashed` icon.
     #[inline]
-    pub const fn scissors_line_dashed() -> crate::Icon { super::ALL[1912] }
+    pub const fn scissors_line_dashed() -> crate::Icon { super::ALL[2255] }
     /// The `scooter` icon.
     #[inline]
-    pub const fn scooter() -> crate::Icon { super::ALL[1913] }
+    pub const fn scooter() -> crate::Icon { super::ALL[2256] }
     /// The `scooter-electric` icon.
     #[inline]
-    pub const fn scooter_electric() -> crate::Icon { super::ALL[1914] }
+    pub const fn scooter_electric() -> crate::Icon { super::ALL[2257] }
     /// The `scoreboard` icon.
     #[inline]
-    pub const fn scoreboard() -> crate::Icon { super::ALL[1915] }
+    pub const fn scoreboard() -> crate::Icon { super::ALL[2258] }
     /// The `scratch-blocks` icon.
     #[inline]
-    pub const fn scratch_blocks() -> crate::Icon { super::ALL[1916] }
+    pub const fn scratch_blocks() -> crate::Icon { super::ALL[2259] }
     /// The `screen-share` icon.
     #[inline]
-    pub const fn screen_share() -> crate::Icon { super::ALL[1917] }
+    pub const fn screen_share() -> crate::Icon { super::ALL[2260] }
     /// The `screen-share-off` icon.
     #[inline]
-    pub const fn screen_share_off() -> crate::Icon { super::ALL[1918] }
+    pub const fn screen_share_off() -> crate::Icon { super::ALL[2261] }
+    /// The `screenshot` icon.
+    #[inline]
+    pub const fn screenshot() -> crate::Icon { super::ALL[2262] }
     /// The `screw` icon.
     #[inline]
-    pub const fn screw() -> crate::Icon { super::ALL[1919] }
+    pub const fn screw() -> crate::Icon { super::ALL[2263] }
     /// The `screwdriver` icon.
     #[inline]
-    pub const fn screwdriver() -> crate::Icon { super::ALL[1920] }
+    pub const fn screwdriver() -> crate::Icon { super::ALL[2264] }
     /// The `scroll` icon.
     #[inline]
-    pub const fn scroll() -> crate::Icon { super::ALL[1921] }
+    pub const fn scroll() -> crate::Icon { super::ALL[2265] }
     /// The `scroll-text` icon.
     #[inline]
-    pub const fn scroll_text() -> crate::Icon { super::ALL[1922] }
+    pub const fn scroll_text() -> crate::Icon { super::ALL[2266] }
     /// The `scuba-diving` icon.
     #[inline]
-    pub const fn scuba_diving() -> crate::Icon { super::ALL[1923] }
+    pub const fn scuba_diving() -> crate::Icon { super::ALL[2267] }
     /// The `scuba-diving-tank` icon.
     #[inline]
-    pub const fn scuba_diving_tank() -> crate::Icon { super::ALL[1924] }
+    pub const fn scuba_diving_tank() -> crate::Icon { super::ALL[2268] }
     /// The `scuba-mask` icon.
     #[inline]
-    pub const fn scuba_mask() -> crate::Icon { super::ALL[1925] }
+    pub const fn scuba_mask() -> crate::Icon { super::ALL[2269] }
     /// The `sdk` icon.
     #[inline]
-    pub const fn sdk() -> crate::Icon { super::ALL[1926] }
+    pub const fn sdk() -> crate::Icon { super::ALL[2270] }
     /// The `search` icon.
     #[inline]
-    pub const fn search() -> crate::Icon { super::ALL[1927] }
+    pub const fn search() -> crate::Icon { super::ALL[2271] }
     /// The `search-check` icon.
     #[inline]
-    pub const fn search_check() -> crate::Icon { super::ALL[1928] }
+    pub const fn search_check() -> crate::Icon { super::ALL[2272] }
     /// The `search-code` icon.
     #[inline]
-    pub const fn search_code() -> crate::Icon { super::ALL[1929] }
+    pub const fn search_code() -> crate::Icon { super::ALL[2273] }
     /// The `search-exclamation-point` icon.
     #[inline]
-    pub const fn search_exclamation_point() -> crate::Icon { super::ALL[1930] }
+    pub const fn search_exclamation_point() -> crate::Icon { super::ALL[2274] }
     /// The `search-slash` icon.
     #[inline]
-    pub const fn search_slash() -> crate::Icon { super::ALL[1931] }
+    pub const fn search_slash() -> crate::Icon { super::ALL[2275] }
     /// The `search-x` icon.
     #[inline]
-    pub const fn search_x() -> crate::Icon { super::ALL[1932] }
+    pub const fn search_x() -> crate::Icon { super::ALL[2276] }
     /// The `section` icon.
     #[inline]
-    pub const fn section() -> crate::Icon { super::ALL[1933] }
+    pub const fn section() -> crate::Icon { super::ALL[2277] }
     /// The `seedling` icon.
     #[inline]
-    pub const fn seedling() -> crate::Icon { super::ALL[1934] }
+    pub const fn seedling() -> crate::Icon { super::ALL[2278] }
     /// The `segway` icon.
     #[inline]
-    pub const fn segway() -> crate::Icon { super::ALL[1935] }
+    pub const fn segway() -> crate::Icon { super::ALL[2279] }
     /// The `semi-trailer` icon.
     #[inline]
-    pub const fn semi_trailer() -> crate::Icon { super::ALL[1936] }
+    pub const fn semi_trailer() -> crate::Icon { super::ALL[2280] }
     /// The `send` icon.
     #[inline]
-    pub const fn send() -> crate::Icon { super::ALL[1937] }
+    pub const fn send() -> crate::Icon { super::ALL[2281] }
     /// The `send-horizontal` icon.
     #[inline]
-    pub const fn send_horizontal() -> crate::Icon { super::ALL[1938] }
+    pub const fn send_horizontal() -> crate::Icon { super::ALL[2282] }
     /// The `send-to-back` icon.
     #[inline]
-    pub const fn send_to_back() -> crate::Icon { super::ALL[1939] }
+    pub const fn send_to_back() -> crate::Icon { super::ALL[2283] }
     /// The `seo` icon.
     #[inline]
-    pub const fn seo() -> crate::Icon { super::ALL[1940] }
+    pub const fn seo() -> crate::Icon { super::ALL[2284] }
     /// The `separator-horizontal` icon.
     #[inline]
-    pub const fn separator_horizontal() -> crate::Icon { super::ALL[1941] }
+    pub const fn separator_horizontal() -> crate::Icon { super::ALL[2285] }
     /// The `separator-vertical` icon.
     #[inline]
-    pub const fn separator_vertical() -> crate::Icon { super::ALL[1942] }
+    pub const fn separator_vertical() -> crate::Icon { super::ALL[2286] }
     /// The `server` icon.
     #[inline]
-    pub const fn server() -> crate::Icon { super::ALL[1943] }
+    pub const fn server() -> crate::Icon { super::ALL[2287] }
     /// The `server-cog` icon.
     #[inline]
-    pub const fn server_cog() -> crate::Icon { super::ALL[1944] }
+    pub const fn server_cog() -> crate::Icon { super::ALL[2288] }
     /// The `server-crash` icon.
     #[inline]
-    pub const fn server_crash() -> crate::Icon { super::ALL[1945] }
+    pub const fn server_crash() -> crate::Icon { super::ALL[2289] }
     /// The `server-nas` icon.
     #[inline]
-    pub const fn server_nas() -> crate::Icon { super::ALL[1946] }
+    pub const fn server_nas() -> crate::Icon { super::ALL[2290] }
     /// The `server-off` icon.
     #[inline]
-    pub const fn server_off() -> crate::Icon { super::ALL[1947] }
+    pub const fn server_off() -> crate::Icon { super::ALL[2291] }
     /// The `server-plus` icon.
     #[inline]
-    pub const fn server_plus() -> crate::Icon { super::ALL[1948] }
+    pub const fn server_plus() -> crate::Icon { super::ALL[2292] }
     /// The `serverless` icon.
     #[inline]
-    pub const fn serverless() -> crate::Icon { super::ALL[1949] }
+    pub const fn serverless() -> crate::Icon { super::ALL[2293] }
     /// The `settings` icon.
     #[inline]
-    pub const fn settings() -> crate::Icon { super::ALL[1950] }
+    pub const fn settings() -> crate::Icon { super::ALL[2294] }
     /// The `settings-2` icon.
     #[inline]
-    pub const fn settings_2() -> crate::Icon { super::ALL[1951] }
+    pub const fn settings_2() -> crate::Icon { super::ALL[2295] }
+    /// The `shadow` icon.
+    #[inline]
+    pub const fn shadow() -> crate::Icon { super::ALL[2296] }
     /// The `shapes` icon.
     #[inline]
-    pub const fn shapes() -> crate::Icon { super::ALL[1952] }
+    pub const fn shapes() -> crate::Icon { super::ALL[2297] }
     /// The `share` icon.
     #[inline]
-    pub const fn share() -> crate::Icon { super::ALL[1953] }
+    pub const fn share() -> crate::Icon { super::ALL[2298] }
     /// The `share-2` icon.
     #[inline]
-    pub const fn share_2() -> crate::Icon { super::ALL[1954] }
+    pub const fn share_2() -> crate::Icon { super::ALL[2299] }
     /// The `sheet` icon.
     #[inline]
-    pub const fn sheet() -> crate::Icon { super::ALL[1955] }
+    pub const fn sheet() -> crate::Icon { super::ALL[2300] }
     /// The `shell` icon.
     #[inline]
-    pub const fn shell() -> crate::Icon { super::ALL[1956] }
+    pub const fn shell() -> crate::Icon { super::ALL[2301] }
     /// The `shelving-unit` icon.
     #[inline]
-    pub const fn shelving_unit() -> crate::Icon { super::ALL[1957] }
+    pub const fn shelving_unit() -> crate::Icon { super::ALL[2302] }
     /// The `shield` icon.
     #[inline]
-    pub const fn shield() -> crate::Icon { super::ALL[1958] }
+    pub const fn shield() -> crate::Icon { super::ALL[2303] }
     /// The `shield-ban` icon.
     #[inline]
-    pub const fn shield_ban() -> crate::Icon { super::ALL[1959] }
+    pub const fn shield_ban() -> crate::Icon { super::ALL[2304] }
     /// The `shield-check` icon.
     #[inline]
-    pub const fn shield_check() -> crate::Icon { super::ALL[1960] }
+    pub const fn shield_check() -> crate::Icon { super::ALL[2305] }
     /// The `shield-cog` icon.
     #[inline]
-    pub const fn shield_cog() -> crate::Icon { super::ALL[1961] }
+    pub const fn shield_cog() -> crate::Icon { super::ALL[2306] }
     /// The `shield-cog-corner` icon.
     #[inline]
-    pub const fn shield_cog_corner() -> crate::Icon { super::ALL[1962] }
+    pub const fn shield_cog_corner() -> crate::Icon { super::ALL[2307] }
     /// The `shield-ellipsis` icon.
     #[inline]
-    pub const fn shield_ellipsis() -> crate::Icon { super::ALL[1963] }
+    pub const fn shield_ellipsis() -> crate::Icon { super::ALL[2308] }
     /// The `shield-exclamation-point` icon.
     #[inline]
-    pub const fn shield_exclamation_point() -> crate::Icon { super::ALL[1964] }
+    pub const fn shield_exclamation_point() -> crate::Icon { super::ALL[2309] }
     /// The `shield-filled` icon.
     #[inline]
-    pub const fn shield_filled() -> crate::Icon { super::ALL[1965] }
+    pub const fn shield_filled() -> crate::Icon { super::ALL[2310] }
     /// The `shield-half` icon.
     #[inline]
-    pub const fn shield_half() -> crate::Icon { super::ALL[1966] }
+    pub const fn shield_half() -> crate::Icon { super::ALL[2311] }
     /// The `shield-house` icon.
     #[inline]
-    pub const fn shield_house() -> crate::Icon { super::ALL[1967] }
+    pub const fn shield_house() -> crate::Icon { super::ALL[2312] }
     /// The `shield-keyhole` icon.
     #[inline]
-    pub const fn shield_keyhole() -> crate::Icon { super::ALL[1968] }
+    pub const fn shield_keyhole() -> crate::Icon { super::ALL[2313] }
     /// The `shield-lock` icon.
     #[inline]
-    pub const fn shield_lock() -> crate::Icon { super::ALL[1969] }
+    pub const fn shield_lock() -> crate::Icon { super::ALL[2314] }
     /// The `shield-minus` icon.
     #[inline]
-    pub const fn shield_minus() -> crate::Icon { super::ALL[1970] }
+    pub const fn shield_minus() -> crate::Icon { super::ALL[2315] }
     /// The `shield-off` icon.
     #[inline]
-    pub const fn shield_off() -> crate::Icon { super::ALL[1971] }
+    pub const fn shield_off() -> crate::Icon { super::ALL[2316] }
     /// The `shield-plus` icon.
     #[inline]
-    pub const fn shield_plus() -> crate::Icon { super::ALL[1972] }
+    pub const fn shield_plus() -> crate::Icon { super::ALL[2317] }
     /// The `shield-question-mark` icon.
     #[inline]
-    pub const fn shield_question_mark() -> crate::Icon { super::ALL[1973] }
+    pub const fn shield_question_mark() -> crate::Icon { super::ALL[2318] }
     /// The `shield-user` icon.
     #[inline]
-    pub const fn shield_user() -> crate::Icon { super::ALL[1974] }
+    pub const fn shield_user() -> crate::Icon { super::ALL[2319] }
     /// The `shield-x` icon.
     #[inline]
-    pub const fn shield_x() -> crate::Icon { super::ALL[1975] }
+    pub const fn shield_x() -> crate::Icon { super::ALL[2320] }
     /// The `ship` icon.
     #[inline]
-    pub const fn ship() -> crate::Icon { super::ALL[1976] }
+    pub const fn ship() -> crate::Icon { super::ALL[2321] }
     /// The `ship-cargo` icon.
     #[inline]
-    pub const fn ship_cargo() -> crate::Icon { super::ALL[1977] }
+    pub const fn ship_cargo() -> crate::Icon { super::ALL[2322] }
     /// The `ship-wheel` icon.
     #[inline]
-    pub const fn ship_wheel() -> crate::Icon { super::ALL[1978] }
+    pub const fn ship_wheel() -> crate::Icon { super::ALL[2323] }
     /// The `shirt` icon.
     #[inline]
-    pub const fn shirt() -> crate::Icon { super::ALL[1979] }
+    pub const fn shirt() -> crate::Icon { super::ALL[2324] }
     /// The `shopping-bag` icon.
     #[inline]
-    pub const fn shopping_bag() -> crate::Icon { super::ALL[1980] }
+    pub const fn shopping_bag() -> crate::Icon { super::ALL[2325] }
     /// The `shopping-basket` icon.
     #[inline]
-    pub const fn shopping_basket() -> crate::Icon { super::ALL[1981] }
+    pub const fn shopping_basket() -> crate::Icon { super::ALL[2326] }
     /// The `shopping-cart` icon.
     #[inline]
-    pub const fn shopping_cart() -> crate::Icon { super::ALL[1982] }
+    pub const fn shopping_cart() -> crate::Icon { super::ALL[2327] }
     /// The `shopping-cart-minus` icon.
     #[inline]
-    pub const fn shopping_cart_minus() -> crate::Icon { super::ALL[1983] }
+    pub const fn shopping_cart_minus() -> crate::Icon { super::ALL[2328] }
     /// The `shopping-cart-plus` icon.
     #[inline]
-    pub const fn shopping_cart_plus() -> crate::Icon { super::ALL[1984] }
+    pub const fn shopping_cart_plus() -> crate::Icon { super::ALL[2329] }
     /// The `shovel` icon.
     #[inline]
-    pub const fn shovel() -> crate::Icon { super::ALL[1985] }
+    pub const fn shovel() -> crate::Icon { super::ALL[2330] }
     /// The `shower-head` icon.
     #[inline]
-    pub const fn shower_head() -> crate::Icon { super::ALL[1986] }
+    pub const fn shower_head() -> crate::Icon { super::ALL[2331] }
     /// The `shredder` icon.
     #[inline]
-    pub const fn shredder() -> crate::Icon { super::ALL[1987] }
+    pub const fn shredder() -> crate::Icon { super::ALL[2332] }
     /// The `shrimp` icon.
     #[inline]
-    pub const fn shrimp() -> crate::Icon { super::ALL[1988] }
+    pub const fn shrimp() -> crate::Icon { super::ALL[2333] }
     /// The `shrimp-off` icon.
     #[inline]
-    pub const fn shrimp_off() -> crate::Icon { super::ALL[1989] }
+    pub const fn shrimp_off() -> crate::Icon { super::ALL[2334] }
     /// The `shrink` icon.
     #[inline]
-    pub const fn shrink() -> crate::Icon { super::ALL[1990] }
+    pub const fn shrink() -> crate::Icon { super::ALL[2335] }
     /// The `shrub` icon.
     #[inline]
-    pub const fn shrub() -> crate::Icon { super::ALL[1991] }
+    pub const fn shrub() -> crate::Icon { super::ALL[2336] }
     /// The `shuffle` icon.
     #[inline]
-    pub const fn shuffle() -> crate::Icon { super::ALL[1992] }
+    pub const fn shuffle() -> crate::Icon { super::ALL[2337] }
     /// The `sigma` icon.
     #[inline]
-    pub const fn sigma() -> crate::Icon { super::ALL[1993] }
+    pub const fn sigma() -> crate::Icon { super::ALL[2338] }
     /// The `signal` icon.
     #[inline]
-    pub const fn signal() -> crate::Icon { super::ALL[1994] }
+    pub const fn signal() -> crate::Icon { super::ALL[2339] }
     /// The `signal-high` icon.
     #[inline]
-    pub const fn signal_high() -> crate::Icon { super::ALL[1995] }
+    pub const fn signal_high() -> crate::Icon { super::ALL[2340] }
     /// The `signal-low` icon.
     #[inline]
-    pub const fn signal_low() -> crate::Icon { super::ALL[1996] }
+    pub const fn signal_low() -> crate::Icon { super::ALL[2341] }
     /// The `signal-medium` icon.
     #[inline]
-    pub const fn signal_medium() -> crate::Icon { super::ALL[1997] }
+    pub const fn signal_medium() -> crate::Icon { super::ALL[2342] }
     /// The `signal-zero` icon.
     #[inline]
-    pub const fn signal_zero() -> crate::Icon { super::ALL[1998] }
+    pub const fn signal_zero() -> crate::Icon { super::ALL[2343] }
     /// The `signature` icon.
     #[inline]
-    pub const fn signature() -> crate::Icon { super::ALL[1999] }
+    pub const fn signature() -> crate::Icon { super::ALL[2344] }
     /// The `signpost` icon.
     #[inline]
-    pub const fn signpost() -> crate::Icon { super::ALL[2000] }
+    pub const fn signpost() -> crate::Icon { super::ALL[2345] }
     /// The `signpost-big` icon.
     #[inline]
-    pub const fn signpost_big() -> crate::Icon { super::ALL[2001] }
+    pub const fn signpost_big() -> crate::Icon { super::ALL[2346] }
     /// The `siren` icon.
     #[inline]
-    pub const fn siren() -> crate::Icon { super::ALL[2002] }
+    pub const fn siren() -> crate::Icon { super::ALL[2347] }
     /// The `siren-off` icon.
     #[inline]
-    pub const fn siren_off() -> crate::Icon { super::ALL[2003] }
+    pub const fn siren_off() -> crate::Icon { super::ALL[2348] }
     /// The `sitemap` icon.
     #[inline]
-    pub const fn sitemap() -> crate::Icon { super::ALL[2004] }
+    pub const fn sitemap() -> crate::Icon { super::ALL[2349] }
     /// The `sixteenth-notes` icon.
     #[inline]
-    pub const fn sixteenth_notes() -> crate::Icon { super::ALL[2005] }
+    pub const fn sixteenth_notes() -> crate::Icon { super::ALL[2350] }
     /// The `skateboard` icon.
     #[inline]
-    pub const fn skateboard() -> crate::Icon { super::ALL[2006] }
+    pub const fn skateboard() -> crate::Icon { super::ALL[2351] }
     /// The `skateboarding` icon.
     #[inline]
-    pub const fn skateboarding() -> crate::Icon { super::ALL[2007] }
+    pub const fn skateboarding() -> crate::Icon { super::ALL[2352] }
     /// The `ski-jumping` icon.
     #[inline]
-    pub const fn ski_jumping() -> crate::Icon { super::ALL[2008] }
+    pub const fn ski_jumping() -> crate::Icon { super::ALL[2353] }
     /// The `skip-back` icon.
     #[inline]
-    pub const fn skip_back() -> crate::Icon { super::ALL[2009] }
+    pub const fn skip_back() -> crate::Icon { super::ALL[2354] }
     /// The `skip-forward` icon.
     #[inline]
-    pub const fn skip_forward() -> crate::Icon { super::ALL[2010] }
+    pub const fn skip_forward() -> crate::Icon { super::ALL[2355] }
     /// The `skull` icon.
     #[inline]
-    pub const fn skull() -> crate::Icon { super::ALL[2011] }
+    pub const fn skull() -> crate::Icon { super::ALL[2356] }
     /// The `slack` icon.
     #[inline]
-    pub const fn slack() -> crate::Icon { super::ALL[2012] }
+    pub const fn slack() -> crate::Icon { super::ALL[2357] }
     /// The `slash` icon.
     #[inline]
-    pub const fn slash() -> crate::Icon { super::ALL[2013] }
+    pub const fn slash() -> crate::Icon { super::ALL[2358] }
     /// The `sleigh` icon.
     #[inline]
-    pub const fn sleigh() -> crate::Icon { super::ALL[2014] }
+    pub const fn sleigh() -> crate::Icon { super::ALL[2359] }
     /// The `slice` icon.
     #[inline]
-    pub const fn slice() -> crate::Icon { super::ALL[2015] }
+    pub const fn slice() -> crate::Icon { super::ALL[2360] }
     /// The `sliders-horizontal` icon.
     #[inline]
-    pub const fn sliders_horizontal() -> crate::Icon { super::ALL[2016] }
+    pub const fn sliders_horizontal() -> crate::Icon { super::ALL[2361] }
     /// The `sliders-vertical` icon.
     #[inline]
-    pub const fn sliders_vertical() -> crate::Icon { super::ALL[2017] }
+    pub const fn sliders_vertical() -> crate::Icon { super::ALL[2362] }
     /// The `smart-home` icon.
     #[inline]
-    pub const fn smart_home() -> crate::Icon { super::ALL[2018] }
+    pub const fn smart_home() -> crate::Icon { super::ALL[2363] }
     /// The `smartphone` icon.
     #[inline]
-    pub const fn smartphone() -> crate::Icon { super::ALL[2019] }
+    pub const fn smartphone() -> crate::Icon { super::ALL[2364] }
     /// The `smartphone-charging` icon.
     #[inline]
-    pub const fn smartphone_charging() -> crate::Icon { super::ALL[2020] }
+    pub const fn smartphone_charging() -> crate::Icon { super::ALL[2365] }
     /// The `smartphone-nfc` icon.
     #[inline]
-    pub const fn smartphone_nfc() -> crate::Icon { super::ALL[2021] }
+    pub const fn smartphone_nfc() -> crate::Icon { super::ALL[2366] }
     /// The `smartphone-user-round` icon.
     #[inline]
-    pub const fn smartphone_user_round() -> crate::Icon { super::ALL[2022] }
+    pub const fn smartphone_user_round() -> crate::Icon { super::ALL[2367] }
     /// The `smoking-no` icon.
     #[inline]
-    pub const fn smoking_no() -> crate::Icon { super::ALL[2023] }
+    pub const fn smoking_no() -> crate::Icon { super::ALL[2368] }
     /// The `snail` icon.
     #[inline]
-    pub const fn snail() -> crate::Icon { super::ALL[2024] }
+    pub const fn snail() -> crate::Icon { super::ALL[2369] }
     /// The `snowboarding` icon.
     #[inline]
-    pub const fn snowboarding() -> crate::Icon { super::ALL[2025] }
+    pub const fn snowboarding() -> crate::Icon { super::ALL[2370] }
     /// The `snowflake` icon.
     #[inline]
-    pub const fn snowflake() -> crate::Icon { super::ALL[2026] }
+    pub const fn snowflake() -> crate::Icon { super::ALL[2371] }
     /// The `snowflake-sun` icon.
     #[inline]
-    pub const fn snowflake_sun() -> crate::Icon { super::ALL[2027] }
+    pub const fn snowflake_sun() -> crate::Icon { super::ALL[2372] }
     /// The `snowman` icon.
     #[inline]
-    pub const fn snowman() -> crate::Icon { super::ALL[2028] }
+    pub const fn snowman() -> crate::Icon { super::ALL[2373] }
     /// The `soap-dispenser-droplet` icon.
     #[inline]
-    pub const fn soap_dispenser_droplet() -> crate::Icon { super::ALL[2029] }
+    pub const fn soap_dispenser_droplet() -> crate::Icon { super::ALL[2374] }
     /// The `soccer-field` icon.
     #[inline]
-    pub const fn soccer_field() -> crate::Icon { super::ALL[2030] }
+    pub const fn soccer_field() -> crate::Icon { super::ALL[2375] }
     /// The `sofa` icon.
     #[inline]
-    pub const fn sofa() -> crate::Icon { super::ALL[2031] }
+    pub const fn sofa() -> crate::Icon { super::ALL[2376] }
     /// The `solar-panel` icon.
     #[inline]
-    pub const fn solar_panel() -> crate::Icon { super::ALL[2032] }
+    pub const fn solar_panel() -> crate::Icon { super::ALL[2377] }
     /// The `soup` icon.
     #[inline]
-    pub const fn soup() -> crate::Icon { super::ALL[2033] }
+    pub const fn soup() -> crate::Icon { super::ALL[2378] }
     /// The `source-code` icon.
     #[inline]
-    pub const fn source_code() -> crate::Icon { super::ALL[2034] }
+    pub const fn source_code() -> crate::Icon { super::ALL[2379] }
     /// The `space` icon.
     #[inline]
-    pub const fn space() -> crate::Icon { super::ALL[2035] }
+    pub const fn space() -> crate::Icon { super::ALL[2380] }
     /// The `spade` icon.
     #[inline]
-    pub const fn spade() -> crate::Icon { super::ALL[2036] }
+    pub const fn spade() -> crate::Icon { super::ALL[2381] }
     /// The `sparkle` icon.
     #[inline]
-    pub const fn sparkle() -> crate::Icon { super::ALL[2037] }
+    pub const fn sparkle() -> crate::Icon { super::ALL[2382] }
     /// The `sparkles` icon.
     #[inline]
-    pub const fn sparkles() -> crate::Icon { super::ALL[2038] }
+    pub const fn sparkles() -> crate::Icon { super::ALL[2383] }
     /// The `speaker` icon.
     #[inline]
-    pub const fn speaker() -> crate::Icon { super::ALL[2039] }
+    pub const fn speaker() -> crate::Icon { super::ALL[2384] }
     /// The `speech` icon.
     #[inline]
-    pub const fn speech() -> crate::Icon { super::ALL[2040] }
+    pub const fn speech() -> crate::Icon { super::ALL[2385] }
     /// The `speedboat` icon.
     #[inline]
-    pub const fn speedboat() -> crate::Icon { super::ALL[2041] }
+    pub const fn speedboat() -> crate::Icon { super::ALL[2386] }
     /// The `spell-check` icon.
     #[inline]
-    pub const fn spell_check() -> crate::Icon { super::ALL[2042] }
+    pub const fn spell_check() -> crate::Icon { super::ALL[2387] }
     /// The `spell-check-2` icon.
     #[inline]
-    pub const fn spell_check_2() -> crate::Icon { super::ALL[2043] }
+    pub const fn spell_check_2() -> crate::Icon { super::ALL[2388] }
     /// The `spider` icon.
     #[inline]
-    pub const fn spider() -> crate::Icon { super::ALL[2044] }
+    pub const fn spider() -> crate::Icon { super::ALL[2389] }
     /// The `spline` icon.
     #[inline]
-    pub const fn spline() -> crate::Icon { super::ALL[2045] }
+    pub const fn spline() -> crate::Icon { super::ALL[2390] }
     /// The `spline-pointer` icon.
     #[inline]
-    pub const fn spline_pointer() -> crate::Icon { super::ALL[2046] }
+    pub const fn spline_pointer() -> crate::Icon { super::ALL[2391] }
     /// The `split` icon.
     #[inline]
-    pub const fn split() -> crate::Icon { super::ALL[2047] }
+    pub const fn split() -> crate::Icon { super::ALL[2392] }
     /// The `spool` icon.
     #[inline]
-    pub const fn spool() -> crate::Icon { super::ALL[2048] }
+    pub const fn spool() -> crate::Icon { super::ALL[2393] }
     /// The `sport-billiard` icon.
     #[inline]
-    pub const fn sport_billiard() -> crate::Icon { super::ALL[2049] }
+    pub const fn sport_billiard() -> crate::Icon { super::ALL[2394] }
     /// The `sport-shoe` icon.
     #[inline]
-    pub const fn sport_shoe() -> crate::Icon { super::ALL[2050] }
+    pub const fn sport_shoe() -> crate::Icon { super::ALL[2395] }
     /// The `spotlight` icon.
     #[inline]
-    pub const fn spotlight() -> crate::Icon { super::ALL[2051] }
+    pub const fn spotlight() -> crate::Icon { super::ALL[2396] }
     /// The `spray-can` icon.
     #[inline]
-    pub const fn spray_can() -> crate::Icon { super::ALL[2052] }
+    pub const fn spray_can() -> crate::Icon { super::ALL[2397] }
     /// The `sprout` icon.
     #[inline]
-    pub const fn sprout() -> crate::Icon { super::ALL[2053] }
+    pub const fn sprout() -> crate::Icon { super::ALL[2398] }
     /// The `square` icon.
     #[inline]
-    pub const fn square() -> crate::Icon { super::ALL[2054] }
+    pub const fn square() -> crate::Icon { super::ALL[2399] }
     /// The `square-activity` icon.
     #[inline]
-    pub const fn square_activity() -> crate::Icon { super::ALL[2055] }
+    pub const fn square_activity() -> crate::Icon { super::ALL[2400] }
     /// The `square-arrow-down` icon.
     #[inline]
-    pub const fn square_arrow_down() -> crate::Icon { super::ALL[2056] }
+    pub const fn square_arrow_down() -> crate::Icon { super::ALL[2401] }
     /// The `square-arrow-down-enter` icon.
     #[inline]
-    pub const fn square_arrow_down_enter() -> crate::Icon { super::ALL[2057] }
+    pub const fn square_arrow_down_enter() -> crate::Icon { super::ALL[2402] }
     /// The `square-arrow-down-exit` icon.
     #[inline]
-    pub const fn square_arrow_down_exit() -> crate::Icon { super::ALL[2058] }
+    pub const fn square_arrow_down_exit() -> crate::Icon { super::ALL[2403] }
     /// The `square-arrow-down-left` icon.
     #[inline]
-    pub const fn square_arrow_down_left() -> crate::Icon { super::ALL[2059] }
+    pub const fn square_arrow_down_left() -> crate::Icon { super::ALL[2404] }
     /// The `square-arrow-down-left-enter` icon.
     #[inline]
-    pub const fn square_arrow_down_left_enter() -> crate::Icon { super::ALL[2060] }
+    pub const fn square_arrow_down_left_enter() -> crate::Icon { super::ALL[2405] }
     /// The `square-arrow-down-left-exit` icon.
     #[inline]
-    pub const fn square_arrow_down_left_exit() -> crate::Icon { super::ALL[2061] }
+    pub const fn square_arrow_down_left_exit() -> crate::Icon { super::ALL[2406] }
     /// The `square-arrow-down-right` icon.
     #[inline]
-    pub const fn square_arrow_down_right() -> crate::Icon { super::ALL[2062] }
+    pub const fn square_arrow_down_right() -> crate::Icon { super::ALL[2407] }
     /// The `square-arrow-down-right-enter` icon.
     #[inline]
-    pub const fn square_arrow_down_right_enter() -> crate::Icon { super::ALL[2063] }
+    pub const fn square_arrow_down_right_enter() -> crate::Icon { super::ALL[2408] }
     /// The `square-arrow-down-right-exit` icon.
     #[inline]
-    pub const fn square_arrow_down_right_exit() -> crate::Icon { super::ALL[2064] }
+    pub const fn square_arrow_down_right_exit() -> crate::Icon { super::ALL[2409] }
     /// The `square-arrow-left` icon.
     #[inline]
-    pub const fn square_arrow_left() -> crate::Icon { super::ALL[2065] }
+    pub const fn square_arrow_left() -> crate::Icon { super::ALL[2410] }
     /// The `square-arrow-left-enter` icon.
     #[inline]
-    pub const fn square_arrow_left_enter() -> crate::Icon { super::ALL[2066] }
+    pub const fn square_arrow_left_enter() -> crate::Icon { super::ALL[2411] }
     /// The `square-arrow-left-exit` icon.
     #[inline]
-    pub const fn square_arrow_left_exit() -> crate::Icon { super::ALL[2067] }
+    pub const fn square_arrow_left_exit() -> crate::Icon { super::ALL[2412] }
     /// The `square-arrow-right` icon.
     #[inline]
-    pub const fn square_arrow_right() -> crate::Icon { super::ALL[2068] }
+    pub const fn square_arrow_right() -> crate::Icon { super::ALL[2413] }
     /// The `square-arrow-right-enter` icon.
     #[inline]
-    pub const fn square_arrow_right_enter() -> crate::Icon { super::ALL[2069] }
+    pub const fn square_arrow_right_enter() -> crate::Icon { super::ALL[2414] }
     /// The `square-arrow-right-exit` icon.
     #[inline]
-    pub const fn square_arrow_right_exit() -> crate::Icon { super::ALL[2070] }
+    pub const fn square_arrow_right_exit() -> crate::Icon { super::ALL[2415] }
     /// The `square-arrow-up` icon.
     #[inline]
-    pub const fn square_arrow_up() -> crate::Icon { super::ALL[2071] }
+    pub const fn square_arrow_up() -> crate::Icon { super::ALL[2416] }
     /// The `square-arrow-up-enter` icon.
     #[inline]
-    pub const fn square_arrow_up_enter() -> crate::Icon { super::ALL[2072] }
+    pub const fn square_arrow_up_enter() -> crate::Icon { super::ALL[2417] }
     /// The `square-arrow-up-exit` icon.
     #[inline]
-    pub const fn square_arrow_up_exit() -> crate::Icon { super::ALL[2073] }
+    pub const fn square_arrow_up_exit() -> crate::Icon { super::ALL[2418] }
     /// The `square-arrow-up-left` icon.
     #[inline]
-    pub const fn square_arrow_up_left() -> crate::Icon { super::ALL[2074] }
+    pub const fn square_arrow_up_left() -> crate::Icon { super::ALL[2419] }
     /// The `square-arrow-up-left-enter` icon.
     #[inline]
-    pub const fn square_arrow_up_left_enter() -> crate::Icon { super::ALL[2075] }
+    pub const fn square_arrow_up_left_enter() -> crate::Icon { super::ALL[2420] }
     /// The `square-arrow-up-left-exit` icon.
     #[inline]
-    pub const fn square_arrow_up_left_exit() -> crate::Icon { super::ALL[2076] }
+    pub const fn square_arrow_up_left_exit() -> crate::Icon { super::ALL[2421] }
     /// The `square-arrow-up-right` icon.
     #[inline]
-    pub const fn square_arrow_up_right() -> crate::Icon { super::ALL[2077] }
+    pub const fn square_arrow_up_right() -> crate::Icon { super::ALL[2422] }
     /// The `square-arrow-up-right-enter` icon.
     #[inline]
-    pub const fn square_arrow_up_right_enter() -> crate::Icon { super::ALL[2078] }
+    pub const fn square_arrow_up_right_enter() -> crate::Icon { super::ALL[2423] }
     /// The `square-arrow-up-right-exit` icon.
     #[inline]
-    pub const fn square_arrow_up_right_exit() -> crate::Icon { super::ALL[2079] }
+    pub const fn square_arrow_up_right_exit() -> crate::Icon { super::ALL[2424] }
     /// The `square-asterisk` icon.
     #[inline]
-    pub const fn square_asterisk() -> crate::Icon { super::ALL[2080] }
+    pub const fn square_asterisk() -> crate::Icon { super::ALL[2425] }
     /// The `square-axis-dashed-horizontal` icon.
     #[inline]
-    pub const fn square_axis_dashed_horizontal() -> crate::Icon { super::ALL[2081] }
+    pub const fn square_axis_dashed_horizontal() -> crate::Icon { super::ALL[2426] }
     /// The `square-axis-dashed-vertical` icon.
     #[inline]
-    pub const fn square_axis_dashed_vertical() -> crate::Icon { super::ALL[2082] }
+    pub const fn square_axis_dashed_vertical() -> crate::Icon { super::ALL[2427] }
     /// The `square-axis-horizontal` icon.
     #[inline]
-    pub const fn square_axis_horizontal() -> crate::Icon { super::ALL[2083] }
+    pub const fn square_axis_horizontal() -> crate::Icon { super::ALL[2428] }
     /// The `square-axis-vertical` icon.
     #[inline]
-    pub const fn square_axis_vertical() -> crate::Icon { super::ALL[2084] }
+    pub const fn square_axis_vertical() -> crate::Icon { super::ALL[2429] }
     /// The `square-bookmark` icon.
     #[inline]
-    pub const fn square_bookmark() -> crate::Icon { super::ALL[2085] }
+    pub const fn square_bookmark() -> crate::Icon { super::ALL[2430] }
     /// The `square-bottom-dashed-scissors` icon.
     #[inline]
-    pub const fn square_bottom_dashed_scissors() -> crate::Icon { super::ALL[2086] }
+    pub const fn square_bottom_dashed_scissors() -> crate::Icon { super::ALL[2431] }
     /// The `square-chart-gantt` icon.
     #[inline]
-    pub const fn square_chart_gantt() -> crate::Icon { super::ALL[2087] }
+    pub const fn square_chart_gantt() -> crate::Icon { super::ALL[2432] }
     /// The `square-check` icon.
     #[inline]
-    pub const fn square_check() -> crate::Icon { super::ALL[2088] }
+    pub const fn square_check() -> crate::Icon { super::ALL[2433] }
     /// The `square-check-big` icon.
     #[inline]
-    pub const fn square_check_big() -> crate::Icon { super::ALL[2089] }
+    pub const fn square_check_big() -> crate::Icon { super::ALL[2434] }
     /// The `square-chevron-down` icon.
     #[inline]
-    pub const fn square_chevron_down() -> crate::Icon { super::ALL[2090] }
+    pub const fn square_chevron_down() -> crate::Icon { super::ALL[2435] }
     /// The `square-chevron-left` icon.
     #[inline]
-    pub const fn square_chevron_left() -> crate::Icon { super::ALL[2091] }
+    pub const fn square_chevron_left() -> crate::Icon { super::ALL[2436] }
     /// The `square-chevron-right` icon.
     #[inline]
-    pub const fn square_chevron_right() -> crate::Icon { super::ALL[2092] }
+    pub const fn square_chevron_right() -> crate::Icon { super::ALL[2437] }
     /// The `square-chevron-up` icon.
     #[inline]
-    pub const fn square_chevron_up() -> crate::Icon { super::ALL[2093] }
+    pub const fn square_chevron_up() -> crate::Icon { super::ALL[2438] }
     /// The `square-chevrons-down` icon.
     #[inline]
-    pub const fn square_chevrons_down() -> crate::Icon { super::ALL[2094] }
+    pub const fn square_chevrons_down() -> crate::Icon { super::ALL[2439] }
     /// The `square-chevrons-left` icon.
     #[inline]
-    pub const fn square_chevrons_left() -> crate::Icon { super::ALL[2095] }
+    pub const fn square_chevrons_left() -> crate::Icon { super::ALL[2440] }
     /// The `square-chevrons-right` icon.
     #[inline]
-    pub const fn square_chevrons_right() -> crate::Icon { super::ALL[2096] }
+    pub const fn square_chevrons_right() -> crate::Icon { super::ALL[2441] }
     /// The `square-chevrons-up` icon.
     #[inline]
-    pub const fn square_chevrons_up() -> crate::Icon { super::ALL[2097] }
+    pub const fn square_chevrons_up() -> crate::Icon { super::ALL[2442] }
     /// The `square-code` icon.
     #[inline]
-    pub const fn square_code() -> crate::Icon { super::ALL[2098] }
+    pub const fn square_code() -> crate::Icon { super::ALL[2443] }
     /// The `square-dashed` icon.
     #[inline]
-    pub const fn square_dashed() -> crate::Icon { super::ALL[2099] }
+    pub const fn square_dashed() -> crate::Icon { super::ALL[2444] }
     /// The `square-dashed-bottom` icon.
     #[inline]
-    pub const fn square_dashed_bottom() -> crate::Icon { super::ALL[2100] }
+    pub const fn square_dashed_bottom() -> crate::Icon { super::ALL[2445] }
     /// The `square-dashed-bottom-code` icon.
     #[inline]
-    pub const fn square_dashed_bottom_code() -> crate::Icon { super::ALL[2101] }
+    pub const fn square_dashed_bottom_code() -> crate::Icon { super::ALL[2446] }
     /// The `square-dashed-kanban` icon.
     #[inline]
-    pub const fn square_dashed_kanban() -> crate::Icon { super::ALL[2102] }
+    pub const fn square_dashed_kanban() -> crate::Icon { super::ALL[2447] }
     /// The `square-dashed-mouse-pointer` icon.
     #[inline]
-    pub const fn square_dashed_mouse_pointer() -> crate::Icon { super::ALL[2103] }
+    pub const fn square_dashed_mouse_pointer() -> crate::Icon { super::ALL[2448] }
     /// The `square-dashed-plus` icon.
     #[inline]
-    pub const fn square_dashed_plus() -> crate::Icon { super::ALL[2104] }
+    pub const fn square_dashed_plus() -> crate::Icon { super::ALL[2449] }
     /// The `square-dashed-search` icon.
     #[inline]
-    pub const fn square_dashed_search() -> crate::Icon { super::ALL[2105] }
+    pub const fn square_dashed_search() -> crate::Icon { super::ALL[2450] }
     /// The `square-dashed-text` icon.
     #[inline]
-    pub const fn square_dashed_text() -> crate::Icon { super::ALL[2106] }
+    pub const fn square_dashed_text() -> crate::Icon { super::ALL[2451] }
     /// The `square-dashed-top-solid` icon.
     #[inline]
-    pub const fn square_dashed_top_solid() -> crate::Icon { super::ALL[2107] }
+    pub const fn square_dashed_top_solid() -> crate::Icon { super::ALL[2452] }
     /// The `square-dashed-x` icon.
     #[inline]
-    pub const fn square_dashed_x() -> crate::Icon { super::ALL[2108] }
+    pub const fn square_dashed_x() -> crate::Icon { super::ALL[2453] }
     /// The `square-dashed-x-corner` icon.
     #[inline]
-    pub const fn square_dashed_x_corner() -> crate::Icon { super::ALL[2109] }
+    pub const fn square_dashed_x_corner() -> crate::Icon { super::ALL[2454] }
     /// The `square-dimensions` icon.
     #[inline]
-    pub const fn square_dimensions() -> crate::Icon { super::ALL[2110] }
+    pub const fn square_dimensions() -> crate::Icon { super::ALL[2455] }
     /// The `square-divide` icon.
     #[inline]
-    pub const fn square_divide() -> crate::Icon { super::ALL[2111] }
+    pub const fn square_divide() -> crate::Icon { super::ALL[2456] }
     /// The `square-dot` icon.
     #[inline]
-    pub const fn square_dot() -> crate::Icon { super::ALL[2112] }
+    pub const fn square_dot() -> crate::Icon { super::ALL[2457] }
     /// The `square-equal` icon.
     #[inline]
-    pub const fn square_equal() -> crate::Icon { super::ALL[2113] }
+    pub const fn square_equal() -> crate::Icon { super::ALL[2458] }
     /// The `square-exclamation-point` icon.
     #[inline]
-    pub const fn square_exclamation_point() -> crate::Icon { super::ALL[2114] }
+    pub const fn square_exclamation_point() -> crate::Icon { super::ALL[2459] }
     /// The `square-filled` icon.
     #[inline]
-    pub const fn square_filled() -> crate::Icon { super::ALL[2115] }
+    pub const fn square_filled() -> crate::Icon { super::ALL[2460] }
     /// The `square-function` icon.
     #[inline]
-    pub const fn square_function() -> crate::Icon { super::ALL[2116] }
+    pub const fn square_function() -> crate::Icon { super::ALL[2461] }
     /// The `square-kanban` icon.
     #[inline]
-    pub const fn square_kanban() -> crate::Icon { super::ALL[2117] }
+    pub const fn square_kanban() -> crate::Icon { super::ALL[2462] }
     /// The `square-kanban-plus` icon.
     #[inline]
-    pub const fn square_kanban_plus() -> crate::Icon { super::ALL[2118] }
+    pub const fn square_kanban_plus() -> crate::Icon { super::ALL[2463] }
     /// The `square-letter-a` icon.
     #[inline]
-    pub const fn square_letter_a() -> crate::Icon { super::ALL[2119] }
+    pub const fn square_letter_a() -> crate::Icon { super::ALL[2464] }
     /// The `square-letter-b` icon.
     #[inline]
-    pub const fn square_letter_b() -> crate::Icon { super::ALL[2120] }
+    pub const fn square_letter_b() -> crate::Icon { super::ALL[2465] }
     /// The `square-letter-c` icon.
     #[inline]
-    pub const fn square_letter_c() -> crate::Icon { super::ALL[2121] }
+    pub const fn square_letter_c() -> crate::Icon { super::ALL[2466] }
     /// The `square-letter-d` icon.
     #[inline]
-    pub const fn square_letter_d() -> crate::Icon { super::ALL[2122] }
+    pub const fn square_letter_d() -> crate::Icon { super::ALL[2467] }
     /// The `square-letter-e` icon.
     #[inline]
-    pub const fn square_letter_e() -> crate::Icon { super::ALL[2123] }
+    pub const fn square_letter_e() -> crate::Icon { super::ALL[2468] }
     /// The `square-letter-f` icon.
     #[inline]
-    pub const fn square_letter_f() -> crate::Icon { super::ALL[2124] }
+    pub const fn square_letter_f() -> crate::Icon { super::ALL[2469] }
     /// The `square-letter-g` icon.
     #[inline]
-    pub const fn square_letter_g() -> crate::Icon { super::ALL[2125] }
+    pub const fn square_letter_g() -> crate::Icon { super::ALL[2470] }
     /// The `square-letter-h` icon.
     #[inline]
-    pub const fn square_letter_h() -> crate::Icon { super::ALL[2126] }
+    pub const fn square_letter_h() -> crate::Icon { super::ALL[2471] }
     /// The `square-letter-i` icon.
     #[inline]
-    pub const fn square_letter_i() -> crate::Icon { super::ALL[2127] }
+    pub const fn square_letter_i() -> crate::Icon { super::ALL[2472] }
     /// The `square-letter-j` icon.
     #[inline]
-    pub const fn square_letter_j() -> crate::Icon { super::ALL[2128] }
+    pub const fn square_letter_j() -> crate::Icon { super::ALL[2473] }
     /// The `square-letter-k` icon.
     #[inline]
-    pub const fn square_letter_k() -> crate::Icon { super::ALL[2129] }
+    pub const fn square_letter_k() -> crate::Icon { super::ALL[2474] }
     /// The `square-letter-l` icon.
     #[inline]
-    pub const fn square_letter_l() -> crate::Icon { super::ALL[2130] }
+    pub const fn square_letter_l() -> crate::Icon { super::ALL[2475] }
     /// The `square-letter-m` icon.
     #[inline]
-    pub const fn square_letter_m() -> crate::Icon { super::ALL[2131] }
+    pub const fn square_letter_m() -> crate::Icon { super::ALL[2476] }
     /// The `square-letter-n` icon.
     #[inline]
-    pub const fn square_letter_n() -> crate::Icon { super::ALL[2132] }
+    pub const fn square_letter_n() -> crate::Icon { super::ALL[2477] }
     /// The `square-letter-o` icon.
     #[inline]
-    pub const fn square_letter_o() -> crate::Icon { super::ALL[2133] }
+    pub const fn square_letter_o() -> crate::Icon { super::ALL[2478] }
     /// The `square-letter-p` icon.
     #[inline]
-    pub const fn square_letter_p() -> crate::Icon { super::ALL[2134] }
+    pub const fn square_letter_p() -> crate::Icon { super::ALL[2479] }
     /// The `square-letter-p-off` icon.
     #[inline]
-    pub const fn square_letter_p_off() -> crate::Icon { super::ALL[2135] }
+    pub const fn square_letter_p_off() -> crate::Icon { super::ALL[2480] }
     /// The `square-letter-q` icon.
     #[inline]
-    pub const fn square_letter_q() -> crate::Icon { super::ALL[2136] }
+    pub const fn square_letter_q() -> crate::Icon { super::ALL[2481] }
     /// The `square-letter-r` icon.
     #[inline]
-    pub const fn square_letter_r() -> crate::Icon { super::ALL[2137] }
+    pub const fn square_letter_r() -> crate::Icon { super::ALL[2482] }
     /// The `square-letter-s` icon.
     #[inline]
-    pub const fn square_letter_s() -> crate::Icon { super::ALL[2138] }
+    pub const fn square_letter_s() -> crate::Icon { super::ALL[2483] }
     /// The `square-letter-t` icon.
     #[inline]
-    pub const fn square_letter_t() -> crate::Icon { super::ALL[2139] }
+    pub const fn square_letter_t() -> crate::Icon { super::ALL[2484] }
     /// The `square-letter-u` icon.
     #[inline]
-    pub const fn square_letter_u() -> crate::Icon { super::ALL[2140] }
+    pub const fn square_letter_u() -> crate::Icon { super::ALL[2485] }
     /// The `square-letter-v` icon.
     #[inline]
-    pub const fn square_letter_v() -> crate::Icon { super::ALL[2141] }
+    pub const fn square_letter_v() -> crate::Icon { super::ALL[2486] }
     /// The `square-letter-w` icon.
     #[inline]
-    pub const fn square_letter_w() -> crate::Icon { super::ALL[2142] }
+    pub const fn square_letter_w() -> crate::Icon { super::ALL[2487] }
     /// The `square-letter-x` icon.
     #[inline]
-    pub const fn square_letter_x() -> crate::Icon { super::ALL[2143] }
+    pub const fn square_letter_x() -> crate::Icon { super::ALL[2488] }
     /// The `square-letter-y` icon.
     #[inline]
-    pub const fn square_letter_y() -> crate::Icon { super::ALL[2144] }
+    pub const fn square_letter_y() -> crate::Icon { super::ALL[2489] }
     /// The `square-letter-z` icon.
     #[inline]
-    pub const fn square_letter_z() -> crate::Icon { super::ALL[2145] }
+    pub const fn square_letter_z() -> crate::Icon { super::ALL[2490] }
     /// The `square-library` icon.
     #[inline]
-    pub const fn square_library() -> crate::Icon { super::ALL[2146] }
+    pub const fn square_library() -> crate::Icon { super::ALL[2491] }
     /// The `square-menu` icon.
     #[inline]
-    pub const fn square_menu() -> crate::Icon { super::ALL[2147] }
+    pub const fn square_menu() -> crate::Icon { super::ALL[2492] }
     /// The `square-minus` icon.
     #[inline]
-    pub const fn square_minus() -> crate::Icon { super::ALL[2148] }
+    pub const fn square_minus() -> crate::Icon { super::ALL[2493] }
     /// The `square-mouse-pointer` icon.
     #[inline]
-    pub const fn square_mouse_pointer() -> crate::Icon { super::ALL[2149] }
+    pub const fn square_mouse_pointer() -> crate::Icon { super::ALL[2494] }
     /// The `square-off` icon.
     #[inline]
-    pub const fn square_off() -> crate::Icon { super::ALL[2150] }
+    pub const fn square_off() -> crate::Icon { super::ALL[2495] }
     /// The `square-padding` icon.
     #[inline]
-    pub const fn square_padding() -> crate::Icon { super::ALL[2151] }
+    pub const fn square_padding() -> crate::Icon { super::ALL[2496] }
     /// The `square-padding-bottom` icon.
     #[inline]
-    pub const fn square_padding_bottom() -> crate::Icon { super::ALL[2152] }
+    pub const fn square_padding_bottom() -> crate::Icon { super::ALL[2497] }
     /// The `square-padding-horizontal` icon.
     #[inline]
-    pub const fn square_padding_horizontal() -> crate::Icon { super::ALL[2153] }
+    pub const fn square_padding_horizontal() -> crate::Icon { super::ALL[2498] }
     /// The `square-padding-left` icon.
     #[inline]
-    pub const fn square_padding_left() -> crate::Icon { super::ALL[2154] }
+    pub const fn square_padding_left() -> crate::Icon { super::ALL[2499] }
     /// The `square-padding-right` icon.
     #[inline]
-    pub const fn square_padding_right() -> crate::Icon { super::ALL[2155] }
+    pub const fn square_padding_right() -> crate::Icon { super::ALL[2500] }
     /// The `square-padding-top` icon.
     #[inline]
-    pub const fn square_padding_top() -> crate::Icon { super::ALL[2156] }
+    pub const fn square_padding_top() -> crate::Icon { super::ALL[2501] }
     /// The `square-padding-vertical` icon.
     #[inline]
-    pub const fn square_padding_vertical() -> crate::Icon { super::ALL[2157] }
+    pub const fn square_padding_vertical() -> crate::Icon { super::ALL[2502] }
     /// The `square-pause` icon.
     #[inline]
-    pub const fn square_pause() -> crate::Icon { super::ALL[2158] }
+    pub const fn square_pause() -> crate::Icon { super::ALL[2503] }
     /// The `square-pen` icon.
     #[inline]
-    pub const fn square_pen() -> crate::Icon { super::ALL[2159] }
+    pub const fn square_pen() -> crate::Icon { super::ALL[2504] }
     /// The `square-percent` icon.
     #[inline]
-    pub const fn square_percent() -> crate::Icon { super::ALL[2160] }
+    pub const fn square_percent() -> crate::Icon { super::ALL[2505] }
     /// The `square-pi` icon.
     #[inline]
-    pub const fn square_pi() -> crate::Icon { super::ALL[2161] }
+    pub const fn square_pi() -> crate::Icon { super::ALL[2506] }
     /// The `square-pilcrow` icon.
     #[inline]
-    pub const fn square_pilcrow() -> crate::Icon { super::ALL[2162] }
+    pub const fn square_pilcrow() -> crate::Icon { super::ALL[2507] }
     /// The `square-play` icon.
     #[inline]
-    pub const fn square_play() -> crate::Icon { super::ALL[2163] }
+    pub const fn square_play() -> crate::Icon { super::ALL[2508] }
     /// The `square-plus` icon.
     #[inline]
-    pub const fn square_plus() -> crate::Icon { super::ALL[2164] }
+    pub const fn square_plus() -> crate::Icon { super::ALL[2509] }
     /// The `square-plus-corner` icon.
     #[inline]
-    pub const fn square_plus_corner() -> crate::Icon { super::ALL[2165] }
+    pub const fn square_plus_corner() -> crate::Icon { super::ALL[2510] }
     /// The `square-power` icon.
     #[inline]
-    pub const fn square_power() -> crate::Icon { super::ALL[2166] }
+    pub const fn square_power() -> crate::Icon { super::ALL[2511] }
     /// The `square-radical` icon.
     #[inline]
-    pub const fn square_radical() -> crate::Icon { super::ALL[2167] }
+    pub const fn square_radical() -> crate::Icon { super::ALL[2512] }
     /// The `square-root` icon.
     #[inline]
-    pub const fn square_root() -> crate::Icon { super::ALL[2168] }
+    pub const fn square_root() -> crate::Icon { super::ALL[2513] }
     /// The `square-round-corner` icon.
     #[inline]
-    pub const fn square_round_corner() -> crate::Icon { super::ALL[2169] }
+    pub const fn square_round_corner() -> crate::Icon { super::ALL[2514] }
     /// The `square-scissors` icon.
     #[inline]
-    pub const fn square_scissors() -> crate::Icon { super::ALL[2170] }
+    pub const fn square_scissors() -> crate::Icon { super::ALL[2515] }
     /// The `square-sigma` icon.
     #[inline]
-    pub const fn square_sigma() -> crate::Icon { super::ALL[2171] }
+    pub const fn square_sigma() -> crate::Icon { super::ALL[2516] }
     /// The `square-slash` icon.
     #[inline]
-    pub const fn square_slash() -> crate::Icon { super::ALL[2172] }
+    pub const fn square_slash() -> crate::Icon { super::ALL[2517] }
     /// The `square-sparkles` icon.
     #[inline]
-    pub const fn square_sparkles() -> crate::Icon { super::ALL[2173] }
+    pub const fn square_sparkles() -> crate::Icon { super::ALL[2518] }
     /// The `square-split-horizontal` icon.
     #[inline]
-    pub const fn square_split_horizontal() -> crate::Icon { super::ALL[2174] }
+    pub const fn square_split_horizontal() -> crate::Icon { super::ALL[2519] }
     /// The `square-split-vertical` icon.
     #[inline]
-    pub const fn square_split_vertical() -> crate::Icon { super::ALL[2175] }
+    pub const fn square_split_vertical() -> crate::Icon { super::ALL[2520] }
     /// The `square-square` icon.
     #[inline]
-    pub const fn square_square() -> crate::Icon { super::ALL[2176] }
+    pub const fn square_square() -> crate::Icon { super::ALL[2521] }
     /// The `square-stack` icon.
     #[inline]
-    pub const fn square_stack() -> crate::Icon { super::ALL[2177] }
+    pub const fn square_stack() -> crate::Icon { super::ALL[2522] }
     /// The `square-star` icon.
     #[inline]
-    pub const fn square_star() -> crate::Icon { super::ALL[2178] }
+    pub const fn square_star() -> crate::Icon { super::ALL[2523] }
     /// The `square-stop` icon.
     #[inline]
-    pub const fn square_stop() -> crate::Icon { super::ALL[2179] }
+    pub const fn square_stop() -> crate::Icon { super::ALL[2524] }
     /// The `square-terminal` icon.
     #[inline]
-    pub const fn square_terminal() -> crate::Icon { super::ALL[2180] }
+    pub const fn square_terminal() -> crate::Icon { super::ALL[2525] }
     /// The `square-text` icon.
     #[inline]
-    pub const fn square_text() -> crate::Icon { super::ALL[2181] }
+    pub const fn square_text() -> crate::Icon { super::ALL[2526] }
     /// The `square-user` icon.
     #[inline]
-    pub const fn square_user() -> crate::Icon { super::ALL[2182] }
+    pub const fn square_user() -> crate::Icon { super::ALL[2527] }
     /// The `square-user-round` icon.
     #[inline]
-    pub const fn square_user_round() -> crate::Icon { super::ALL[2183] }
+    pub const fn square_user_round() -> crate::Icon { super::ALL[2528] }
     /// The `square-x` icon.
     #[inline]
-    pub const fn square_x() -> crate::Icon { super::ALL[2184] }
+    pub const fn square_x() -> crate::Icon { super::ALL[2529] }
     /// The `squares-exclude` icon.
     #[inline]
-    pub const fn squares_exclude() -> crate::Icon { super::ALL[2185] }
+    pub const fn squares_exclude() -> crate::Icon { super::ALL[2530] }
     /// The `squares-intersect` icon.
     #[inline]
-    pub const fn squares_intersect() -> crate::Icon { super::ALL[2186] }
+    pub const fn squares_intersect() -> crate::Icon { super::ALL[2531] }
     /// The `squares-subtract` icon.
     #[inline]
-    pub const fn squares_subtract() -> crate::Icon { super::ALL[2187] }
+    pub const fn squares_subtract() -> crate::Icon { super::ALL[2532] }
     /// The `squares-unite` icon.
     #[inline]
-    pub const fn squares_unite() -> crate::Icon { super::ALL[2188] }
+    pub const fn squares_unite() -> crate::Icon { super::ALL[2533] }
     /// The `squircle` icon.
     #[inline]
-    pub const fn squircle() -> crate::Icon { super::ALL[2189] }
+    pub const fn squircle() -> crate::Icon { super::ALL[2534] }
     /// The `squircle-dashed` icon.
     #[inline]
-    pub const fn squircle_dashed() -> crate::Icon { super::ALL[2190] }
+    pub const fn squircle_dashed() -> crate::Icon { super::ALL[2535] }
     /// The `squirrel` icon.
     #[inline]
-    pub const fn squirrel() -> crate::Icon { super::ALL[2191] }
+    pub const fn squirrel() -> crate::Icon { super::ALL[2536] }
     /// The `stamp` icon.
     #[inline]
-    pub const fn stamp() -> crate::Icon { super::ALL[2192] }
+    pub const fn stamp() -> crate::Icon { super::ALL[2537] }
     /// The `star` icon.
     #[inline]
-    pub const fn star() -> crate::Icon { super::ALL[2193] }
+    pub const fn star() -> crate::Icon { super::ALL[2538] }
     /// The `star-check` icon.
     #[inline]
-    pub const fn star_check() -> crate::Icon { super::ALL[2194] }
+    pub const fn star_check() -> crate::Icon { super::ALL[2539] }
     /// The `star-filled` icon.
     #[inline]
-    pub const fn star_filled() -> crate::Icon { super::ALL[2195] }
+    pub const fn star_filled() -> crate::Icon { super::ALL[2540] }
     /// The `star-half` icon.
     #[inline]
-    pub const fn star_half() -> crate::Icon { super::ALL[2196] }
+    pub const fn star_half() -> crate::Icon { super::ALL[2541] }
     /// The `star-minus` icon.
     #[inline]
-    pub const fn star_minus() -> crate::Icon { super::ALL[2197] }
+    pub const fn star_minus() -> crate::Icon { super::ALL[2542] }
     /// The `star-off` icon.
     #[inline]
-    pub const fn star_off() -> crate::Icon { super::ALL[2198] }
+    pub const fn star_off() -> crate::Icon { super::ALL[2543] }
     /// The `star-plus` icon.
     #[inline]
-    pub const fn star_plus() -> crate::Icon { super::ALL[2199] }
+    pub const fn star_plus() -> crate::Icon { super::ALL[2544] }
     /// The `star-x` icon.
     #[inline]
-    pub const fn star_x() -> crate::Icon { super::ALL[2200] }
+    pub const fn star_x() -> crate::Icon { super::ALL[2545] }
     /// The `steering-wheel` icon.
     #[inline]
-    pub const fn steering_wheel() -> crate::Icon { super::ALL[2201] }
+    pub const fn steering_wheel() -> crate::Icon { super::ALL[2546] }
     /// The `step-back` icon.
     #[inline]
-    pub const fn step_back() -> crate::Icon { super::ALL[2202] }
+    pub const fn step_back() -> crate::Icon { super::ALL[2547] }
     /// The `step-forward` icon.
     #[inline]
-    pub const fn step_forward() -> crate::Icon { super::ALL[2203] }
+    pub const fn step_forward() -> crate::Icon { super::ALL[2548] }
     /// The `stethoscope` icon.
     #[inline]
-    pub const fn stethoscope() -> crate::Icon { super::ALL[2204] }
+    pub const fn stethoscope() -> crate::Icon { super::ALL[2549] }
     /// The `sticker` icon.
     #[inline]
-    pub const fn sticker() -> crate::Icon { super::ALL[2205] }
+    pub const fn sticker() -> crate::Icon { super::ALL[2550] }
     /// The `sticky-note` icon.
     #[inline]
-    pub const fn sticky_note() -> crate::Icon { super::ALL[2206] }
+    pub const fn sticky_note() -> crate::Icon { super::ALL[2551] }
     /// The `sticky-note-check` icon.
     #[inline]
-    pub const fn sticky_note_check() -> crate::Icon { super::ALL[2207] }
+    pub const fn sticky_note_check() -> crate::Icon { super::ALL[2552] }
     /// The `sticky-note-minus` icon.
     #[inline]
-    pub const fn sticky_note_minus() -> crate::Icon { super::ALL[2208] }
+    pub const fn sticky_note_minus() -> crate::Icon { super::ALL[2553] }
     /// The `sticky-note-off` icon.
     #[inline]
-    pub const fn sticky_note_off() -> crate::Icon { super::ALL[2209] }
+    pub const fn sticky_note_off() -> crate::Icon { super::ALL[2554] }
     /// The `sticky-note-plus` icon.
     #[inline]
-    pub const fn sticky_note_plus() -> crate::Icon { super::ALL[2210] }
+    pub const fn sticky_note_plus() -> crate::Icon { super::ALL[2555] }
     /// The `sticky-note-x` icon.
     #[inline]
-    pub const fn sticky_note_x() -> crate::Icon { super::ALL[2211] }
+    pub const fn sticky_note_x() -> crate::Icon { super::ALL[2556] }
     /// The `sticky-notes` icon.
     #[inline]
-    pub const fn sticky_notes() -> crate::Icon { super::ALL[2212] }
+    pub const fn sticky_notes() -> crate::Icon { super::ALL[2557] }
     /// The `stone` icon.
     #[inline]
-    pub const fn stone() -> crate::Icon { super::ALL[2213] }
+    pub const fn stone() -> crate::Icon { super::ALL[2558] }
     /// The `store` icon.
     #[inline]
-    pub const fn store() -> crate::Icon { super::ALL[2214] }
+    pub const fn store() -> crate::Icon { super::ALL[2559] }
     /// The `storm` icon.
     #[inline]
-    pub const fn storm() -> crate::Icon { super::ALL[2215] }
+    pub const fn storm() -> crate::Icon { super::ALL[2560] }
     /// The `stretch-horizontal` icon.
     #[inline]
-    pub const fn stretch_horizontal() -> crate::Icon { super::ALL[2216] }
+    pub const fn stretch_horizontal() -> crate::Icon { super::ALL[2561] }
     /// The `stretch-vertical` icon.
     #[inline]
-    pub const fn stretch_vertical() -> crate::Icon { super::ALL[2217] }
+    pub const fn stretch_vertical() -> crate::Icon { super::ALL[2562] }
     /// The `stretching` icon.
     #[inline]
-    pub const fn stretching() -> crate::Icon { super::ALL[2218] }
+    pub const fn stretching() -> crate::Icon { super::ALL[2563] }
     /// The `strikethrough` icon.
     #[inline]
-    pub const fn strikethrough() -> crate::Icon { super::ALL[2219] }
+    pub const fn strikethrough() -> crate::Icon { super::ALL[2564] }
     /// The `stroke-line-cap-butt` icon.
     #[inline]
-    pub const fn stroke_line_cap_butt() -> crate::Icon { super::ALL[2220] }
+    pub const fn stroke_line_cap_butt() -> crate::Icon { super::ALL[2565] }
     /// The `stroke-line-cap-round` icon.
     #[inline]
-    pub const fn stroke_line_cap_round() -> crate::Icon { super::ALL[2221] }
+    pub const fn stroke_line_cap_round() -> crate::Icon { super::ALL[2566] }
     /// The `stroke-line-cap-square` icon.
     #[inline]
-    pub const fn stroke_line_cap_square() -> crate::Icon { super::ALL[2222] }
+    pub const fn stroke_line_cap_square() -> crate::Icon { super::ALL[2567] }
     /// The `stroke-line-join-bevel` icon.
     #[inline]
-    pub const fn stroke_line_join_bevel() -> crate::Icon { super::ALL[2223] }
+    pub const fn stroke_line_join_bevel() -> crate::Icon { super::ALL[2568] }
     /// The `stroke-line-join-miter` icon.
     #[inline]
-    pub const fn stroke_line_join_miter() -> crate::Icon { super::ALL[2224] }
+    pub const fn stroke_line_join_miter() -> crate::Icon { super::ALL[2569] }
     /// The `stroke-line-join-round` icon.
     #[inline]
-    pub const fn stroke_line_join_round() -> crate::Icon { super::ALL[2225] }
+    pub const fn stroke_line_join_round() -> crate::Icon { super::ALL[2570] }
     /// The `stroke-width` icon.
     #[inline]
-    pub const fn stroke_width() -> crate::Icon { super::ALL[2226] }
+    pub const fn stroke_width() -> crate::Icon { super::ALL[2571] }
     /// The `submarine` icon.
     #[inline]
-    pub const fn submarine() -> crate::Icon { super::ALL[2227] }
+    pub const fn submarine() -> crate::Icon { super::ALL[2572] }
     /// The `subscript` icon.
     #[inline]
-    pub const fn subscript() -> crate::Icon { super::ALL[2228] }
+    pub const fn subscript() -> crate::Icon { super::ALL[2573] }
     /// The `sum` icon.
     #[inline]
-    pub const fn sum() -> crate::Icon { super::ALL[2229] }
+    pub const fn sum() -> crate::Icon { super::ALL[2574] }
     /// The `summary` icon.
     #[inline]
-    pub const fn summary() -> crate::Icon { super::ALL[2230] }
+    pub const fn summary() -> crate::Icon { super::ALL[2575] }
     /// The `sun` icon.
     #[inline]
-    pub const fn sun() -> crate::Icon { super::ALL[2231] }
+    pub const fn sun() -> crate::Icon { super::ALL[2576] }
     /// The `sun-dim` icon.
     #[inline]
-    pub const fn sun_dim() -> crate::Icon { super::ALL[2232] }
+    pub const fn sun_dim() -> crate::Icon { super::ALL[2577] }
     /// The `sun-electricity` icon.
     #[inline]
-    pub const fn sun_electricity() -> crate::Icon { super::ALL[2233] }
+    pub const fn sun_electricity() -> crate::Icon { super::ALL[2578] }
     /// The `sun-high` icon.
     #[inline]
-    pub const fn sun_high() -> crate::Icon { super::ALL[2234] }
+    pub const fn sun_high() -> crate::Icon { super::ALL[2579] }
     /// The `sun-low` icon.
     #[inline]
-    pub const fn sun_low() -> crate::Icon { super::ALL[2235] }
+    pub const fn sun_low() -> crate::Icon { super::ALL[2580] }
     /// The `sun-medium` icon.
     #[inline]
-    pub const fn sun_medium() -> crate::Icon { super::ALL[2236] }
+    pub const fn sun_medium() -> crate::Icon { super::ALL[2581] }
     /// The `sun-moon` icon.
     #[inline]
-    pub const fn sun_moon() -> crate::Icon { super::ALL[2237] }
+    pub const fn sun_moon() -> crate::Icon { super::ALL[2582] }
     /// The `sun-snow` icon.
     #[inline]
-    pub const fn sun_snow() -> crate::Icon { super::ALL[2238] }
+    pub const fn sun_snow() -> crate::Icon { super::ALL[2583] }
     /// The `sun-wind` icon.
     #[inline]
-    pub const fn sun_wind() -> crate::Icon { super::ALL[2239] }
+    pub const fn sun_wind() -> crate::Icon { super::ALL[2584] }
     /// The `sunrise` icon.
     #[inline]
-    pub const fn sunrise() -> crate::Icon { super::ALL[2240] }
+    pub const fn sunrise() -> crate::Icon { super::ALL[2585] }
     /// The `sunset` icon.
     #[inline]
-    pub const fn sunset() -> crate::Icon { super::ALL[2241] }
+    pub const fn sunset() -> crate::Icon { super::ALL[2586] }
     /// The `superscript` icon.
     #[inline]
-    pub const fn superscript() -> crate::Icon { super::ALL[2242] }
+    pub const fn superscript() -> crate::Icon { super::ALL[2587] }
     /// The `swatch-book` icon.
     #[inline]
-    pub const fn swatch_book() -> crate::Icon { super::ALL[2243] }
+    pub const fn swatch_book() -> crate::Icon { super::ALL[2588] }
     /// The `swimming` icon.
     #[inline]
-    pub const fn swimming() -> crate::Icon { super::ALL[2244] }
+    pub const fn swimming() -> crate::Icon { super::ALL[2589] }
     /// The `swiss-franc` icon.
     #[inline]
-    pub const fn swiss_franc() -> crate::Icon { super::ALL[2245] }
+    pub const fn swiss_franc() -> crate::Icon { super::ALL[2590] }
     /// The `switch-camera` icon.
     #[inline]
-    pub const fn switch_camera() -> crate::Icon { super::ALL[2246] }
+    pub const fn switch_camera() -> crate::Icon { super::ALL[2591] }
     /// The `sword` icon.
     #[inline]
-    pub const fn sword() -> crate::Icon { super::ALL[2247] }
+    pub const fn sword() -> crate::Icon { super::ALL[2592] }
     /// The `swords` icon.
     #[inline]
-    pub const fn swords() -> crate::Icon { super::ALL[2248] }
+    pub const fn swords() -> crate::Icon { super::ALL[2593] }
     /// The `syringe` icon.
     #[inline]
-    pub const fn syringe() -> crate::Icon { super::ALL[2249] }
+    pub const fn syringe() -> crate::Icon { super::ALL[2594] }
     /// The `table` icon.
     #[inline]
-    pub const fn table() -> crate::Icon { super::ALL[2250] }
+    pub const fn table() -> crate::Icon { super::ALL[2595] }
     /// The `table-2` icon.
     #[inline]
-    pub const fn table_2() -> crate::Icon { super::ALL[2251] }
+    pub const fn table_2() -> crate::Icon { super::ALL[2596] }
     /// The `table-alias` icon.
     #[inline]
-    pub const fn table_alias() -> crate::Icon { super::ALL[2252] }
+    pub const fn table_alias() -> crate::Icon { super::ALL[2597] }
+    /// The `table-bolt` icon.
+    #[inline]
+    pub const fn table_bolt() -> crate::Icon { super::ALL[2598] }
+    /// The `table-cancel` icon.
+    #[inline]
+    pub const fn table_cancel() -> crate::Icon { super::ALL[2599] }
     /// The `table-cells-merge` icon.
     #[inline]
-    pub const fn table_cells_merge() -> crate::Icon { super::ALL[2253] }
+    pub const fn table_cells_merge() -> crate::Icon { super::ALL[2600] }
     /// The `table-cells-split` icon.
     #[inline]
-    pub const fn table_cells_split() -> crate::Icon { super::ALL[2254] }
+    pub const fn table_cells_split() -> crate::Icon { super::ALL[2601] }
+    /// The `table-check` icon.
+    #[inline]
+    pub const fn table_check() -> crate::Icon { super::ALL[2602] }
+    /// The `table-code` icon.
+    #[inline]
+    pub const fn table_code() -> crate::Icon { super::ALL[2603] }
+    /// The `table-cog` icon.
+    #[inline]
+    pub const fn table_cog() -> crate::Icon { super::ALL[2604] }
     /// The `table-column` icon.
     #[inline]
-    pub const fn table_column() -> crate::Icon { super::ALL[2255] }
+    pub const fn table_column() -> crate::Icon { super::ALL[2605] }
     /// The `table-columns-split` icon.
     #[inline]
-    pub const fn table_columns_split() -> crate::Icon { super::ALL[2256] }
+    pub const fn table_columns_split() -> crate::Icon { super::ALL[2606] }
     /// The `table-export` icon.
     #[inline]
-    pub const fn table_export() -> crate::Icon { super::ALL[2257] }
+    pub const fn table_export() -> crate::Icon { super::ALL[2607] }
     /// The `table-import` icon.
     #[inline]
-    pub const fn table_import() -> crate::Icon { super::ALL[2258] }
+    pub const fn table_import() -> crate::Icon { super::ALL[2608] }
     /// The `table-of-contents` icon.
     #[inline]
-    pub const fn table_of_contents() -> crate::Icon { super::ALL[2259] }
+    pub const fn table_of_contents() -> crate::Icon { super::ALL[2609] }
     /// The `table-options` icon.
     #[inline]
-    pub const fn table_options() -> crate::Icon { super::ALL[2260] }
+    pub const fn table_options() -> crate::Icon { super::ALL[2610] }
     /// The `table-properties` icon.
     #[inline]
-    pub const fn table_properties() -> crate::Icon { super::ALL[2261] }
+    pub const fn table_properties() -> crate::Icon { super::ALL[2611] }
     /// The `table-row` icon.
     #[inline]
-    pub const fn table_row() -> crate::Icon { super::ALL[2262] }
+    pub const fn table_row() -> crate::Icon { super::ALL[2612] }
     /// The `table-rows-split` icon.
     #[inline]
-    pub const fn table_rows_split() -> crate::Icon { super::ALL[2263] }
+    pub const fn table_rows_split() -> crate::Icon { super::ALL[2613] }
     /// The `table-shortcut` icon.
     #[inline]
-    pub const fn table_shortcut() -> crate::Icon { super::ALL[2264] }
+    pub const fn table_shortcut() -> crate::Icon { super::ALL[2614] }
     /// The `tablet` icon.
     #[inline]
-    pub const fn tablet() -> crate::Icon { super::ALL[2265] }
+    pub const fn tablet() -> crate::Icon { super::ALL[2615] }
     /// The `tablet-smartphone` icon.
     #[inline]
-    pub const fn tablet_smartphone() -> crate::Icon { super::ALL[2266] }
+    pub const fn tablet_smartphone() -> crate::Icon { super::ALL[2616] }
     /// The `tablets` icon.
     #[inline]
-    pub const fn tablets() -> crate::Icon { super::ALL[2267] }
+    pub const fn tablets() -> crate::Icon { super::ALL[2617] }
     /// The `tag` icon.
     #[inline]
-    pub const fn tag() -> crate::Icon { super::ALL[2268] }
+    pub const fn tag() -> crate::Icon { super::ALL[2618] }
     /// The `tag-plus` icon.
     #[inline]
-    pub const fn tag_plus() -> crate::Icon { super::ALL[2269] }
+    pub const fn tag_plus() -> crate::Icon { super::ALL[2619] }
     /// The `tag-x` icon.
     #[inline]
-    pub const fn tag_x() -> crate::Icon { super::ALL[2270] }
+    pub const fn tag_x() -> crate::Icon { super::ALL[2620] }
     /// The `tags` icon.
     #[inline]
-    pub const fn tags() -> crate::Icon { super::ALL[2271] }
+    pub const fn tags() -> crate::Icon { super::ALL[2621] }
     /// The `tally-1` icon.
     #[inline]
-    pub const fn tally_1() -> crate::Icon { super::ALL[2272] }
+    pub const fn tally_1() -> crate::Icon { super::ALL[2622] }
     /// The `tally-2` icon.
     #[inline]
-    pub const fn tally_2() -> crate::Icon { super::ALL[2273] }
+    pub const fn tally_2() -> crate::Icon { super::ALL[2623] }
     /// The `tally-3` icon.
     #[inline]
-    pub const fn tally_3() -> crate::Icon { super::ALL[2274] }
+    pub const fn tally_3() -> crate::Icon { super::ALL[2624] }
     /// The `tally-4` icon.
     #[inline]
-    pub const fn tally_4() -> crate::Icon { super::ALL[2275] }
+    pub const fn tally_4() -> crate::Icon { super::ALL[2625] }
     /// The `tally-5` icon.
     #[inline]
-    pub const fn tally_5() -> crate::Icon { super::ALL[2276] }
+    pub const fn tally_5() -> crate::Icon { super::ALL[2626] }
     /// The `tallymarks` icon.
     #[inline]
-    pub const fn tallymarks() -> crate::Icon { super::ALL[2277] }
+    pub const fn tallymarks() -> crate::Icon { super::ALL[2627] }
     /// The `tangent` icon.
     #[inline]
-    pub const fn tangent() -> crate::Icon { super::ALL[2278] }
+    pub const fn tangent() -> crate::Icon { super::ALL[2628] }
     /// The `tank` icon.
     #[inline]
-    pub const fn tank() -> crate::Icon { super::ALL[2279] }
+    pub const fn tank() -> crate::Icon { super::ALL[2629] }
     /// The `target` icon.
     #[inline]
-    pub const fn target() -> crate::Icon { super::ALL[2280] }
+    pub const fn target() -> crate::Icon { super::ALL[2630] }
     /// The `target-arrow` icon.
     #[inline]
-    pub const fn target_arrow() -> crate::Icon { super::ALL[2281] }
+    pub const fn target_arrow() -> crate::Icon { super::ALL[2631] }
     /// The `teapot` icon.
     #[inline]
-    pub const fn teapot() -> crate::Icon { super::ALL[2282] }
+    pub const fn teapot() -> crate::Icon { super::ALL[2632] }
     /// The `telescope` icon.
     #[inline]
-    pub const fn telescope() -> crate::Icon { super::ALL[2283] }
+    pub const fn telescope() -> crate::Icon { super::ALL[2633] }
     /// The `temperature-celsius` icon.
     #[inline]
-    pub const fn temperature_celsius() -> crate::Icon { super::ALL[2284] }
+    pub const fn temperature_celsius() -> crate::Icon { super::ALL[2634] }
     /// The `temperature-fahrenheit` icon.
     #[inline]
-    pub const fn temperature_fahrenheit() -> crate::Icon { super::ALL[2285] }
+    pub const fn temperature_fahrenheit() -> crate::Icon { super::ALL[2635] }
     /// The `temperature-snow` icon.
     #[inline]
-    pub const fn temperature_snow() -> crate::Icon { super::ALL[2286] }
+    pub const fn temperature_snow() -> crate::Icon { super::ALL[2636] }
     /// The `temperature-sun` icon.
     #[inline]
-    pub const fn temperature_sun() -> crate::Icon { super::ALL[2287] }
+    pub const fn temperature_sun() -> crate::Icon { super::ALL[2637] }
     /// The `tent` icon.
     #[inline]
-    pub const fn tent() -> crate::Icon { super::ALL[2288] }
+    pub const fn tent() -> crate::Icon { super::ALL[2638] }
     /// The `tent-tree` icon.
     #[inline]
-    pub const fn tent_tree() -> crate::Icon { super::ALL[2289] }
+    pub const fn tent_tree() -> crate::Icon { super::ALL[2639] }
     /// The `terminal` icon.
     #[inline]
-    pub const fn terminal() -> crate::Icon { super::ALL[2290] }
+    pub const fn terminal() -> crate::Icon { super::ALL[2640] }
     /// The `test-tube` icon.
     #[inline]
-    pub const fn test_tube() -> crate::Icon { super::ALL[2291] }
+    pub const fn test_tube() -> crate::Icon { super::ALL[2641] }
     /// The `test-tube-diagonal` icon.
     #[inline]
-    pub const fn test_tube_diagonal() -> crate::Icon { super::ALL[2292] }
+    pub const fn test_tube_diagonal() -> crate::Icon { super::ALL[2642] }
     /// The `test-tubes` icon.
     #[inline]
-    pub const fn test_tubes() -> crate::Icon { super::ALL[2293] }
+    pub const fn test_tubes() -> crate::Icon { super::ALL[2643] }
     /// The `text-align-center` icon.
     #[inline]
-    pub const fn text_align_center() -> crate::Icon { super::ALL[2294] }
+    pub const fn text_align_center() -> crate::Icon { super::ALL[2644] }
     /// The `text-align-end` icon.
     #[inline]
-    pub const fn text_align_end() -> crate::Icon { super::ALL[2295] }
+    pub const fn text_align_end() -> crate::Icon { super::ALL[2645] }
     /// The `text-align-justify` icon.
     #[inline]
-    pub const fn text_align_justify() -> crate::Icon { super::ALL[2296] }
+    pub const fn text_align_justify() -> crate::Icon { super::ALL[2646] }
     /// The `text-align-justify-center` icon.
     #[inline]
-    pub const fn text_align_justify_center() -> crate::Icon { super::ALL[2297] }
+    pub const fn text_align_justify_center() -> crate::Icon { super::ALL[2647] }
     /// The `text-align-justify-end` icon.
     #[inline]
-    pub const fn text_align_justify_end() -> crate::Icon { super::ALL[2298] }
+    pub const fn text_align_justify_end() -> crate::Icon { super::ALL[2648] }
     /// The `text-align-justify-start` icon.
     #[inline]
-    pub const fn text_align_justify_start() -> crate::Icon { super::ALL[2299] }
+    pub const fn text_align_justify_start() -> crate::Icon { super::ALL[2649] }
     /// The `text-align-start` icon.
     #[inline]
-    pub const fn text_align_start() -> crate::Icon { super::ALL[2300] }
+    pub const fn text_align_start() -> crate::Icon { super::ALL[2650] }
     /// The `text-cursor` icon.
     #[inline]
-    pub const fn text_cursor() -> crate::Icon { super::ALL[2301] }
+    pub const fn text_cursor() -> crate::Icon { super::ALL[2651] }
     /// The `text-cursor-input` icon.
     #[inline]
-    pub const fn text_cursor_input() -> crate::Icon { super::ALL[2302] }
+    pub const fn text_cursor_input() -> crate::Icon { super::ALL[2652] }
     /// The `text-initial` icon.
     #[inline]
-    pub const fn text_initial() -> crate::Icon { super::ALL[2303] }
+    pub const fn text_initial() -> crate::Icon { super::ALL[2653] }
     /// The `text-pen` icon.
     #[inline]
-    pub const fn text_pen() -> crate::Icon { super::ALL[2304] }
+    pub const fn text_pen() -> crate::Icon { super::ALL[2654] }
     /// The `text-quote` icon.
     #[inline]
-    pub const fn text_quote() -> crate::Icon { super::ALL[2305] }
+    pub const fn text_quote() -> crate::Icon { super::ALL[2655] }
     /// The `text-search` icon.
     #[inline]
-    pub const fn text_search() -> crate::Icon { super::ALL[2306] }
+    pub const fn text_search() -> crate::Icon { super::ALL[2656] }
     /// The `text-wrap` icon.
     #[inline]
-    pub const fn text_wrap() -> crate::Icon { super::ALL[2307] }
+    pub const fn text_wrap() -> crate::Icon { super::ALL[2657] }
     /// The `theater` icon.
     #[inline]
-    pub const fn theater() -> crate::Icon { super::ALL[2308] }
+    pub const fn theater() -> crate::Icon { super::ALL[2658] }
     /// The `thermometer` icon.
     #[inline]
-    pub const fn thermometer() -> crate::Icon { super::ALL[2309] }
+    pub const fn thermometer() -> crate::Icon { super::ALL[2659] }
     /// The `thermometer-snowflake` icon.
     #[inline]
-    pub const fn thermometer_snowflake() -> crate::Icon { super::ALL[2310] }
+    pub const fn thermometer_snowflake() -> crate::Icon { super::ALL[2660] }
     /// The `thermometer-sun` icon.
     #[inline]
-    pub const fn thermometer_sun() -> crate::Icon { super::ALL[2311] }
+    pub const fn thermometer_sun() -> crate::Icon { super::ALL[2661] }
     /// The `thumbs-down` icon.
     #[inline]
-    pub const fn thumbs_down() -> crate::Icon { super::ALL[2312] }
+    pub const fn thumbs_down() -> crate::Icon { super::ALL[2662] }
     /// The `thumbs-up` icon.
     #[inline]
-    pub const fn thumbs_up() -> crate::Icon { super::ALL[2313] }
+    pub const fn thumbs_up() -> crate::Icon { super::ALL[2663] }
     /// The `tic-tac` icon.
     #[inline]
-    pub const fn tic_tac() -> crate::Icon { super::ALL[2314] }
+    pub const fn tic_tac() -> crate::Icon { super::ALL[2664] }
     /// The `tic-tac-toe` icon.
     #[inline]
-    pub const fn tic_tac_toe() -> crate::Icon { super::ALL[2315] }
+    pub const fn tic_tac_toe() -> crate::Icon { super::ALL[2665] }
     /// The `ticket` icon.
     #[inline]
-    pub const fn ticket() -> crate::Icon { super::ALL[2316] }
+    pub const fn ticket() -> crate::Icon { super::ALL[2666] }
     /// The `ticket-check` icon.
     #[inline]
-    pub const fn ticket_check() -> crate::Icon { super::ALL[2317] }
+    pub const fn ticket_check() -> crate::Icon { super::ALL[2667] }
     /// The `ticket-minus` icon.
     #[inline]
-    pub const fn ticket_minus() -> crate::Icon { super::ALL[2318] }
+    pub const fn ticket_minus() -> crate::Icon { super::ALL[2668] }
     /// The `ticket-percent` icon.
     #[inline]
-    pub const fn ticket_percent() -> crate::Icon { super::ALL[2319] }
+    pub const fn ticket_percent() -> crate::Icon { super::ALL[2669] }
     /// The `ticket-plus` icon.
     #[inline]
-    pub const fn ticket_plus() -> crate::Icon { super::ALL[2320] }
+    pub const fn ticket_plus() -> crate::Icon { super::ALL[2670] }
     /// The `ticket-slash` icon.
     #[inline]
-    pub const fn ticket_slash() -> crate::Icon { super::ALL[2321] }
+    pub const fn ticket_slash() -> crate::Icon { super::ALL[2671] }
     /// The `ticket-x` icon.
     #[inline]
-    pub const fn ticket_x() -> crate::Icon { super::ALL[2322] }
+    pub const fn ticket_x() -> crate::Icon { super::ALL[2672] }
     /// The `tickets` icon.
     #[inline]
-    pub const fn tickets() -> crate::Icon { super::ALL[2323] }
+    pub const fn tickets() -> crate::Icon { super::ALL[2673] }
     /// The `tickets-plane` icon.
     #[inline]
-    pub const fn tickets_plane() -> crate::Icon { super::ALL[2324] }
+    pub const fn tickets_plane() -> crate::Icon { super::ALL[2674] }
     /// The `timeline` icon.
     #[inline]
-    pub const fn timeline() -> crate::Icon { super::ALL[2325] }
+    pub const fn timeline() -> crate::Icon { super::ALL[2675] }
     /// The `timer` icon.
     #[inline]
-    pub const fn timer() -> crate::Icon { super::ALL[2326] }
+    pub const fn timer() -> crate::Icon { super::ALL[2676] }
     /// The `timer-off` icon.
     #[inline]
-    pub const fn timer_off() -> crate::Icon { super::ALL[2327] }
+    pub const fn timer_off() -> crate::Icon { super::ALL[2677] }
     /// The `timer-reset` icon.
     #[inline]
-    pub const fn timer_reset() -> crate::Icon { super::ALL[2328] }
+    pub const fn timer_reset() -> crate::Icon { super::ALL[2678] }
     /// The `tir` icon.
     #[inline]
-    pub const fn tir() -> crate::Icon { super::ALL[2329] }
+    pub const fn tir() -> crate::Icon { super::ALL[2679] }
     /// The `toggle-left` icon.
     #[inline]
-    pub const fn toggle_left() -> crate::Icon { super::ALL[2330] }
+    pub const fn toggle_left() -> crate::Icon { super::ALL[2680] }
     /// The `toggle-right` icon.
     #[inline]
-    pub const fn toggle_right() -> crate::Icon { super::ALL[2331] }
+    pub const fn toggle_right() -> crate::Icon { super::ALL[2681] }
     /// The `toilet` icon.
     #[inline]
-    pub const fn toilet() -> crate::Icon { super::ALL[2332] }
+    pub const fn toilet() -> crate::Icon { super::ALL[2682] }
     /// The `tombstone` icon.
     #[inline]
-    pub const fn tombstone() -> crate::Icon { super::ALL[2333] }
+    pub const fn tombstone() -> crate::Icon { super::ALL[2683] }
     /// The `tool-case` icon.
     #[inline]
-    pub const fn tool_case() -> crate::Icon { super::ALL[2334] }
+    pub const fn tool_case() -> crate::Icon { super::ALL[2684] }
     /// The `toolbox` icon.
     #[inline]
-    pub const fn toolbox() -> crate::Icon { super::ALL[2335] }
+    pub const fn toolbox() -> crate::Icon { super::ALL[2685] }
     /// The `tools-kitchen` icon.
     #[inline]
-    pub const fn tools_kitchen() -> crate::Icon { super::ALL[2336] }
+    pub const fn tools_kitchen() -> crate::Icon { super::ALL[2686] }
     /// The `toothbrush` icon.
     #[inline]
-    pub const fn toothbrush() -> crate::Icon { super::ALL[2337] }
+    pub const fn toothbrush() -> crate::Icon { super::ALL[2687] }
     /// The `toothbrush-sparkles` icon.
     #[inline]
-    pub const fn toothbrush_sparkles() -> crate::Icon { super::ALL[2338] }
+    pub const fn toothbrush_sparkles() -> crate::Icon { super::ALL[2688] }
     /// The `topology-bus` icon.
     #[inline]
-    pub const fn topology_bus() -> crate::Icon { super::ALL[2339] }
+    pub const fn topology_bus() -> crate::Icon { super::ALL[2689] }
     /// The `topology-complex` icon.
     #[inline]
-    pub const fn topology_complex() -> crate::Icon { super::ALL[2340] }
+    pub const fn topology_complex() -> crate::Icon { super::ALL[2690] }
     /// The `topology-full` icon.
     #[inline]
-    pub const fn topology_full() -> crate::Icon { super::ALL[2341] }
+    pub const fn topology_full() -> crate::Icon { super::ALL[2691] }
     /// The `topology-full-hierarchy` icon.
     #[inline]
-    pub const fn topology_full_hierarchy() -> crate::Icon { super::ALL[2342] }
+    pub const fn topology_full_hierarchy() -> crate::Icon { super::ALL[2692] }
     /// The `topology-ring` icon.
     #[inline]
-    pub const fn topology_ring() -> crate::Icon { super::ALL[2343] }
+    pub const fn topology_ring() -> crate::Icon { super::ALL[2693] }
     /// The `topology-star` icon.
     #[inline]
-    pub const fn topology_star() -> crate::Icon { super::ALL[2344] }
+    pub const fn topology_star() -> crate::Icon { super::ALL[2694] }
     /// The `topology-star-ring` icon.
     #[inline]
-    pub const fn topology_star_ring() -> crate::Icon { super::ALL[2345] }
+    pub const fn topology_star_ring() -> crate::Icon { super::ALL[2695] }
     /// The `tornado` icon.
     #[inline]
-    pub const fn tornado() -> crate::Icon { super::ALL[2346] }
+    pub const fn tornado() -> crate::Icon { super::ALL[2696] }
     /// The `torus` icon.
     #[inline]
-    pub const fn torus() -> crate::Icon { super::ALL[2347] }
+    pub const fn torus() -> crate::Icon { super::ALL[2697] }
     /// The `touchpad` icon.
     #[inline]
-    pub const fn touchpad() -> crate::Icon { super::ALL[2348] }
+    pub const fn touchpad() -> crate::Icon { super::ALL[2698] }
     /// The `touchpad-off` icon.
     #[inline]
-    pub const fn touchpad_off() -> crate::Icon { super::ALL[2349] }
+    pub const fn touchpad_off() -> crate::Icon { super::ALL[2699] }
     /// The `tournament` icon.
     #[inline]
-    pub const fn tournament() -> crate::Icon { super::ALL[2350] }
+    pub const fn tournament() -> crate::Icon { super::ALL[2700] }
     /// The `towel-rack` icon.
     #[inline]
-    pub const fn towel_rack() -> crate::Icon { super::ALL[2351] }
+    pub const fn towel_rack() -> crate::Icon { super::ALL[2701] }
     /// The `tower-control` icon.
     #[inline]
-    pub const fn tower_control() -> crate::Icon { super::ALL[2352] }
+    pub const fn tower_control() -> crate::Icon { super::ALL[2702] }
     /// The `toy-brick` icon.
     #[inline]
-    pub const fn toy_brick() -> crate::Icon { super::ALL[2353] }
+    pub const fn toy_brick() -> crate::Icon { super::ALL[2703] }
     /// The `track` icon.
     #[inline]
-    pub const fn track() -> crate::Icon { super::ALL[2354] }
+    pub const fn track() -> crate::Icon { super::ALL[2704] }
     /// The `tractor` icon.
     #[inline]
-    pub const fn tractor() -> crate::Icon { super::ALL[2355] }
+    pub const fn tractor() -> crate::Icon { super::ALL[2705] }
     /// The `traffic-cone` icon.
     #[inline]
-    pub const fn traffic_cone() -> crate::Icon { super::ALL[2356] }
+    pub const fn traffic_cone() -> crate::Icon { super::ALL[2706] }
     /// The `trailer` icon.
     #[inline]
-    pub const fn trailer() -> crate::Icon { super::ALL[2357] }
+    pub const fn trailer() -> crate::Icon { super::ALL[2707] }
     /// The `train` icon.
     #[inline]
-    pub const fn train() -> crate::Icon { super::ALL[2358] }
+    pub const fn train() -> crate::Icon { super::ALL[2708] }
     /// The `train-front` icon.
     #[inline]
-    pub const fn train_front() -> crate::Icon { super::ALL[2359] }
+    pub const fn train_front() -> crate::Icon { super::ALL[2709] }
     /// The `train-front-tunnel` icon.
     #[inline]
-    pub const fn train_front_tunnel() -> crate::Icon { super::ALL[2360] }
+    pub const fn train_front_tunnel() -> crate::Icon { super::ALL[2710] }
     /// The `train-high-speed` icon.
     #[inline]
-    pub const fn train_high_speed() -> crate::Icon { super::ALL[2361] }
+    pub const fn train_high_speed() -> crate::Icon { super::ALL[2711] }
     /// The `train-track` icon.
     #[inline]
-    pub const fn train_track() -> crate::Icon { super::ALL[2362] }
+    pub const fn train_track() -> crate::Icon { super::ALL[2712] }
     /// The `tram-front` icon.
     #[inline]
-    pub const fn tram_front() -> crate::Icon { super::ALL[2363] }
+    pub const fn tram_front() -> crate::Icon { super::ALL[2713] }
     /// The `transgender` icon.
     #[inline]
-    pub const fn transgender() -> crate::Icon { super::ALL[2364] }
+    pub const fn transgender() -> crate::Icon { super::ALL[2714] }
     /// The `trash` icon.
     #[inline]
-    pub const fn trash() -> crate::Icon { super::ALL[2365] }
+    pub const fn trash() -> crate::Icon { super::ALL[2715] }
     /// The `trash-leaf` icon.
     #[inline]
-    pub const fn trash_leaf() -> crate::Icon { super::ALL[2366] }
+    pub const fn trash_leaf() -> crate::Icon { super::ALL[2716] }
     /// The `trash-off` icon.
     #[inline]
-    pub const fn trash_off() -> crate::Icon { super::ALL[2367] }
+    pub const fn trash_off() -> crate::Icon { super::ALL[2717] }
     /// The `treadmill` icon.
     #[inline]
-    pub const fn treadmill() -> crate::Icon { super::ALL[2368] }
+    pub const fn treadmill() -> crate::Icon { super::ALL[2718] }
     /// The `tree-deciduous` icon.
     #[inline]
-    pub const fn tree_deciduous() -> crate::Icon { super::ALL[2369] }
+    pub const fn tree_deciduous() -> crate::Icon { super::ALL[2719] }
     /// The `tree-palm` icon.
     #[inline]
-    pub const fn tree_palm() -> crate::Icon { super::ALL[2370] }
+    pub const fn tree_palm() -> crate::Icon { super::ALL[2720] }
     /// The `tree-pine` icon.
     #[inline]
-    pub const fn tree_pine() -> crate::Icon { super::ALL[2371] }
+    pub const fn tree_pine() -> crate::Icon { super::ALL[2721] }
     /// The `trees` icon.
     #[inline]
-    pub const fn trees() -> crate::Icon { super::ALL[2372] }
+    pub const fn trees() -> crate::Icon { super::ALL[2722] }
     /// The `trekking` icon.
     #[inline]
-    pub const fn trekking() -> crate::Icon { super::ALL[2373] }
+    pub const fn trekking() -> crate::Icon { super::ALL[2723] }
     /// The `trending-down` icon.
     #[inline]
-    pub const fn trending_down() -> crate::Icon { super::ALL[2374] }
+    pub const fn trending_down() -> crate::Icon { super::ALL[2724] }
     /// The `trending-up` icon.
     #[inline]
-    pub const fn trending_up() -> crate::Icon { super::ALL[2375] }
+    pub const fn trending_up() -> crate::Icon { super::ALL[2725] }
     /// The `trending-up-down` icon.
     #[inline]
-    pub const fn trending_up_down() -> crate::Icon { super::ALL[2376] }
+    pub const fn trending_up_down() -> crate::Icon { super::ALL[2726] }
     /// The `triangle` icon.
     #[inline]
-    pub const fn triangle() -> crate::Icon { super::ALL[2377] }
+    pub const fn triangle() -> crate::Icon { super::ALL[2727] }
     /// The `triangle-dashed` icon.
     #[inline]
-    pub const fn triangle_dashed() -> crate::Icon { super::ALL[2378] }
+    pub const fn triangle_dashed() -> crate::Icon { super::ALL[2728] }
     /// The `triangle-exclamation-point` icon.
     #[inline]
-    pub const fn triangle_exclamation_point() -> crate::Icon { super::ALL[2379] }
+    pub const fn triangle_exclamation_point() -> crate::Icon { super::ALL[2729] }
     /// The `triangle-filled` icon.
     #[inline]
-    pub const fn triangle_filled() -> crate::Icon { super::ALL[2380] }
+    pub const fn triangle_filled() -> crate::Icon { super::ALL[2730] }
     /// The `triangle-right` icon.
     #[inline]
-    pub const fn triangle_right() -> crate::Icon { super::ALL[2381] }
+    pub const fn triangle_right() -> crate::Icon { super::ALL[2731] }
     /// The `trolley` icon.
     #[inline]
-    pub const fn trolley() -> crate::Icon { super::ALL[2382] }
+    pub const fn trolley() -> crate::Icon { super::ALL[2732] }
     /// The `trophy` icon.
     #[inline]
-    pub const fn trophy() -> crate::Icon { super::ALL[2383] }
+    pub const fn trophy() -> crate::Icon { super::ALL[2733] }
     /// The `truck` icon.
     #[inline]
-    pub const fn truck() -> crate::Icon { super::ALL[2384] }
+    pub const fn truck() -> crate::Icon { super::ALL[2734] }
     /// The `truck-electric` icon.
     #[inline]
-    pub const fn truck_electric() -> crate::Icon { super::ALL[2385] }
+    pub const fn truck_electric() -> crate::Icon { super::ALL[2735] }
     /// The `tube-lotion` icon.
     #[inline]
-    pub const fn tube_lotion() -> crate::Icon { super::ALL[2386] }
+    pub const fn tube_lotion() -> crate::Icon { super::ALL[2736] }
     /// The `turkish-lira` icon.
     #[inline]
-    pub const fn turkish_lira() -> crate::Icon { super::ALL[2387] }
+    pub const fn turkish_lira() -> crate::Icon { super::ALL[2737] }
     /// The `turntable` icon.
     #[inline]
-    pub const fn turntable() -> crate::Icon { super::ALL[2388] }
+    pub const fn turntable() -> crate::Icon { super::ALL[2738] }
     /// The `turtle` icon.
     #[inline]
-    pub const fn turtle() -> crate::Icon { super::ALL[2389] }
+    pub const fn turtle() -> crate::Icon { super::ALL[2739] }
     /// The `tv` icon.
     #[inline]
-    pub const fn tv() -> crate::Icon { super::ALL[2390] }
+    pub const fn tv() -> crate::Icon { super::ALL[2740] }
     /// The `tv-minimal` icon.
     #[inline]
-    pub const fn tv_minimal() -> crate::Icon { super::ALL[2391] }
+    pub const fn tv_minimal() -> crate::Icon { super::ALL[2741] }
     /// The `tv-minimal-play` icon.
     #[inline]
-    pub const fn tv_minimal_play() -> crate::Icon { super::ALL[2392] }
+    pub const fn tv_minimal_play() -> crate::Icon { super::ALL[2742] }
     /// The `twig` icon.
     #[inline]
-    pub const fn twig() -> crate::Icon { super::ALL[2393] }
+    pub const fn twig() -> crate::Icon { super::ALL[2743] }
     /// The `twitch` icon.
     #[inline]
-    pub const fn twitch() -> crate::Icon { super::ALL[2394] }
+    pub const fn twitch() -> crate::Icon { super::ALL[2744] }
     /// The `twitter` icon.
     #[inline]
-    pub const fn twitter() -> crate::Icon { super::ALL[2395] }
+    pub const fn twitter() -> crate::Icon { super::ALL[2745] }
     /// The `type` icon.
     #[inline]
-    pub const fn type_icon() -> crate::Icon { super::ALL[2396] }
+    pub const fn type_icon() -> crate::Icon { super::ALL[2746] }
     /// The `type-outline` icon.
     #[inline]
-    pub const fn type_outline() -> crate::Icon { super::ALL[2397] }
+    pub const fn type_outline() -> crate::Icon { super::ALL[2747] }
     /// The `umbrella` icon.
     #[inline]
-    pub const fn umbrella() -> crate::Icon { super::ALL[2398] }
+    pub const fn umbrella() -> crate::Icon { super::ALL[2748] }
     /// The `umbrella-closed` icon.
     #[inline]
-    pub const fn umbrella_closed() -> crate::Icon { super::ALL[2399] }
+    pub const fn umbrella_closed() -> crate::Icon { super::ALL[2749] }
     /// The `umbrella-off` icon.
     #[inline]
-    pub const fn umbrella_off() -> crate::Icon { super::ALL[2400] }
+    pub const fn umbrella_off() -> crate::Icon { super::ALL[2750] }
     /// The `underline` icon.
     #[inline]
-    pub const fn underline() -> crate::Icon { super::ALL[2401] }
+    pub const fn underline() -> crate::Icon { super::ALL[2751] }
     /// The `undo` icon.
     #[inline]
-    pub const fn undo() -> crate::Icon { super::ALL[2402] }
+    pub const fn undo() -> crate::Icon { super::ALL[2752] }
     /// The `undo-2` icon.
     #[inline]
-    pub const fn undo_2() -> crate::Icon { super::ALL[2403] }
+    pub const fn undo_2() -> crate::Icon { super::ALL[2753] }
     /// The `undo-dot` icon.
     #[inline]
-    pub const fn undo_dot() -> crate::Icon { super::ALL[2404] }
+    pub const fn undo_dot() -> crate::Icon { super::ALL[2754] }
     /// The `ungroup` icon.
     #[inline]
-    pub const fn ungroup() -> crate::Icon { super::ALL[2405] }
+    pub const fn ungroup() -> crate::Icon { super::ALL[2755] }
     /// The `unicycle` icon.
     #[inline]
-    pub const fn unicycle() -> crate::Icon { super::ALL[2406] }
+    pub const fn unicycle() -> crate::Icon { super::ALL[2756] }
     /// The `university` icon.
     #[inline]
-    pub const fn university() -> crate::Icon { super::ALL[2407] }
+    pub const fn university() -> crate::Icon { super::ALL[2757] }
     /// The `unlink` icon.
     #[inline]
-    pub const fn unlink() -> crate::Icon { super::ALL[2408] }
+    pub const fn unlink() -> crate::Icon { super::ALL[2758] }
     /// The `unlink-2` icon.
     #[inline]
-    pub const fn unlink_2() -> crate::Icon { super::ALL[2409] }
+    pub const fn unlink_2() -> crate::Icon { super::ALL[2759] }
     /// The `unplug` icon.
     #[inline]
-    pub const fn unplug() -> crate::Icon { super::ALL[2410] }
+    pub const fn unplug() -> crate::Icon { super::ALL[2760] }
     /// The `upload` icon.
     #[inline]
-    pub const fn upload() -> crate::Icon { super::ALL[2411] }
+    pub const fn upload() -> crate::Icon { super::ALL[2761] }
     /// The `usb` icon.
     #[inline]
-    pub const fn usb() -> crate::Icon { super::ALL[2412] }
+    pub const fn usb() -> crate::Icon { super::ALL[2762] }
     /// The `usb-c-port` icon.
     #[inline]
-    pub const fn usb_c_port() -> crate::Icon { super::ALL[2413] }
+    pub const fn usb_c_port() -> crate::Icon { super::ALL[2763] }
     /// The `user` icon.
     #[inline]
-    pub const fn user() -> crate::Icon { super::ALL[2414] }
+    pub const fn user() -> crate::Icon { super::ALL[2764] }
     /// The `user-check` icon.
     #[inline]
-    pub const fn user_check() -> crate::Icon { super::ALL[2415] }
+    pub const fn user_check() -> crate::Icon { super::ALL[2765] }
     /// The `user-cog` icon.
     #[inline]
-    pub const fn user_cog() -> crate::Icon { super::ALL[2416] }
+    pub const fn user_cog() -> crate::Icon { super::ALL[2766] }
     /// The `user-exclamation-point` icon.
     #[inline]
-    pub const fn user_exclamation_point() -> crate::Icon { super::ALL[2417] }
+    pub const fn user_exclamation_point() -> crate::Icon { super::ALL[2767] }
     /// The `user-group` icon.
     #[inline]
-    pub const fn user_group() -> crate::Icon { super::ALL[2418] }
+    pub const fn user_group() -> crate::Icon { super::ALL[2768] }
     /// The `user-key` icon.
     #[inline]
-    pub const fn user_key() -> crate::Icon { super::ALL[2419] }
+    pub const fn user_key() -> crate::Icon { super::ALL[2769] }
     /// The `user-lock` icon.
     #[inline]
-    pub const fn user_lock() -> crate::Icon { super::ALL[2420] }
+    pub const fn user_lock() -> crate::Icon { super::ALL[2770] }
     /// The `user-minus` icon.
     #[inline]
-    pub const fn user_minus() -> crate::Icon { super::ALL[2421] }
+    pub const fn user_minus() -> crate::Icon { super::ALL[2771] }
     /// The `user-pen` icon.
     #[inline]
-    pub const fn user_pen() -> crate::Icon { super::ALL[2422] }
+    pub const fn user_pen() -> crate::Icon { super::ALL[2772] }
     /// The `user-plus` icon.
     #[inline]
-    pub const fn user_plus() -> crate::Icon { super::ALL[2423] }
+    pub const fn user_plus() -> crate::Icon { super::ALL[2773] }
     /// The `user-round` icon.
     #[inline]
-    pub const fn user_round() -> crate::Icon { super::ALL[2424] }
+    pub const fn user_round() -> crate::Icon { super::ALL[2774] }
     /// The `user-round-arrow-left` icon.
     #[inline]
-    pub const fn user_round_arrow_left() -> crate::Icon { super::ALL[2425] }
+    pub const fn user_round_arrow_left() -> crate::Icon { super::ALL[2775] }
     /// The `user-round-check` icon.
     #[inline]
-    pub const fn user_round_check() -> crate::Icon { super::ALL[2426] }
+    pub const fn user_round_check() -> crate::Icon { super::ALL[2776] }
     /// The `user-round-clock` icon.
     #[inline]
-    pub const fn user_round_clock() -> crate::Icon { super::ALL[2427] }
+    pub const fn user_round_clock() -> crate::Icon { super::ALL[2777] }
     /// The `user-round-cog` icon.
     #[inline]
-    pub const fn user_round_cog() -> crate::Icon { super::ALL[2428] }
+    pub const fn user_round_cog() -> crate::Icon { super::ALL[2778] }
     /// The `user-round-exclamation-point` icon.
     #[inline]
-    pub const fn user_round_exclamation_point() -> crate::Icon { super::ALL[2429] }
+    pub const fn user_round_exclamation_point() -> crate::Icon { super::ALL[2779] }
     /// The `user-round-group` icon.
     #[inline]
-    pub const fn user_round_group() -> crate::Icon { super::ALL[2430] }
+    pub const fn user_round_group() -> crate::Icon { super::ALL[2780] }
     /// The `user-round-key` icon.
     #[inline]
-    pub const fn user_round_key() -> crate::Icon { super::ALL[2431] }
+    pub const fn user_round_key() -> crate::Icon { super::ALL[2781] }
     /// The `user-round-minus` icon.
     #[inline]
-    pub const fn user_round_minus() -> crate::Icon { super::ALL[2432] }
+    pub const fn user_round_minus() -> crate::Icon { super::ALL[2782] }
     /// The `user-round-pen` icon.
     #[inline]
-    pub const fn user_round_pen() -> crate::Icon { super::ALL[2433] }
+    pub const fn user_round_pen() -> crate::Icon { super::ALL[2783] }
     /// The `user-round-plus` icon.
     #[inline]
-    pub const fn user_round_plus() -> crate::Icon { super::ALL[2434] }
+    pub const fn user_round_plus() -> crate::Icon { super::ALL[2784] }
     /// The `user-round-search` icon.
     #[inline]
-    pub const fn user_round_search() -> crate::Icon { super::ALL[2435] }
+    pub const fn user_round_search() -> crate::Icon { super::ALL[2785] }
     /// The `user-round-shield` icon.
     #[inline]
-    pub const fn user_round_shield() -> crate::Icon { super::ALL[2436] }
+    pub const fn user_round_shield() -> crate::Icon { super::ALL[2786] }
     /// The `user-round-star` icon.
     #[inline]
-    pub const fn user_round_star() -> crate::Icon { super::ALL[2437] }
+    pub const fn user_round_star() -> crate::Icon { super::ALL[2787] }
     /// The `user-round-x` icon.
     #[inline]
-    pub const fn user_round_x() -> crate::Icon { super::ALL[2438] }
+    pub const fn user_round_x() -> crate::Icon { super::ALL[2788] }
     /// The `user-search` icon.
     #[inline]
-    pub const fn user_search() -> crate::Icon { super::ALL[2439] }
+    pub const fn user_search() -> crate::Icon { super::ALL[2789] }
     /// The `user-shield` icon.
     #[inline]
-    pub const fn user_shield() -> crate::Icon { super::ALL[2440] }
+    pub const fn user_shield() -> crate::Icon { super::ALL[2790] }
     /// The `user-star` icon.
     #[inline]
-    pub const fn user_star() -> crate::Icon { super::ALL[2441] }
+    pub const fn user_star() -> crate::Icon { super::ALL[2791] }
     /// The `user-x` icon.
     #[inline]
-    pub const fn user_x() -> crate::Icon { super::ALL[2442] }
+    pub const fn user_x() -> crate::Icon { super::ALL[2792] }
     /// The `users` icon.
     #[inline]
-    pub const fn users() -> crate::Icon { super::ALL[2443] }
+    pub const fn users() -> crate::Icon { super::ALL[2793] }
     /// The `users-collaboration` icon.
     #[inline]
-    pub const fn users_collaboration() -> crate::Icon { super::ALL[2444] }
+    pub const fn users_collaboration() -> crate::Icon { super::ALL[2794] }
     /// The `users-round` icon.
     #[inline]
-    pub const fn users_round() -> crate::Icon { super::ALL[2445] }
+    pub const fn users_round() -> crate::Icon { super::ALL[2795] }
     /// The `users-round-collaboration` icon.
     #[inline]
-    pub const fn users_round_collaboration() -> crate::Icon { super::ALL[2446] }
+    pub const fn users_round_collaboration() -> crate::Icon { super::ALL[2796] }
     /// The `utensils` icon.
     #[inline]
-    pub const fn utensils() -> crate::Icon { super::ALL[2447] }
+    pub const fn utensils() -> crate::Icon { super::ALL[2797] }
     /// The `utensils-crossed` icon.
     #[inline]
-    pub const fn utensils_crossed() -> crate::Icon { super::ALL[2448] }
+    pub const fn utensils_crossed() -> crate::Icon { super::ALL[2798] }
     /// The `utility-pole` icon.
     #[inline]
-    pub const fn utility_pole() -> crate::Icon { super::ALL[2449] }
+    pub const fn utility_pole() -> crate::Icon { super::ALL[2799] }
     /// The `utility-trailer` icon.
     #[inline]
-    pub const fn utility_trailer() -> crate::Icon { super::ALL[2450] }
+    pub const fn utility_trailer() -> crate::Icon { super::ALL[2800] }
     /// The `uv-index` icon.
     #[inline]
-    pub const fn uv_index() -> crate::Icon { super::ALL[2451] }
+    pub const fn uv_index() -> crate::Icon { super::ALL[2801] }
     /// The `vaccine` icon.
     #[inline]
-    pub const fn vaccine() -> crate::Icon { super::ALL[2452] }
+    pub const fn vaccine() -> crate::Icon { super::ALL[2802] }
     /// The `vaccine-bottle` icon.
     #[inline]
-    pub const fn vaccine_bottle() -> crate::Icon { super::ALL[2453] }
+    pub const fn vaccine_bottle() -> crate::Icon { super::ALL[2803] }
     /// The `van` icon.
     #[inline]
-    pub const fn van() -> crate::Icon { super::ALL[2454] }
+    pub const fn van() -> crate::Icon { super::ALL[2804] }
     /// The `variable` icon.
     #[inline]
-    pub const fn variable() -> crate::Icon { super::ALL[2455] }
+    pub const fn variable() -> crate::Icon { super::ALL[2805] }
     /// The `vault` icon.
     #[inline]
-    pub const fn vault() -> crate::Icon { super::ALL[2456] }
+    pub const fn vault() -> crate::Icon { super::ALL[2806] }
     /// The `vector-polygon` icon.
     #[inline]
-    pub const fn vector_polygon() -> crate::Icon { super::ALL[2457] }
+    pub const fn vector_polygon() -> crate::Icon { super::ALL[2807] }
     /// The `vector-square` icon.
     #[inline]
-    pub const fn vector_square() -> crate::Icon { super::ALL[2458] }
+    pub const fn vector_square() -> crate::Icon { super::ALL[2808] }
     /// The `vegan` icon.
     #[inline]
-    pub const fn vegan() -> crate::Icon { super::ALL[2459] }
+    pub const fn vegan() -> crate::Icon { super::ALL[2809] }
     /// The `venetian-mask` icon.
     #[inline]
-    pub const fn venetian_mask() -> crate::Icon { super::ALL[2460] }
+    pub const fn venetian_mask() -> crate::Icon { super::ALL[2810] }
     /// The `venus` icon.
     #[inline]
-    pub const fn venus() -> crate::Icon { super::ALL[2461] }
+    pub const fn venus() -> crate::Icon { super::ALL[2811] }
     /// The `venus-and-mars` icon.
     #[inline]
-    pub const fn venus_and_mars() -> crate::Icon { super::ALL[2462] }
+    pub const fn venus_and_mars() -> crate::Icon { super::ALL[2812] }
     /// The `versions` icon.
     #[inline]
-    pub const fn versions() -> crate::Icon { super::ALL[2463] }
+    pub const fn versions() -> crate::Icon { super::ALL[2813] }
     /// The `vibrate` icon.
     #[inline]
-    pub const fn vibrate() -> crate::Icon { super::ALL[2464] }
+    pub const fn vibrate() -> crate::Icon { super::ALL[2814] }
     /// The `vibrate-off` icon.
     #[inline]
-    pub const fn vibrate_off() -> crate::Icon { super::ALL[2465] }
+    pub const fn vibrate_off() -> crate::Icon { super::ALL[2815] }
     /// The `video` icon.
     #[inline]
-    pub const fn video() -> crate::Icon { super::ALL[2466] }
+    pub const fn video() -> crate::Icon { super::ALL[2816] }
     /// The `video-off` icon.
     #[inline]
-    pub const fn video_off() -> crate::Icon { super::ALL[2467] }
+    pub const fn video_off() -> crate::Icon { super::ALL[2817] }
     /// The `videotape` icon.
     #[inline]
-    pub const fn videotape() -> crate::Icon { super::ALL[2468] }
+    pub const fn videotape() -> crate::Icon { super::ALL[2818] }
     /// The `view` icon.
     #[inline]
-    pub const fn view() -> crate::Icon { super::ALL[2469] }
+    pub const fn view() -> crate::Icon { super::ALL[2819] }
     /// The `virus` icon.
     #[inline]
-    pub const fn virus() -> crate::Icon { super::ALL[2470] }
+    pub const fn virus() -> crate::Icon { super::ALL[2820] }
     /// The `virus-off` icon.
     #[inline]
-    pub const fn virus_off() -> crate::Icon { super::ALL[2471] }
+    pub const fn virus_off() -> crate::Icon { super::ALL[2821] }
     /// The `voicemail` icon.
     #[inline]
-    pub const fn voicemail() -> crate::Icon { super::ALL[2472] }
+    pub const fn voicemail() -> crate::Icon { super::ALL[2822] }
     /// The `volleyball` icon.
     #[inline]
-    pub const fn volleyball() -> crate::Icon { super::ALL[2473] }
+    pub const fn volleyball() -> crate::Icon { super::ALL[2823] }
     /// The `volume` icon.
     #[inline]
-    pub const fn volume() -> crate::Icon { super::ALL[2474] }
+    pub const fn volume() -> crate::Icon { super::ALL[2824] }
     /// The `volume-1` icon.
     #[inline]
-    pub const fn volume_1() -> crate::Icon { super::ALL[2475] }
+    pub const fn volume_1() -> crate::Icon { super::ALL[2825] }
     /// The `volume-2` icon.
     #[inline]
-    pub const fn volume_2() -> crate::Icon { super::ALL[2476] }
+    pub const fn volume_2() -> crate::Icon { super::ALL[2826] }
     /// The `volume-off` icon.
     #[inline]
-    pub const fn volume_off() -> crate::Icon { super::ALL[2477] }
+    pub const fn volume_off() -> crate::Icon { super::ALL[2827] }
     /// The `volume-x` icon.
     #[inline]
-    pub const fn volume_x() -> crate::Icon { super::ALL[2478] }
+    pub const fn volume_x() -> crate::Icon { super::ALL[2828] }
     /// The `vote` icon.
     #[inline]
-    pub const fn vote() -> crate::Icon { super::ALL[2479] }
+    pub const fn vote() -> crate::Icon { super::ALL[2829] }
     /// The `walk` icon.
     #[inline]
-    pub const fn walk() -> crate::Icon { super::ALL[2480] }
+    pub const fn walk() -> crate::Icon { super::ALL[2830] }
     /// The `wallet` icon.
     #[inline]
-    pub const fn wallet() -> crate::Icon { super::ALL[2481] }
+    pub const fn wallet() -> crate::Icon { super::ALL[2831] }
     /// The `wallet-cards` icon.
     #[inline]
-    pub const fn wallet_cards() -> crate::Icon { super::ALL[2482] }
+    pub const fn wallet_cards() -> crate::Icon { super::ALL[2832] }
     /// The `wallet-minimal` icon.
     #[inline]
-    pub const fn wallet_minimal() -> crate::Icon { super::ALL[2483] }
+    pub const fn wallet_minimal() -> crate::Icon { super::ALL[2833] }
     /// The `wallpaper` icon.
     #[inline]
-    pub const fn wallpaper() -> crate::Icon { super::ALL[2484] }
+    pub const fn wallpaper() -> crate::Icon { super::ALL[2834] }
     /// The `wand` icon.
     #[inline]
-    pub const fn wand() -> crate::Icon { super::ALL[2485] }
+    pub const fn wand() -> crate::Icon { super::ALL[2835] }
     /// The `wand-sparkles` icon.
     #[inline]
-    pub const fn wand_sparkles() -> crate::Icon { super::ALL[2486] }
+    pub const fn wand_sparkles() -> crate::Icon { super::ALL[2836] }
     /// The `warehouse` icon.
     #[inline]
-    pub const fn warehouse() -> crate::Icon { super::ALL[2487] }
+    pub const fn warehouse() -> crate::Icon { super::ALL[2837] }
     /// The `warehouse-waves` icon.
     #[inline]
-    pub const fn warehouse_waves() -> crate::Icon { super::ALL[2488] }
+    pub const fn warehouse_waves() -> crate::Icon { super::ALL[2838] }
     /// The `washing-machine` icon.
     #[inline]
-    pub const fn washing_machine() -> crate::Icon { super::ALL[2489] }
+    pub const fn washing_machine() -> crate::Icon { super::ALL[2839] }
     /// The `watch` icon.
     #[inline]
-    pub const fn watch() -> crate::Icon { super::ALL[2490] }
+    pub const fn watch() -> crate::Icon { super::ALL[2840] }
     /// The `waterpolo` icon.
     #[inline]
-    pub const fn waterpolo() -> crate::Icon { super::ALL[2491] }
+    pub const fn waterpolo() -> crate::Icon { super::ALL[2841] }
     /// The `waves-arrow-down` icon.
     #[inline]
-    pub const fn waves_arrow_down() -> crate::Icon { super::ALL[2492] }
+    pub const fn waves_arrow_down() -> crate::Icon { super::ALL[2842] }
     /// The `waves-arrow-up` icon.
     #[inline]
-    pub const fn waves_arrow_up() -> crate::Icon { super::ALL[2493] }
+    pub const fn waves_arrow_up() -> crate::Icon { super::ALL[2843] }
     /// The `waves-horizontal` icon.
     #[inline]
-    pub const fn waves_horizontal() -> crate::Icon { super::ALL[2494] }
+    pub const fn waves_horizontal() -> crate::Icon { super::ALL[2844] }
     /// The `waves-ladder` icon.
     #[inline]
-    pub const fn waves_ladder() -> crate::Icon { super::ALL[2495] }
+    pub const fn waves_ladder() -> crate::Icon { super::ALL[2845] }
     /// The `waves-vertical` icon.
     #[inline]
-    pub const fn waves_vertical() -> crate::Icon { super::ALL[2496] }
+    pub const fn waves_vertical() -> crate::Icon { super::ALL[2846] }
     /// The `waypoints` icon.
     #[inline]
-    pub const fn waypoints() -> crate::Icon { super::ALL[2497] }
+    pub const fn waypoints() -> crate::Icon { super::ALL[2847] }
     /// The `webcam` icon.
     #[inline]
-    pub const fn webcam() -> crate::Icon { super::ALL[2498] }
+    pub const fn webcam() -> crate::Icon { super::ALL[2848] }
     /// The `webcam-off` icon.
     #[inline]
-    pub const fn webcam_off() -> crate::Icon { super::ALL[2499] }
+    pub const fn webcam_off() -> crate::Icon { super::ALL[2849] }
     /// The `webhook` icon.
     #[inline]
-    pub const fn webhook() -> crate::Icon { super::ALL[2500] }
+    pub const fn webhook() -> crate::Icon { super::ALL[2850] }
     /// The `webhook-off` icon.
     #[inline]
-    pub const fn webhook_off() -> crate::Icon { super::ALL[2501] }
+    pub const fn webhook_off() -> crate::Icon { super::ALL[2851] }
     /// The `weight` icon.
     #[inline]
-    pub const fn weight() -> crate::Icon { super::ALL[2502] }
+    pub const fn weight() -> crate::Icon { super::ALL[2852] }
     /// The `weight-tilde` icon.
     #[inline]
-    pub const fn weight_tilde() -> crate::Icon { super::ALL[2503] }
+    pub const fn weight_tilde() -> crate::Icon { super::ALL[2853] }
     /// The `wheat` icon.
     #[inline]
-    pub const fn wheat() -> crate::Icon { super::ALL[2504] }
+    pub const fn wheat() -> crate::Icon { super::ALL[2854] }
     /// The `wheat-off` icon.
     #[inline]
-    pub const fn wheat_off() -> crate::Icon { super::ALL[2505] }
+    pub const fn wheat_off() -> crate::Icon { super::ALL[2855] }
     /// The `wheelchair` icon.
     #[inline]
-    pub const fn wheelchair() -> crate::Icon { super::ALL[2506] }
+    pub const fn wheelchair() -> crate::Icon { super::ALL[2856] }
     /// The `whirl` icon.
     #[inline]
-    pub const fn whirl() -> crate::Icon { super::ALL[2507] }
+    pub const fn whirl() -> crate::Icon { super::ALL[2857] }
     /// The `whisk` icon.
     #[inline]
-    pub const fn whisk() -> crate::Icon { super::ALL[2508] }
+    pub const fn whisk() -> crate::Icon { super::ALL[2858] }
     /// The `whistle` icon.
     #[inline]
-    pub const fn whistle() -> crate::Icon { super::ALL[2509] }
+    pub const fn whistle() -> crate::Icon { super::ALL[2859] }
     /// The `whole-word` icon.
     #[inline]
-    pub const fn whole_word() -> crate::Icon { super::ALL[2510] }
+    pub const fn whole_word() -> crate::Icon { super::ALL[2860] }
     /// The `wifi` icon.
     #[inline]
-    pub const fn wifi() -> crate::Icon { super::ALL[2511] }
+    pub const fn wifi() -> crate::Icon { super::ALL[2861] }
     /// The `wifi-cog` icon.
     #[inline]
-    pub const fn wifi_cog() -> crate::Icon { super::ALL[2512] }
+    pub const fn wifi_cog() -> crate::Icon { super::ALL[2862] }
     /// The `wifi-high` icon.
     #[inline]
-    pub const fn wifi_high() -> crate::Icon { super::ALL[2513] }
+    pub const fn wifi_high() -> crate::Icon { super::ALL[2863] }
     /// The `wifi-lock` icon.
     #[inline]
-    pub const fn wifi_lock() -> crate::Icon { super::ALL[2514] }
+    pub const fn wifi_lock() -> crate::Icon { super::ALL[2864] }
     /// The `wifi-low` icon.
     #[inline]
-    pub const fn wifi_low() -> crate::Icon { super::ALL[2515] }
+    pub const fn wifi_low() -> crate::Icon { super::ALL[2865] }
     /// The `wifi-off` icon.
     #[inline]
-    pub const fn wifi_off() -> crate::Icon { super::ALL[2516] }
+    pub const fn wifi_off() -> crate::Icon { super::ALL[2866] }
     /// The `wifi-pen` icon.
     #[inline]
-    pub const fn wifi_pen() -> crate::Icon { super::ALL[2517] }
+    pub const fn wifi_pen() -> crate::Icon { super::ALL[2867] }
     /// The `wifi-sync` icon.
     #[inline]
-    pub const fn wifi_sync() -> crate::Icon { super::ALL[2518] }
+    pub const fn wifi_sync() -> crate::Icon { super::ALL[2868] }
     /// The `wifi-zero` icon.
     #[inline]
-    pub const fn wifi_zero() -> crate::Icon { super::ALL[2519] }
+    pub const fn wifi_zero() -> crate::Icon { super::ALL[2869] }
     /// The `wind` icon.
     #[inline]
-    pub const fn wind() -> crate::Icon { super::ALL[2520] }
+    pub const fn wind() -> crate::Icon { super::ALL[2870] }
     /// The `wind-arrow-down` icon.
     #[inline]
-    pub const fn wind_arrow_down() -> crate::Icon { super::ALL[2521] }
+    pub const fn wind_arrow_down() -> crate::Icon { super::ALL[2871] }
     /// The `wind-arrow-up` icon.
     #[inline]
-    pub const fn wind_arrow_up() -> crate::Icon { super::ALL[2522] }
+    pub const fn wind_arrow_up() -> crate::Icon { super::ALL[2872] }
     /// The `wind-electricity` icon.
     #[inline]
-    pub const fn wind_electricity() -> crate::Icon { super::ALL[2523] }
+    pub const fn wind_electricity() -> crate::Icon { super::ALL[2873] }
     /// The `wine` icon.
     #[inline]
-    pub const fn wine() -> crate::Icon { super::ALL[2524] }
+    pub const fn wine() -> crate::Icon { super::ALL[2874] }
     /// The `wine-off` icon.
     #[inline]
-    pub const fn wine_off() -> crate::Icon { super::ALL[2525] }
+    pub const fn wine_off() -> crate::Icon { super::ALL[2875] }
     /// The `wiper` icon.
     #[inline]
-    pub const fn wiper() -> crate::Icon { super::ALL[2526] }
+    pub const fn wiper() -> crate::Icon { super::ALL[2876] }
     /// The `wiper-wash` icon.
     #[inline]
-    pub const fn wiper_wash() -> crate::Icon { super::ALL[2527] }
+    pub const fn wiper_wash() -> crate::Icon { super::ALL[2877] }
     /// The `wood` icon.
     #[inline]
-    pub const fn wood() -> crate::Icon { super::ALL[2528] }
+    pub const fn wood() -> crate::Icon { super::ALL[2878] }
     /// The `workflow` icon.
     #[inline]
-    pub const fn workflow() -> crate::Icon { super::ALL[2529] }
+    pub const fn workflow() -> crate::Icon { super::ALL[2879] }
     /// The `worm` icon.
     #[inline]
-    pub const fn worm() -> crate::Icon { super::ALL[2530] }
+    pub const fn worm() -> crate::Icon { super::ALL[2880] }
     /// The `wrecking-ball` icon.
     #[inline]
-    pub const fn wrecking_ball() -> crate::Icon { super::ALL[2531] }
+    pub const fn wrecking_ball() -> crate::Icon { super::ALL[2881] }
     /// The `wrench` icon.
     #[inline]
-    pub const fn wrench() -> crate::Icon { super::ALL[2532] }
+    pub const fn wrench() -> crate::Icon { super::ALL[2882] }
     /// The `wrench-off` icon.
     #[inline]
-    pub const fn wrench_off() -> crate::Icon { super::ALL[2533] }
+    pub const fn wrench_off() -> crate::Icon { super::ALL[2883] }
     /// The `x` icon.
     #[inline]
-    pub const fn x() -> crate::Icon { super::ALL[2534] }
+    pub const fn x() -> crate::Icon { super::ALL[2884] }
     /// The `x-line-top` icon.
     #[inline]
-    pub const fn x_line_top() -> crate::Icon { super::ALL[2535] }
+    pub const fn x_line_top() -> crate::Icon { super::ALL[2885] }
     /// The `x-power-y` icon.
     #[inline]
-    pub const fn x_power_y() -> crate::Icon { super::ALL[2536] }
+    pub const fn x_power_y() -> crate::Icon { super::ALL[2886] }
     /// The `yoga` icon.
     #[inline]
-    pub const fn yoga() -> crate::Icon { super::ALL[2537] }
+    pub const fn yoga() -> crate::Icon { super::ALL[2887] }
     /// The `youtube` icon.
     #[inline]
-    pub const fn youtube() -> crate::Icon { super::ALL[2538] }
+    pub const fn youtube() -> crate::Icon { super::ALL[2888] }
     /// The `zap` icon.
     #[inline]
-    pub const fn zap() -> crate::Icon { super::ALL[2539] }
+    pub const fn zap() -> crate::Icon { super::ALL[2889] }
     /// The `zap-off` icon.
     #[inline]
-    pub const fn zap_off() -> crate::Icon { super::ALL[2540] }
+    pub const fn zap_off() -> crate::Icon { super::ALL[2890] }
     /// The `zeppelin` icon.
     #[inline]
-    pub const fn zeppelin() -> crate::Icon { super::ALL[2541] }
+    pub const fn zeppelin() -> crate::Icon { super::ALL[2891] }
     /// The `zodiac-aquarius` icon.
     #[inline]
-    pub const fn zodiac_aquarius() -> crate::Icon { super::ALL[2542] }
+    pub const fn zodiac_aquarius() -> crate::Icon { super::ALL[2892] }
     /// The `zodiac-aries` icon.
     #[inline]
-    pub const fn zodiac_aries() -> crate::Icon { super::ALL[2543] }
+    pub const fn zodiac_aries() -> crate::Icon { super::ALL[2893] }
     /// The `zodiac-cancer` icon.
     #[inline]
-    pub const fn zodiac_cancer() -> crate::Icon { super::ALL[2544] }
+    pub const fn zodiac_cancer() -> crate::Icon { super::ALL[2894] }
     /// The `zodiac-capricorn` icon.
     #[inline]
-    pub const fn zodiac_capricorn() -> crate::Icon { super::ALL[2545] }
+    pub const fn zodiac_capricorn() -> crate::Icon { super::ALL[2895] }
     /// The `zodiac-gemini` icon.
     #[inline]
-    pub const fn zodiac_gemini() -> crate::Icon { super::ALL[2546] }
+    pub const fn zodiac_gemini() -> crate::Icon { super::ALL[2896] }
     /// The `zodiac-leo` icon.
     #[inline]
-    pub const fn zodiac_leo() -> crate::Icon { super::ALL[2547] }
+    pub const fn zodiac_leo() -> crate::Icon { super::ALL[2897] }
     /// The `zodiac-libra` icon.
     #[inline]
-    pub const fn zodiac_libra() -> crate::Icon { super::ALL[2548] }
+    pub const fn zodiac_libra() -> crate::Icon { super::ALL[2898] }
     /// The `zodiac-ophiuchus` icon.
     #[inline]
-    pub const fn zodiac_ophiuchus() -> crate::Icon { super::ALL[2549] }
+    pub const fn zodiac_ophiuchus() -> crate::Icon { super::ALL[2899] }
     /// The `zodiac-pisces` icon.
     #[inline]
-    pub const fn zodiac_pisces() -> crate::Icon { super::ALL[2550] }
+    pub const fn zodiac_pisces() -> crate::Icon { super::ALL[2900] }
     /// The `zodiac-sagittarius` icon.
     #[inline]
-    pub const fn zodiac_sagittarius() -> crate::Icon { super::ALL[2551] }
+    pub const fn zodiac_sagittarius() -> crate::Icon { super::ALL[2901] }
     /// The `zodiac-scorpio` icon.
     #[inline]
-    pub const fn zodiac_scorpio() -> crate::Icon { super::ALL[2552] }
+    pub const fn zodiac_scorpio() -> crate::Icon { super::ALL[2902] }
     /// The `zodiac-taurus` icon.
     #[inline]
-    pub const fn zodiac_taurus() -> crate::Icon { super::ALL[2553] }
+    pub const fn zodiac_taurus() -> crate::Icon { super::ALL[2903] }
     /// The `zodiac-virgo` icon.
     #[inline]
-    pub const fn zodiac_virgo() -> crate::Icon { super::ALL[2554] }
+    pub const fn zodiac_virgo() -> crate::Icon { super::ALL[2904] }
     /// The `zoom-in` icon.
     #[inline]
-    pub const fn zoom_in() -> crate::Icon { super::ALL[2555] }
+    pub const fn zoom_in() -> crate::Icon { super::ALL[2905] }
     /// The `zoom-out` icon.
     #[inline]
-    pub const fn zoom_out() -> crate::Icon { super::ALL[2556] }
+    pub const fn zoom_out() -> crate::Icon { super::ALL[2906] }
     /// The `zsh` icon.
     #[inline]
-    pub const fn zsh() -> crate::Icon { super::ALL[2557] }
+    pub const fn zsh() -> crate::Icon { super::ALL[2907] }
     /// The `home` icon.
     #[inline]
-    pub const fn home() -> crate::Icon { super::ALL[1226] }
+    pub const fn home() -> crate::Icon { super::ALL[1510] }
     /// The `clock-4` icon.
     #[inline]
-    pub const fn clock_4() -> crate::Icon { super::ALL[665] }
+    pub const fn clock_4() -> crate::Icon { super::ALL[880] }
     /// The `chart` icon.
     #[inline]
-    pub const fn chart() -> crate::Icon { super::ALL[473] }
+    pub const fn chart() -> crate::Icon { super::ALL[671] }
 }
 
 pub(crate) fn resolve_alias(name: &str) -> &str {

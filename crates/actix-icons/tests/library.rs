@@ -2,7 +2,7 @@ use actix_icons::{get, icons, ALL, NAMES};
 
 #[test]
 fn every_icon_is_embedded_and_round_trips() {
-    assert_eq!(ALL.len(), 2558);
+    assert_eq!(ALL.len(), 2908);
     assert_eq!(NAMES.len(), ALL.len());
     for (index, icon) in ALL.iter().enumerate() {
         assert_eq!(get(icon.name()), Some(*icon));

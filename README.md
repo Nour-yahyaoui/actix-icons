@@ -2,19 +2,21 @@
 
 **Small details. Endless possibilities.**
 
-A real, multi-platform icon library with **2,558 distinct icons**, **25 categories**, canonical SVG artwork, a dependency-free Rust crate, JavaScript/HTML distributions, and a searchable static gallery.
+A real, multi-platform icon library with **2,908 distinct icons**, **25 categories**, canonical SVG artwork, a dependency-free Rust crate, JavaScript/HTML distributions, and a searchable static gallery.
 
 > **Stable release 1.0.0 is available now.** Install **`actix-icons`** from [npm](https://www.npmjs.com/package/actix-icons) or [crates.io](https://crates.io/crates/actix-icons), or use the versioned jsDelivr script directly in HTML. See the [GitHub release](https://github.com/Nour-yahyaoui/actix-icons/releases/tag/v1.0.0) for release notes and source downloads.
 
 ## 1.1.0 collection update
 
-This checkout prepares **1.1.0** with **414 additional distinct outline icons** and the `chart` alias. The published **1.0.0** release remains ready to install; the new icons and alias require the 1.1.0 package once released (or a local build of this checkout). Existing icons and APIs are unchanged. See [the 1.1.0 release checklist](docs/RELEASE-1.1.0.md).
+This checkout prepares **1.1.0** with **764 additional distinct outline icons** and the `chart` alias. The published **1.0.0** release remains ready to install; the new icons and alias require the 1.1.0 package once released (or a local build of this checkout). Existing icons and APIs are unchanged. See [the 1.1.0 release checklist](docs/RELEASE-1.1.0.md).
+
+The latest batch adds **350 more icons**, each tracked by a separate GitHub issue in [the batch index](docs/MISSING-350.md). New names include `access-point`, `address-book`, `campfire`, `camera-ai`, `artboard`, `polaroid`, `database-edit`, `currency-dinar`, and `mood-happy`.
 
 Try `hand`, `clock`, `chart`, `hand-click`, `chart-sankey`, `lungs`, `building-mosque`, `http-post`, or `ai-agent` in the gallery.
 
 ## What's included
 
-- **2,123 unique Lucide outlines**, 13 Feather brand marks, eight filled adaptations and **414 Tabler outlines**. Reviewed ISC/MIT sources; no random/generated filler.
+- **2,123 unique Lucide outlines**, 13 Feather brand marks, eight filled adaptations and **764 Tabler outlines**. Reviewed ISC/MIT sources; no random/generated filler.
 - 24 × 24 SVGs, stroke width 2, rounded joins/caps and `currentColor`.
 - `actix-icons` Rust crate: compile-time assets, `no_std`, no dependencies, no allocations, typed functions and dynamic lookup.
 - `actix-icons` JavaScript package: ESM, CommonJS, browser global, TypeScript declarations, DOM replacement, accessibility defaults, per-icon modules and a standalone core.
